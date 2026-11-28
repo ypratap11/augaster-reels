@@ -1,0 +1,32 @@
+{
+  "duration_sec": 33.48,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-11-28-small-business-ai-recommendations/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "Inc. (Sneha Saigal, Expert Opinion column)",
+      "url": "https://inc.com/sneha-saigal/75-percent-of-holiday-shoppers-want-to-buy-from-a-small-business-and-many-are-asking-ai-for-ideas-take-4-steps-to-get-recommended/91435732"
+    },
+    {
+      "name": "Shopify newsroom (Welcome to the first holiday season of the agentic era)",
+      "url": "https://www.shopify.com/news/agentic-holiday-2026"
+    },
+    {
+      "name": "BCG (The AI-Powered Holiday: What Retailers Need To Know for 2026)",
+      "url": "https://www.bcg.com/publications/2026/united-states-the-ai-powered-holiday-what-retailers-need-to-know"
+    },
+    {
+      "name": "Constant Contact blog (Holiday 2026 Small Business Now report)",
+      "url": "https://www.constantcontact.com/blog/2026-holiday-marketing-statistics/"
+    },
+    {
+      "name": "Retail Insider (Mario Toneguzzi)",
+      "url": "https://retail-insider.com/retail-insider/2026/11/small-businesses-risk-losing-holiday-shoppers-by-failing-to-plan-for-repeat-business-constant-contact/"
+    }
+  ],
+  "approved": false
+}

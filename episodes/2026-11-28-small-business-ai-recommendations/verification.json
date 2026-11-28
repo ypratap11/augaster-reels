@@ -1,0 +1,186 @@
+{
+  "title": "Holiday shoppers are asking AI chatbots for small-business gift ideas, and shops can take steps to get recommended",
+  "episode_number": 30,
+  "cta": "service",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://inc.com/sneha-saigal/75-percent-of-holiday-shoppers-want-to-buy-from-a-small-business-and-many-are-asking-ai-for-ideas-take-4-steps-to-get-recommended/91435732",
+      "name": "Inc. (Sneha Saigal, Expert Opinion column)",
+      "fetched": true,
+      "published": "Nov 25, 2026",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 1,
+      "url": "https://coloradosun.com/2026/11/27/black-friday-retail-ai-sales-saturday/",
+      "name": "Colorado Sun",
+      "fetched": false,
+      "published": "",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 2,
+      "url": "https://www.shopify.com/news/agentic-holiday-2026",
+      "name": "Shopify newsroom (Welcome to the first holiday season of the agentic era)",
+      "fetched": true,
+      "published": "October 6, 2026",
+      "kind": "primary"
+    },
+    {
+      "index": 3,
+      "url": "https://www.bcg.com/publications/2026/united-states-the-ai-powered-holiday-what-retailers-need-to-know",
+      "name": "BCG (The AI-Powered Holiday: What Retailers Need To Know for 2026)",
+      "fetched": true,
+      "published": "October 20, 2026 (page metadata: published 2026-10-16)",
+      "kind": "primary"
+    },
+    {
+      "index": 4,
+      "url": "https://www.constantcontact.com/blog/2026-holiday-marketing-statistics/",
+      "name": "Constant Contact blog (Holiday 2026 Small Business Now report)",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    },
+    {
+      "index": 5,
+      "url": "https://retail-insider.com/retail-insider/2026/11/small-businesses-risk-losing-holiday-shoppers-by-failing-to-plan-for-repeat-business-constant-contact/",
+      "name": "Retail Insider (Mario Toneguzzi)",
+      "fetched": true,
+      "published": "2026-11-03",
+      "kind": "original_reporting"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "A Constant Contact survey found about 75% of consumers are likely to try a small business they have never bought from before this holiday season. Constant Contact prints the exact figure as 75.2%.",
+      "supported_by": [
+        0,
+        4,
+        5
+      ],
+      "evidence": "Inc: 'about 75 percent of consumers said they're likely to try a small business they've never bought from before'. Constant Contact: '75.2% of consumers say they are likely to shop with a small business they have never purchased from before this holiday season'. Retail Insider: 75 per cent of consumers intend to shop at a new small business."
+    },
+    {
+      "claim": "The Constant Contact 75% figure measures willingness to try a NEW small business. It is not a measure of shoppers who 'want to buy from a small business' generally, which is how the Inc headline words it. It is also a multi-country figure (U.S., U.K., Canada, Australia, New Zealand), not US-only.",
+      "supported_by": [
+        4,
+        5
+      ],
+      "evidence": "Constant Contact: surveyed 'more than 4,000 small business owners and consumers across the U.S., U.K., Canada, Australia, and New Zealand'. Retail Insider: more than 1,800 small business owners and more than 2,600 consumers in those five countries."
+    },
+    {
+      "claim": "Shopify's 2026 Global Holiday Retail Report says 65% of shoppers say they will use AI for at least one shopping task this season.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Shopify: '65% of shoppers say they'll use AI for at least one shopping task this season'. Inc: 'about 65 percent of shoppers will use AI for at least one shopping task this season'."
+    },
+    {
+      "claim": "The 65% figure is about using AI for at least one shopping task. It is not specifically about asking AI for gift ideas, although the Inc headline and meta description frame it as 'turning to AI for gift ideas'. The Inc body text matches Shopify's wording.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Inc meta description: '65 percent of holiday shoppers turning to AI for gift ideas'. Inc body and Shopify both say 'at least one shopping task'."
+    },
+    {
+      "claim": "BCG's holiday survey found 56% of shoppers intend to shop with generative AI this Black Friday, up from 51% in 2025 and 35% in 2024.",
+      "supported_by": [
+        0,
+        3
+      ],
+      "evidence": "BCG: '56% intend to shop with Gen AI this Black Friday, up from 51% in 2025 and 35% in 2024'. Inc: 'BCG found that 56 percent of shoppers plan to shop with generative AI this Black Friday'."
+    },
+    {
+      "claim": "Some AI shopping tools can now complete purchases for the shopper, not just recommend products.",
+      "supported_by": [
+        0,
+        2,
+        3
+      ],
+      "evidence": "Inc: some AI tools help shoppers check out for them. Shopify: a shopper 'can ask an AI agent to find a product, compare it, and buy it'. BCG: AI platforms are 'now capable of executing online purchases'."
+    },
+    {
+      "claim": "AI recommendations draw on third-party sources such as reviews, news and social media. Inc advises small businesses to pursue third-party mentions (local guides, newsletters, podcasts) and real customer reviews.",
+      "supported_by": [
+        0,
+        3
+      ],
+      "evidence": "Inc: third-party mentions help 'AI models know their product better'. BCG: 'AI engines draw on third-party sources, including reviews, news, and social media'."
+    },
+    {
+      "claim": "Complete, accurate, readable product and business information on your own site is a baseline for being recommended by AI.",
+      "supported_by": [
+        0,
+        3
+      ],
+      "evidence": "Inc: ensure profile and website include accurate product info, hours, pricing, shipping and returns. BCG: 'Complete, readable product data is the baseline'; incomplete listings are ranked low or never surface."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Constant Contact's annual Small Business Now Holiday Report was reported on Nov 3, 2026 (Retail Insider publication date). Constant Contact's blog page prints no date. The 75% figure therefore predates the Nov 25 Inc column by several weeks.",
+      "supported_by": [
+        5
+      ],
+      "evidence": "Retail Insider page metadata: published 2026-11-03; it describes 'a new survey by marketing platform Constant Contact'. The Constant Contact blog does not print a date."
+    },
+    {
+      "claim": "Shopify published the post carrying the 65% figure on October 6, 2026. That is well before the Nov 25 Inc column, so the statistic is not new.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "Shopify page is dated October 6, 2026 (Insights category)."
+    },
+    {
+      "claim": "The BCG article is dated October 20, 2026 on the page (metadata publication time 2026-10-16). Its Black Friday figure comes from BCG's annual holiday survey and predates the Inc column.",
+      "supported_by": [
+        3
+      ],
+      "evidence": "BCG page: 'Local Article October 20, 2026'; meta article:published_time 2026-10-16."
+    },
+    {
+      "claim": "Shopify says 71% of regular AI users are more likely to choose an indie brand this year than last.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "Shopify: '71% of regular AI users are more likely to choose an indie brand this year than last year'. Not stated in the other readable sources."
+    },
+    {
+      "claim": "BCG says that in 46% of purchases where AI plays a role, AI introduces a brand the consumer would not otherwise have considered. It also says 63% of AI-assisted journeys expand the shopper's range of brand consideration.",
+      "supported_by": [
+        3
+      ],
+      "evidence": "BCG: 'in 46% of purchases where AI plays a role, it introduces a brand the consumer wouldn't otherwise have considered, and 63% of AI-assisted journeys expand the shopper's range of brand consideration'."
+    },
+    {
+      "claim": "Shoppers mostly use AI to research and compare rather than letting it buy for them. Shopify reports only one-third of shoppers say they trusted an AI agent to buy on their behalf.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "Shopify: 'Only one-third of shoppers say they trusted an AI agent to buy on their behalf'."
+    },
+    {
+      "claim": "Inc recommends four steps: audit what ChatGPT, Gemini, Perplexity or Claude recommend, add accurate profile and website info, add a gifting FAQ, and emphasize customer reviews and user-generated content. It also recommends seeking third-party mentions. This is the columnist's opinion; the column states it does not reflect Inc.com's views.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Inc: 'Expert Opinion by Sneha Saigal'; 'The opinions expressed here by Inc.com columnists are their own'."
+    },
+    {
+      "claim": "The Inc column is dated Nov 25, 2026.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Inc page shows 'Nov 25, 2026'; metadata published_time 2026-11-25T19:33:37+00:00."
+    },
+    {
+      "claim": "The Colorado Sun URL could not be fetched (url_not_allowed). A search snippet shows the headline 'How are local Colorado merchants are competing with AI this holiday? They're not.' The page was not read, so it supports no claims.",
+      "supported_by": [],
+      "evidence": "web_fetch returned url_not_allowed; only a search-result snippet was seen."
+    }
+  ]
+}

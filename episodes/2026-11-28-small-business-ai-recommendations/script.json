@@ -1,0 +1,72 @@
+{
+  "episode": "2026-11-28",
+  "series": "Augaster AI Digest",
+  "story": "Holiday shoppers are turning to AI, and small shops can take steps to get recommended",
+  "sources": [
+    {
+      "name": "Inc. (Sneha Saigal, Expert Opinion column)",
+      "url": "https://inc.com/sneha-saigal/75-percent-of-holiday-shoppers-want-to-buy-from-a-small-business-and-many-are-asking-ai-for-ideas-take-4-steps-to-get-recommended/91435732"
+    },
+    {
+      "name": "Shopify newsroom (Welcome to the first holiday season of the agentic era)",
+      "url": "https://www.shopify.com/news/agentic-holiday-2026"
+    },
+    {
+      "name": "BCG (The AI-Powered Holiday: What Retailers Need To Know for 2026)",
+      "url": "https://www.bcg.com/publications/2026/united-states-the-ai-powered-holiday-what-retailers-need-to-know"
+    },
+    {
+      "name": "Constant Contact blog (Holiday 2026 Small Business Now report)",
+      "url": "https://www.constantcontact.com/blog/2026-holiday-marketing-statistics/"
+    },
+    {
+      "name": "Retail Insider (Mario Toneguzzi)",
+      "url": "https://retail-insider.com/retail-insider/2026/11/small-businesses-risk-losing-holiday-shoppers-by-failing-to-plan-for-repeat-business-constant-contact/"
+    }
+  ],
+  "source_line": "Sources: Inc., Constant Contact, Retail Insider, Shopify, BCG",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Shoppers are turning to AI. Will it find you?",
+      "point": "How your shop gets recommended",
+      "narration": "Shoppers are turning to AI. Here is how your shop gets recommended."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "More shoppers plan to use AI this holiday",
+      "point": "BCG: 56% this Black Friday",
+      "narration": "BCG says fifty-six percent of shoppers plan to shop with generative AI this Black Friday."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "AI can buy for shoppers, not just suggest",
+      "point": "Draws on reviews, news, social media",
+      "narration": "Some AI tools can complete purchases. They draw on reviews, news and social media."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Your site is the baseline, but not enough",
+      "point": "The catch: outside mentions matter",
+      "narration": "Your site needs accurate, complete product details. The catch: outside reviews and mentions matter."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Fix your site, then earn mentions",
+      "point": "Local guides, newsletters, reviews",
+      "narration": "Our take: fix your site first, then earn local mentions and customer reviews."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER TECHNOLOGIES",
+      "title": "Want this set up for your business?",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Want this set up for your business? Link in bio."
+    }
+  ]
+}
