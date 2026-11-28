@@ -5,6 +5,7 @@ slug: "small-business-ai-recommendations"
 description: "AI is becoming part of how people shop for the holidays. BCG's holiday survey found 56% of shoppers intend to shop with generative AI this Black Friday, up f..."
 tags: ["SmallBusiness", "AIForBusiness", "HolidayShopping", "AIShopping", "SmallBusinessTips", "Ecommerce"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DgTRr27I-u8/"
 ---
 **What happened.** AI is becoming part of how people shop for the holidays. BCG's holiday survey found 56% of shoppers intend to shop with generative AI this Black Friday, up from 51% in 2025 and 35% in 2024. Shopify's 2026 Global Holiday Retail Report says 65% of shoppers will use AI for at least one shopping task this season. That figure covers any shopping task, not specifically asking for gift ideas. At the same time, a Constant Contact survey found about 75% of consumers (the exact figure is 75.2%) are likely to try a small business they have never bought from before this holiday season. That number measures willingness to try a new small business, and it is a multi-country figure covering the U.S., U.K., Canada, Australia and New Zealand.
 
