@@ -1,0 +1,64 @@
+{
+  "episode": "2026-11-28",
+  "series": "Augaster AI Digest",
+  "story": "Scamwise's holiday report finds AI-generated content on 74% of scam stores, with a new scam store reported every 3 minutes",
+  "sources": [
+    {
+      "name": "CBS News (MoneyWatch, Megan Cerullo)",
+      "url": "https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/"
+    },
+    {
+      "name": "Latin Times (Mayra Morales)",
+      "url": "https://www.latintimes.com/ai-built-fake-stores-black-friday-shopping-scams-601938"
+    },
+    {
+      "name": "Scamwise (Savi) Holiday Shopping Scam Report 2026 page",
+      "url": "https://scamwise.com/holiday-scam-report-2026"
+    }
+  ],
+  "source_line": "Sources: Latin Times, Scamwise, CBS News",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Scam stores are getting an AI upgrade",
+      "point": "74% used AI-generated content",
+      "narration": "Scam stores are getting an AI upgrade, and the numbers are wild."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "250K+ shopping sites analysed",
+      "point": "100K+ judged a likely scam",
+      "narration": "Scamwise analysed over two hundred fifty thousand shopping sites. More than one hundred thousand looked like scams."
+    },
+    {
+      "kind": "news",
+      "label": "THE KEY NUMBERS",
+      "title": "AI content on 74% of scam stores",
+      "point": "A new scam store every 3 minutes",
+      "narration": "AI-generated content appeared on seventy-four percent of scam stores. A new one is reported every three minutes."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Fake shops compete for your customers",
+      "point": "The catch: they can look polished",
+      "narration": "Fake shops compete for your customers. The catch: AI helps them look polished."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Make your store easy to verify",
+      "point": "Contact details and clear policies",
+      "narration": "Our take: make your store easy to verify. Show contact details and policies clearly."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}

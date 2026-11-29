@@ -1,0 +1,24 @@
+{
+  "duration_sec": 33.69,
+  "segments": 6,
+  "captions": 25,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-11-28-ai-fake-stores-shopping-agents/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "CBS News (MoneyWatch, Megan Cerullo)",
+      "url": "https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/"
+    },
+    {
+      "name": "Latin Times (Mayra Morales)",
+      "url": "https://www.latintimes.com/ai-built-fake-stores-black-friday-shopping-scams-601938"
+    },
+    {
+      "name": "Scamwise (Savi) Holiday Shopping Scam Report 2026 page",
+      "url": "https://scamwise.com/holiday-scam-report-2026"
+    }
+  ],
+  "approved": false
+}

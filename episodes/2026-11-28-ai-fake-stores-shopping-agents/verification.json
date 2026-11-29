@@ -1,0 +1,188 @@
+{
+  "title": "Scammers are using AI to clone online stores, and AI shopping assistants are sending shoppers to them",
+  "episode_number": 31,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/",
+      "name": "CBS News (MoneyWatch, Megan Cerullo)",
+      "fetched": true,
+      "published": "Updated on: November 27, 2026 / 9:38 AM EST",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 1,
+      "url": "https://www.latintimes.com/ai-built-fake-stores-black-friday-shopping-scams-601938",
+      "name": "Latin Times (Mayra Morales)",
+      "fetched": true,
+      "published": "Nov 28 2026, 2:26 PM EST",
+      "kind": "roundup"
+    },
+    {
+      "index": 2,
+      "url": "https://scamwise.com/holiday-scam-report-2026",
+      "name": "Scamwise (Savi) Holiday Shopping Scam Report 2026 page",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "AI-generated content appeared on 74% of scam stores. Scamwise defines a 'scam store' as a shopping site with a verdict of Definitely a Scam or Likely a Scam.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "Scamwise: '74% of scam stores used AI-generated content'. Latin Times: AI-generated content appeared on 74% of confirmed scam stores, citing Savi Security's report."
+    },
+    {
+      "claim": "Scamwise analysed more than 250K (250,000) shopping sites submitted from March 2026 through October 2026. More than 100K (100,000) were judged Definitely or Likely a Scam.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "Scamwise: '250K+ shopping sites analyzed', '100K+ judged Definitely or Likely a Scam', covering March 2026 through October 2026. Latin Times: more than 250,000 sites analysed between March and October 2026, with more than 100,000 classed as definitely or likely fraudulent."
+    },
+    {
+      "claim": "A never-before-seen scam store is reported to Scamwise every 3 minutes, which is about 500 new fake stores a day.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "Scamwise: 'reported every 3 minutes', 'about 500 new fake stores a day'. Latin Times: 'roughly every three minutes—around 500 per day'."
+    },
+    {
+      "claim": "The number of fake holiday-themed stores reported to Scamwise grew 5x (fivefold) over the 60 days leading into the season. Scamwise's chart labels this 'August to October'.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "Scamwise: 'grown 5x in the last 60 days' and '5x growth in holiday scam sites, August to October'. Latin Times: 'grew fivefold over the 60 days leading into the season'."
+    },
+    {
+      "claim": "Publication timing: CBS's article is dated Updated November 27, 2026. Latin Times is dated Nov 28 2026. The Scamwise page has no printed date but covers submissions through October 2026. The NordVPN data is as of Nov 3 and the Spokeo count as of Nov 15, so the underlying research is older than the coverage. A search listing suggested the NordVPN release was weeks earlier, but I did not fetch it.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "CBS: 'Updated on: November 27, 2026'. Latin Times: 'Published Nov 28 2026'. Scamwise: 'March 2026 through October 2026'. The original announcement dates of NordVPN, Podqi and Spokeo are unverified because my web tool use limit was exceeded before I could fetch those primary sources."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Scammers are using AI to build convincing copies of real online stores, in hours according to Spokeo's Harrison Tang.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "CBS: scammers are using AI to churn out convincing copies of real online stores. CBS says Tang described AI letting scammers build dupes 'in only hours'. Only one source, so not confirmed twice. Spokeo's own study was not fetched."
+    },
+    {
+      "claim": "Version A (Latin Times, attributed to Savi/Scamwise): 85% of fake holiday-themed stores disappear within two weeks of going live.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Latin Times: '85% of those stores disappear within two weeks of going live'. The Scamwise page I fetched does not state this figure, so it is not confirmed."
+    },
+    {
+      "claim": "Version B (Scamwise page): 7 in 10 fake stores are no longer live 90 days after being checked with Scamwise. 40% of scam stores were less than 90 days old when checked. This differs from Latin Times' 85%-in-two-weeks figure.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "Scamwise: '7 in 10 scam stores are no longer live 90 days after being checked with Scamwise'. Also 'Brand new 40% of scam stores were less than 90 days old'."
+    },
+    {
+      "claim": "At least 1 in 5 fake stores traced back to an ad on a major platform. 80% of ad fingerprints came from Google or Meta: search ads 42%, Meta 39%, other social 18%.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "Scamwise page, section 4 and its chart. Only one source."
+    },
+    {
+      "claim": "More than half of scam stores live on reputable platforms such as Shopify, Amazon, Etsy and eBay. myshopify.com is the most common scam store domain submitted, with nearly 10x the cases of every other platform combined.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "Scamwise page, 'Hijacking trust' section. Only one source."
+    },
+    {
+      "claim": "Scamwise says AI shopping agents are a new target for scam stores, because the old red flags fail for humans and machines. The page does not report a specific case of an AI assistant recommending a fake store.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "Scamwise: 'AI shoppers are the new target. The old red flags fail for humans and machines.' It also says a fake store can look like the best deal on the page. Latin Times quotes similar framing."
+    },
+    {
+      "claim": "More than 18% of AI bots' answers drew on a fake, infringing or invalid website. This comes from research by Podqi, which asked ChatGPT, Gemini, Perplexity and other tools where to buy particular brands.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "CBS: 'More than 18% of the AI bots' answers drew on a fake, infringing or invalid website.' The Podqi primary source was not fetched, so this is unconfirmed."
+    },
+    {
+      "claim": "Perplexity referred a Stussy query to us-stussy.com, a fake store, calling it the official site. The real site is stussy.com.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "CBS gives this example from the Podqi research. Only one source."
+    },
+    {
+      "claim": "As of Nov. 15, Spokeo had identified 65 distinct online stores mimicking the legitimate sites of 60 brand names. Examples include UGG, L.L. Bean, Converse and Stella McCartney. A fake Converse store uses converseshop.us.com.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "CBS, citing Spokeo's online shopping scam study. The Spokeo page was not fetched."
+    },
+    {
+      "claim": "CBS cites Microsoft research saying criminals can use AI to set up fraudulent e-commerce sites in mere minutes instead of days or weeks.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "CBS: 'Research from Microsoft shows...' The Microsoft source was not fetched."
+    },
+    {
+      "claim": "NordVPN's Threat Intelligence team found more than 10,000 counterfeit store domains built from a single shared website template. They impersonate 166 fashion and luxury brands across 26 countries. As of November 3, 1,574 were fully active.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Latin Times, attributing the figures to NordVPN's investigation. The NordVPN primary source was not fetched, so this is unconfirmed."
+    },
+    {
+      "claim": "The most impersonated brands in the NordVPN findings were Adidas (52 fraudulent domains) and Ralph Lauren (30). Dr. Martens also ranks among the top targets.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Latin Times, citing NordVPN. Only one source."
+    },
+    {
+      "claim": "In NordVPN's tests using local-language shopping queries, Perplexity recommended two of the counterfeit storefronts as trustworthy.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Latin Times: 'Perplexity recommended two of those counterfeit storefronts as trustworthy destinations'. Only one source, and NordVPN's own report was not fetched."
+    },
+    {
+      "claim": "Malwarebytes research: 42% of Gen Z respondents reported an AI-related shopping scam in the past year, versus 30% of Millennials, 22% of Gen X and 9% of Boomers and older. 28% of consumers overall reported one.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Latin Times, citing Malwarebytes. The primary source was not fetched."
+    },
+    {
+      "claim": "Gen blocked 114.2 million e-shop attacks in the first half of 2026. It blocked more than 45 million fake-shop attacks in Q4 2025.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Latin Times. Only one source, and these are Gen's own counts of blocked attacks."
+    },
+    {
+      "claim": "The Latin Times headline says 'AI Shopping Scams Are Up 129%'. The article body I fetched does not explain or source that 129% figure, so I could not verify what it measures.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Latin Times title/og:title. No supporting text found in the body. No other source states it."
+    }
+  ]
+}
