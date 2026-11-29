@@ -1,0 +1,20 @@
+{
+  "duration_sec": 34.21,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-11-29-aepd-privacy-ai-declaration/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "AEPD press release (Spanish Data Protection Agency)",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-y-su-red-de-grupos-de-investigacion-suscriben-declaracion-privacidad"
+    },
+    {
+      "name": "PPC Land",
+      "url": "https://ppc.land/spains-aepd-says-ai-using-personal-data-is-already-bound-by-eu-privacy-law/"
+    }
+  ],
+  "approved": false
+}

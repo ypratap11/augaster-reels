@@ -1,0 +1,166 @@
+{
+  "title": "Spain's data regulator and 100+ research groups publish privacy-and-AI research priorities",
+  "episode_number": 32,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-y-su-red-de-grupos-de-investigacion-suscriben-declaracion-privacidad",
+      "name": "AEPD press release (Spanish Data Protection Agency)",
+      "fetched": true,
+      "published": "26 de Noviembre de 2026",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://ppc.land/spains-aepd-says-ai-using-personal-data-is-already-bound-by-eu-privacy-law/",
+      "name": "PPC Land",
+      "fetched": true,
+      "published": "November 29, 2026",
+      "kind": "original_reporting"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "The AEPD announced on 26 November 2026 that it and its research network had signed a declaration setting out research priorities for privacy and new technologies.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD press release is dated 26 de Noviembre de 2026 and says they 'han suscrito' the Declaración. PPC Land: 'the agency announced on November 26, 2026'."
+    },
+    {
+      "claim": "The declaration is titled 'Declaración por una investigación en privacidad y nuevas tecnologías abierta, interdisciplinar y en red'.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "Both give the full Spanish title. PPC Land translates it as a declaration for open, interdisciplinary and networked research in privacy and new technologies."
+    },
+    {
+      "claim": "The signatories are the AEPD, acting through its Laboratorio de Privacidad, and the Red pública de grupos y proyectos de investigación sobre privacidad y tecnologías emergentes.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD: 'La AEPD, a través de su Laboratorio de Privacidad, y la Red pública de grupos y proyectos de investigación...han suscrito'. PPC Land gives the same description."
+    },
+    {
+      "claim": "The network has more than 100 groups and projects, from universities, research centres, foundations and other bodies across Spain.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD: 'integra más de 100 grupos y proyectos de universidades, centros de investigación, fundaciones y otras entidades de toda España'. PPC Land: 'more than 100 members from universities, research centres and foundations across Spain'."
+    },
+    {
+      "claim": "The network was launched in April 2026 as part of the AEPD's Laboratorio de Privacidad. PPC Land gives the date as April 22, 2026.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD: 'puesta en marcha por la AEPD en abril de 2026 como parte del Laboratorio de Privacidad'. PPC Land: 'The research network followed on April 22, 2026'. Only PPC Land gives the day."
+    },
+    {
+      "claim": "The declaration says data protection law already applies to AI systems that use personal data, from the training data to applications affecting people. AI-specific rules complement this framework.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD: data-protection rules are already mandatory for AI systems using personal data, and the specific AI rules complement the framework. PPC Land quotes section 2: 'fully applicable, without any need to wait for new regulatory provisions'; specific AI regulation 'complements this framework, but does not replace it'."
+    },
+    {
+      "claim": "The declaration proposes researching when an AI model retains information that identifies someone, how to exercise data-protection rights, how to respond to inaccurate content about real people, and what safeguards inferred sensitive data requires.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD lists these four questions in Spanish. PPC Land lists the same four as numbered research questions."
+    },
+    {
+      "claim": "The declaration says data protection rules already provide instruments and safeguards for research with personal data. It calls for common criteria, better coordination among researchers, ethics committees and data protection officers, specialist guidance and secure infrastructure.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD section 'Investigar con datos personales, con garantías'. PPC Land quotes section 4: 'Data protection rules provide specific instruments and safeguards for scientific research.'"
+    },
+    {
+      "claim": "The declaration says AI can be used as a research tool, but only with rigour, verification of results and control of errors and biases.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD: 'utilizarla con rigor, verificando sus resultados y controlando errores y sesgos'. PPC Land quotes section 3: 'methodological rigour, verification of results, control of errors and biases'."
+    },
+    {
+      "claim": "The declaration names health, public administration, employment, education and emerging technologies as priority areas. The AEPD release also lists public health and biomedical research.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD: 'la sanidad, la salud pública y la investigación biomédica, el uso de datos en las administraciones públicas, el empleo, la educación y las tecnologías emergentes'. PPC Land section 5 summary lists health, public administration, employment, education and emerging technologies."
+    },
+    {
+      "claim": "The declaration says neurotechnologies already have data protection safeguards. It proposes studying reinforced protection for data that reveals a lot about a person, such as some neurodata.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD: data protection 'ofrece ya garantías concretas' for neurotechnologies, and it proposes 'protección reforzada' for some neurodata. PPC Land notes neurotechnologies already come with safeguards and says the text asks for 'reinforced limits' to be studied for neurodata."
+    },
+    {
+      "claim": "The declaration sees the Commission's Digital Omnibus proposals to reform the GDPR as an opportunity to analyse their effects. It says to distinguish legislative proposals from law in force.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD: 'propuestas de reforma del RGPD incluidas en el Ómnibus digital...distinguiendo siempre entre propuestas legislativas y Derecho vigente'. PPC Land quotes section 6: 'without confusing legislative proposals with law in force'."
+    },
+    {
+      "claim": "The declaration proposes turning the network into a shared agenda of projects. This includes finding partners for national and European calls, working groups and joint publications.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "AEPD section 'De la Red a los proyectos'. PPC Land section 9: 'Our purpose is to move from mutual knowledge to shared research'."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "The declaration has nine numbered sections. It is a joint statement of research priorities, not binding and not an AEPD guideline.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "PPC Land: 'organised into nine numbered sections'. It calls the text 'not an AEPD guideline, an enforcement criterion or a binding interpretation'. The AEPD release does not state the number of sections or the legal status."
+    },
+    {
+      "claim": "The document carries only the date 'November 2026', with no day. It names no individual signatories. The draft was put to consultation among the network's groups.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "PPC Land: 'It carries the date \"November 2026\" and no day'; 'Neither the press release nor the declaration names an individual signatory'; 'The draft text was put to consultation among the Network's Groups.'"
+    },
+    {
+      "claim": "The AEPD Laboratory was launched on December 10, 2025 under the agency's 2025-2030 strategic plan.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "PPC Land: 'The AEPD launched its Laboratory on December 10, 2025... under its 2025-2030 strategic plan'. The AEPD page fetched here does not state the date."
+    },
+    {
+      "claim": "The network had 'nearly a hundred' groups and projects at its April 2026 launch, passed 100 by July 23, 2026, and PPC Land counted 107 directory entries on November 29, 2026.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "PPC Land: launch with 'nearly a hundred' teams; 'By July 23, 2026... the count had passed 100'; 'showed 107 entries' when PPC Land checked on November 29, 2026. The AEPD page only says 'más de 100'."
+    },
+    {
+      "claim": "The AEPD points to the Revista de Privacidad, Innovación y Tecnología and the Laboratory's blog as channels for disseminating the work.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "AEPD: 'destaca el papel de la Revista de Privacidad, Innovación y Tecnología, impulsada por la AEPD, y del Blog del Laboratorio'."
+    }
+  ]
+}

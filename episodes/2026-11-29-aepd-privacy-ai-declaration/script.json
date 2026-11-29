@@ -1,0 +1,60 @@
+{
+  "episode": "2026-11-29",
+  "series": "Augaster AI Digest",
+  "story": "Spain's data regulator and 100+ research groups publish privacy-and-AI research priorities",
+  "sources": [
+    {
+      "name": "AEPD press release (Spanish Data Protection Agency)",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-y-su-red-de-grupos-de-investigacion-suscriben-declaracion-privacidad"
+    },
+    {
+      "name": "PPC Land",
+      "url": "https://ppc.land/spains-aepd-says-ai-using-personal-data-is-already-bound-by-eu-privacy-law/"
+    }
+  ],
+  "source_line": "Sources: AEPD (Spanish Data Protection Agency), PPC Land",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Spain just set AI privacy research priorities",
+      "point": "Why small businesses should care",
+      "narration": "Spain's privacy regulator just set AI research priorities. Here's why you should care."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "AEPD + 100+ research groups sign a declaration",
+      "point": "Signed 26 November 2026",
+      "narration": "The AEPD and over one hundred Spanish research groups signed a joint declaration."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Data protection law already covers AI",
+      "point": "From training data onward",
+      "narration": "It says data protection law already applies to AI using personal data, including training data."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Privacy rules already apply to your AI tools",
+      "point": "The catch: priorities, not new rules",
+      "narration": "If your AI tools use customer data, privacy law already applies. The catch: these are priorities, not new rules."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Ask your AI vendors about personal data",
+      "point": "",
+      "narration": "Our take: ask your AI vendors how they handle personal data."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}
