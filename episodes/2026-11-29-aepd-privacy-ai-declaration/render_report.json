@@ -16,5 +16,6 @@
       "url": "https://ppc.land/spains-aepd-says-ai-using-personal-data-is-already-bound-by-eu-privacy-law/"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }

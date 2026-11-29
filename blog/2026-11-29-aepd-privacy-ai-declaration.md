@@ -5,6 +5,7 @@ slug: "aepd-privacy-ai-declaration"
 description: "On 26 November 2026, Spain's data protection agency, the AEPD, announced that it and its research network had signed a declaration setting out research prior..."
 tags: ["AI", "Privacy", "GDPR", "DataProtection", "SmallBusiness", "AIPrivacy"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DgVuxKngVKu/"
 ---
 **What happened.** On 26 November 2026, Spain's data protection agency, the AEPD, announced that it and its research network had signed a declaration setting out research priorities for privacy and new technologies. It is titled "Declaración por una investigación en privacidad y nuevas tecnologías abierta, interdisciplinar y en red". The signatories are the AEPD, acting through its Laboratorio de Privacidad, and the Red pública de grupos y proyectos de investigación sobre privacidad y tecnologías emergentes. That network has more than 100 groups and projects from universities, research centres, foundations and other bodies across Spain. It was launched in April 2026 as part of the Laboratorio de Privacidad; PPC Land gives the date as April 22, 2026.
 
