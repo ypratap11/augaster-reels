@@ -5,6 +5,7 @@ slug: "ai-fake-stores-shopping-agents"
 description: "Scamwise's Holiday Shopping Scam Report 2026 analysed more than 250,000 shopping sites submitted from March 2026 through October 2026. More than 100,000 of t..."
 tags: ["AI", "SmallBusiness", "Ecommerce", "OnlineScams", "HolidayShopping", "CyberSecurity"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DgT1pOMucd5/"
 ---
 **What happened.** Scamwise's Holiday Shopping Scam Report 2026 analysed more than 250,000 shopping sites submitted from March 2026 through October 2026. More than 100,000 of them were judged Definitely a Scam or Likely a Scam. Scamwise uses those two verdicts to define a "scam store".
 

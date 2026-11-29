@@ -20,5 +20,6 @@
       "url": "https://scamwise.com/holiday-scam-report-2026"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }
