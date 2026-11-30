@@ -5,6 +5,7 @@ slug: "rocket-ai-builder-shutdown"
 description: "Rocket, an Indian AI app builder and vibe-coding platform, is shutting down on December 31 (2026). The company emailed users and told them to download their ..."
 tags: ["AI", "SmallBusiness", "VibeCoding", "AppBuilder", "Startups", "BusinessTips"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DgWYvOLhUwu/"
 ---
 **What happened.** Rocket, an Indian AI app builder and vibe-coding platform, is shutting down on December 31 (2026). The company emailed users and told them to download their code and data before the shutdown date.
 
