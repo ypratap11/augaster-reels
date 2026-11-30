@@ -1,0 +1,96 @@
+1
+00:00:00,100 --> 00:00:01,163
+An AI app builder
+
+2
+00:00:01,163 --> 00:00:02,386
+is shutting down. Is
+
+3
+00:00:02,386 --> 00:00:03,343
+your code safe?
+
+4
+00:00:03,643 --> 00:00:05,495
+Rocket, an Indian vibe-coding
+
+5
+00:00:05,495 --> 00:00:07,347
+platform, shuts down December
+
+6
+00:00:07,347 --> 00:00:09,373
+thirty-first. Users were emailed
+
+7
+00:00:09,373 --> 00:00:10,820
+to download their code
+
+8
+00:00:10,820 --> 00:00:11,515
+and data.
+
+9
+00:00:11,815 --> 00:00:13,370
+Its spokesperson blames a
+
+10
+00:00:13,370 --> 00:00:15,148
+cancelled funding round after
+
+11
+00:00:15,148 --> 00:00:16,703
+the CEO's serious medical
+
+12
+00:00:16,703 --> 00:00:17,425
+condition.
+
+13
+00:00:17,725 --> 00:00:18,759
+If your app lives
+
+14
+00:00:18,759 --> 00:00:20,051
+on Rocket, export now.
+
+15
+00:00:20,051 --> 00:00:21,447
+The catch: platforms can
+
+16
+00:00:21,447 --> 00:00:22,739
+vanish with your work.
+
+17
+00:00:23,039 --> 00:00:24,053
+Our take: keep your
+
+18
+00:00:24,053 --> 00:00:25,390
+own backups, whatever tool
+
+19
+00:00:25,390 --> 00:00:25,897
+you use.
+
+20
+00:00:26,197 --> 00:00:27,782
+Full breakdown and sources
+
+21
+00:00:27,782 --> 00:00:29,038
+on augaster dot com.
+
+22
+00:00:29,038 --> 00:00:30,076
+Want this set up
+
+23
+00:00:30,076 --> 00:00:31,496
+for your business? Link
+
+24
+00:00:31,496 --> 00:00:32,043
+in bio.
+

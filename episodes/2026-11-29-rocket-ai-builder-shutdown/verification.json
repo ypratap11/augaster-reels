@@ -1,0 +1,148 @@
+{
+  "title": "Rocket, an AI app builder, is shutting down Dec 31 and tells users to export their code",
+  "episode_number": 33,
+  "cta": "service",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "name": "TechCrunch (Jagmeet Singh)",
+      "fetched": true,
+      "published": "November 29, 2026",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 1,
+      "url": "https://dailyaicaffeinenobs.substack.com/p/todays-real-ai-news-30-nov-26",
+      "name": "Daily AI Caffeine (No BS) newsletter",
+      "fetched": true,
+      "published": "Nov 30, 2026",
+      "kind": "roundup"
+    },
+    {
+      "index": 2,
+      "url": "https://www.rocket.new/",
+      "name": "Rocket.new homepage",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    },
+    {
+      "index": 3,
+      "url": "https://www.newsbytesapp.com/news/science/ai-vibe-coding-start-up-rocket-new-shutting-down-by-december-end/story",
+      "name": "NewsBytes",
+      "fetched": true,
+      "published": "Nov 29, 2026",
+      "kind": "roundup"
+    },
+    {
+      "index": 4,
+      "url": "https://ecommerceparadise.com/rocket-new-shuts-down/",
+      "name": "Ecommerce Paradise",
+      "fetched": true,
+      "published": "",
+      "kind": "roundup"
+    },
+    {
+      "index": 5,
+      "url": "https://the420.in/indian-ai-startup-rocket-new-shuts-down-after-funding-talks-collapse/",
+      "name": "The420.in",
+      "fetched": true,
+      "published": "Last updated: November 29, 2026",
+      "kind": "roundup"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "Rocket, an Indian AI app builder (vibe-coding platform), is shutting down on December 31 (2026).",
+      "supported_by": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "evidence": "[0] Rocket said in a notice emailed to users that it would shut down on December 31. [3] 'The last day of access will be December 31, 2026.' [4] Quotes the email: platform 'will close on December 31, 2026'. [5] Rocket will shut down its platform on December 31, 2026. [1] is a headline-only link to [0] and states no details."
+    },
+    {
+      "claim": "Rocket told users in an email to download their code and data before the shutdown date.",
+      "supported_by": [
+        0,
+        3,
+        5
+      ],
+      "evidence": "[0] Rocket 'urged them to download their code and data before that date'. [3] The company urged users to download projects and data well in advance and to export projects and migrate websites. [5] Advised customers to download projects and arrange alternative hosting before the deadline."
+    },
+    {
+      "claim": "Rocket has stopped accepting new purchases. It shows the shutdown date on its website when users try to buy a plan.",
+      "supported_by": [
+        0,
+        3,
+        4
+      ],
+      "evidence": "[0] Shutdown date is displayed when users try to purchase a plan, and new purchases have stopped. [3] New sign-ups, subscriptions, renewals, plan changes and token top-ups have stopped. [4] Same list, paused 'Now'."
+    },
+    {
+      "claim": "Rocket's spokesperson says the wind-down followed investors canceling a planned funding round after co-founder and CEO Vishal Virani suffered a serious medical condition in late September. The startup then had 'only a couple of months of runway left'.",
+      "supported_by": [
+        0,
+        5
+      ],
+      "evidence": "[0] Spokesperson told TechCrunch the round was canceled after Virani's medical event in late September, with only a couple of months of runway left. [5] Repeats the company's account to TechCrunch that investors canceled the funding after Virani's September medical emergency. [3] says only that the company attributes the fundraising delay to Virani's health."
+    },
+    {
+      "claim": "Moneycontrol reported that Rocket had sought $40 million to $50 million at a valuation of around $500 million. It reported that Rocket had presented annual recurring revenue of about $60 million, but due diligence put the figure in the single-digit millions.",
+      "supported_by": [
+        0,
+        3,
+        5
+      ],
+      "evidence": "[0] Rocket had been seeking $40 million to $50 million at a valuation of around $500 million and presented ARR of about $60 million, but due diligence reportedly put it in the single-digit millions. [3] Same figures, attributed to Moneycontrol, with EY doing the due diligence. [5] Same, citing Moneycontrol's November 18 investigation. I could not fetch Moneycontrol itself (url_not_allowed)."
+    },
+    {
+      "claim": "Rocket disputes the reported revenue discrepancies. It says its revenue reporting follows industry standards and that due diligence was incomplete because of Virani's health.",
+      "supported_by": [
+        0,
+        3,
+        5
+      ],
+      "evidence": "[0] Rocket says there was 'no mismatch' between revenue received, accounted for and reported, and that due diligence remained incomplete. [3] Rocket has disputed the allegations. [5] Rocket rejected the allegations and said due diligence was incomplete."
+    },
+    {
+      "claim": "Rocket claims more than 1.5 million people have used or tried its platform. The 1.5 million figure is a cumulative total of people who have tried it, not active users.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "[0] The startup claims on its website that more than 1.5 million people have used its platform. [2] The homepage says '1.5 million people have tried Rocket across 180 countries.'"
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "The shutdown email went to users on November 28, 2026. TechCrunch reported the shutdown on November 29, 2026, and the roundup mentioned it on Nov 30, 2026. The announcement is therefore 1-2 days older than the roundup date.",
+      "supported_by": [
+        3,
+        4,
+        5
+      ],
+      "evidence": "[3] The company informed users via email on November 28. [4] Rocket told users on November 28 that it will shut down on December 31, 2026. [5] Informed users by email on November 28; reported Sunday, November 29. [0] does not give the email date but is dated Nov 29, 2026."
+    },
+    {
+      "claim": "Users can keep building with remaining credits until December 5. After that, credit-consuming features are disabled. Project downloads and website publishing stay available until the December 31 shutdown.",
+      "supported_by": [
+        3,
+        4,
+        5
+      ],
+      "evidence": "[3] Platform features usable until December 5 with remaining tokens or credits; after that, credit features are disabled, but project downloads and website publishing remain until December 31. [4] Last build day December 5; credit features switch off December 6; downloads, publishing, GitHub sync and Android APK downloads stay available until Dec 31. [5] Same timeline. Note: [0] does not state these dates, and no original-reporting or primary source for the December 5 date was readable."
+    },
+    {
+      "claim": "Rocket promised refunds to users who paid for subscription periods extending beyond December 5. Refunds go to the original payment method and are expected to be processed before December 31.",
+      "supported_by": [
+        3,
+        4,
+        5
+      ],
+      "evidence": "[3] Refunds processed before December 31 and credited to the original payment method. [4] Refunds cover subscription time paid past December 5. [5] Same. Note: [0] does not mention refunds."
+    }
+  ]
+}

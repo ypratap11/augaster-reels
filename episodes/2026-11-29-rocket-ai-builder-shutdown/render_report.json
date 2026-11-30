@@ -1,0 +1,32 @@
+{
+  "duration_sec": 32.24,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-11-29-rocket-ai-builder-shutdown/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "TechCrunch (Jagmeet Singh)",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
+    {
+      "name": "Rocket.new homepage",
+      "url": "https://www.rocket.new/"
+    },
+    {
+      "name": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/science/ai-vibe-coding-start-up-rocket-new-shutting-down-by-december-end/story"
+    },
+    {
+      "name": "Ecommerce Paradise",
+      "url": "https://ecommerceparadise.com/rocket-new-shuts-down/"
+    },
+    {
+      "name": "The420.in",
+      "url": "https://the420.in/indian-ai-startup-rocket-new-shuts-down-after-funding-talks-collapse/"
+    }
+  ],
+  "approved": false
+}

@@ -1,0 +1,72 @@
+{
+  "episode": "2026-11-29",
+  "series": "Augaster AI Digest",
+  "story": "Rocket, an AI app builder, is shutting down on December 31 and tells users to export their code",
+  "sources": [
+    {
+      "name": "TechCrunch (Jagmeet Singh)",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    },
+    {
+      "name": "Rocket.new homepage",
+      "url": "https://www.rocket.new/"
+    },
+    {
+      "name": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/science/ai-vibe-coding-start-up-rocket-new-shutting-down-by-december-end/story"
+    },
+    {
+      "name": "Ecommerce Paradise",
+      "url": "https://ecommerceparadise.com/rocket-new-shuts-down/"
+    },
+    {
+      "name": "The420.in",
+      "url": "https://the420.in/indian-ai-startup-rocket-new-shuts-down-after-funding-talks-collapse/"
+    }
+  ],
+  "source_line": "Sources: TechCrunch, NewsBytes, Ecommerce Paradise, The420.in",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "An AI app builder is shutting down",
+      "point": "Is your code safe?",
+      "narration": "An AI app builder is shutting down. Is your code safe?"
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "Rocket shuts down December 31",
+      "point": "Export your code and data",
+      "narration": "Rocket, an Indian vibe-coding platform, shuts down December thirty-first. Users were emailed to download their code and data."
+    },
+    {
+      "kind": "news",
+      "label": "WHY IT'S CLOSING",
+      "title": "Funding round cancelled",
+      "point": "New purchases already stopped",
+      "narration": "Its spokesperson blames a cancelled funding round after the CEO's serious medical condition."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Apps on Rocket need a plan now",
+      "point": "The catch: platforms can vanish",
+      "narration": "If your app lives on Rocket, export now. The catch: platforms can vanish with your work."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Keep your own backups",
+      "point": "Whatever tool you use",
+      "narration": "Our take: keep your own backups, whatever tool you use."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER TECHNOLOGIES",
+      "title": "Want this set up for your business?",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Want this set up for your business? Link in bio."
+    }
+  ]
+}
