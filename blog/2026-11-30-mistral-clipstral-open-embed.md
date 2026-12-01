@@ -5,6 +5,7 @@ slug: "mistral-clipstral-open-embed"
 description: "On November 30, 2026, Mistral released Mistral Multimodal Embed, also called Clipstral. It is an open-weight model that embeds images, videos and multilingua..."
 tags: ["AI", "Mistral", "OpenSource", "SmallBusiness", "VisualSearch", "MachineLearning"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DgZLPAAxh9x/"
 ---
 **What happened.** On November 30, 2026, Mistral released Mistral Multimodal Embed, also called Clipstral. It is an open-weight model that embeds images, videos and multilingual text into one shared embedding space. Mistral describes it as a 1.2B-parameter model. The exact count is 1.24B, made up of a 409M vision transformer, a 50M spatio-temporal encoder for video and a 783M text encoder.
 

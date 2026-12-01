@@ -16,5 +16,6 @@
       "url": "https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }
