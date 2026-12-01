@@ -1,0 +1,20 @@
+{
+  "duration_sec": 32.18,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-11-30-mistral-clipstral-open-embed/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "Mistral blog (Introducing Mistral Multimodal Embed)",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+      "name": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/"
+    }
+  ],
+  "approved": false
+}

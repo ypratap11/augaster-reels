@@ -1,0 +1,60 @@
+{
+  "episode": "2026-11-30",
+  "series": "Augaster AI Digest",
+  "story": "Mistral releases Clipstral, an open-weight model that makes photos and videos searchable",
+  "sources": [
+    {
+      "name": "Mistral blog (Introducing Mistral Multimodal Embed)",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+      "name": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/"
+    }
+  ],
+  "source_line": "Sources: Mistral blog, TestingCatalog",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Search photos and videos by typing",
+      "point": "Mistral's Clipstral, open-weight",
+      "narration": "Search your photos and videos by just typing a sentence."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "Mistral releases Clipstral",
+      "point": "November 30, 2026",
+      "narration": "Mistral released Clipstral, an open-weight model, on November thirtieth, twenty twenty-six."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "One shared space for media and text",
+      "point": "Query by sentence, photo or clip",
+      "narration": "It puts images, video and text in one shared space. Search with a sentence, photo or clip."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Searchable media, but you need a GPU",
+      "point": "Runs on one H100 or H200",
+      "narration": "Your product photos and clips could become searchable. The catch: it needs a high-end GPU."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Test it before you rely on it",
+      "point": "Benchmarks are Mistral's own",
+      "narration": "Our take: have a developer test it. The licence is open, but Mistral's benchmark claims are its own."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}

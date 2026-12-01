@@ -1,0 +1,96 @@
+1
+00:00:00,100 --> 00:00:01,302
+Search your photos and
+
+2
+00:00:01,302 --> 00:00:02,456
+videos by just typing
+
+3
+00:00:02,456 --> 00:00:03,129
+a sentence.
+
+4
+00:00:03,429 --> 00:00:05,096
+Mistral released Clipstral, an
+
+5
+00:00:05,096 --> 00:00:06,763
+open-weight model, on November
+
+6
+00:00:06,763 --> 00:00:08,379
+thirtieth, twenty twenty-six.
+
+7
+00:00:08,679 --> 00:00:10,068
+It puts images, video
+
+8
+00:00:10,068 --> 00:00:11,109
+and text in one
+
+9
+00:00:11,109 --> 00:00:12,730
+shared space. Search with
+
+10
+00:00:12,730 --> 00:00:14,061
+a sentence, photo or
+
+11
+00:00:14,061 --> 00:00:14,524
+clip.
+
+12
+00:00:14,824 --> 00:00:16,258
+Your product photos and
+
+13
+00:00:16,258 --> 00:00:18,079
+clips could become searchable.
+
+14
+00:00:18,079 --> 00:00:19,292
+The catch: it needs
+
+15
+00:00:19,292 --> 00:00:20,285
+a high-end GPU.
+
+16
+00:00:20,585 --> 00:00:21,582
+Our take: have a
+
+17
+00:00:21,582 --> 00:00:22,894
+developer test it. The
+
+18
+00:00:22,894 --> 00:00:24,101
+licence is open, but
+
+19
+00:00:24,101 --> 00:00:25,832
+Mistral's benchmark claims are
+
+20
+00:00:25,832 --> 00:00:26,409
+its own.
+
+21
+00:00:26,709 --> 00:00:28,446
+Full breakdown and sources
+
+22
+00:00:28,446 --> 00:00:29,823
+on augaster dot com.
+
+23
+00:00:29,823 --> 00:00:31,619
+Follow for weekly practical
+
+24
+00:00:31,619 --> 00:00:31,979
+AI.
+

@@ -1,0 +1,178 @@
+{
+  "title": "Mistral releases Clipstral, a free open-weight model that makes photos and videos searchable",
+  "episode_number": 34,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "name": "Mistral blog (Introducing Mistral Multimodal Embed)",
+      "fetched": true,
+      "published": "November 30, 2026",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-30",
+      "name": "Kelly Abbott, This is not Average (AI Frontier Daily)",
+      "fetched": true,
+      "published": "Nov 30, 2026",
+      "kind": "roundup"
+    },
+    {
+      "index": 2,
+      "url": "https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/",
+      "name": "TestingCatalog",
+      "fetched": true,
+      "published": "30 Nov 2026",
+      "kind": "original_reporting"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "Mistral released Mistral Multimodal Embed, aka Clipstral, an open-weight model that embeds images, videos and multilingual text into one shared embedding space.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"Today, we're releasing Mistral Multimodal Embed, aka Clipstral, an open-weight model that embeds images, videos and multilingual text into one shared embedding space.\" TestingCatalog says the same and embeds Mistral's tweet.[1] only gives a one-line mention: a small open-weight model for image and video search."
+    },
+    {
+      "claim": "The release was announced on November 30, 2026 (Mistral blog post dated November 30, 2026; Mistral's tweets dated November 30, 2026). The announcement is not older than the roundup implies.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral blog is dated November 30, 2026. TestingCatalog is dated 30 Nov 2026 and quotes Mistral AI tweets dated November 30, 2026."
+    },
+    {
+      "claim": "Mistral describes the model as 1.2B parameters. The exact count is 1.24B: a 409M vision transformer, a 50M spatio-temporal encoder for video, and a 783M text encoder.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"Clipstral has 1.24B parameters: a 409M vision transformer, a 50M spatio-temporal encoder for video and a 783M text encoder.\" TestingCatalog gives the same split."
+    },
+    {
+      "claim": "The weights and inference code are available on Hugging Face under the Apache 2.0 licence. A technical report is also published. Neither source states a price; the weights are openly licensed. Neither source uses the word 'free', and no hosted-API pricing is given.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: weights and inference code are on Hugging Face under the Apache 2.0 licence, together with the technical report. TestingCatalog: out now on Hugging Face under Apache 2.0."
+    },
+    {
+      "claim": "Mistral says that at 1.2B parameters it has the strongest image and video retrieval performance among open-weight multimodal models with up to 4B parameters. This is Mistral's own claim.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"delivers the strongest image and video retrieval performance among open-weight multimodal models with up to 4B parameters\". TestingCatalog: \"Mistral says it delivers the strongest image and video retrieval performance\" in the same group."
+    },
+    {
+      "claim": "Mistral compared Clipstral with 14 open-weight encoders on 37 benchmarks. The benchmarks cover image retrieval, image classification, video retrieval and video classification, under a unified protocol.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"We compare Clipstral with 14 open-weight encoders under a unified protocol: 37 benchmarks\". TestingCatalog repeats the 14 encoders and 37 benchmarks."
+    },
+    {
+      "claim": "Among larger models, only Qwen3-VL-Embedding and PE-Core-G score higher in specific categories. Mistral says no smaller open model scores higher on both image and video retrieval and classification.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: only Qwen3-VL-Embedding (8B in retrieval, 2B and 8B in video classification) and PE-Core-G (image classification) score higher. TestingCatalog: no smaller open model scored higher on both."
+    },
+    {
+      "claim": "Headline benchmark figures: image retrieval 80.2 mean R@1; long-text retrieval 71.2 R@1; multilingual XM3600 (36 languages) 59.7 R@1. Mistral states these are the best among models up to 4B. R@1 is recall@1, how often the first result is correct.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral charts show 80.2% image retrieval, 71.2 long-context retrieval, 59.7 on XM3600. Mistral's tweet quoted by TestingCatalog: \"Image retrieval: 80.2 mean R@1, best up to 4B. Long-text retrieval: 71.2 R@1 ... 59.7 R@1\"."
+    },
+    {
+      "claim": "On XM3600 (captions in 36 languages), Clipstral reaches 59.7 R@1 over all languages. Its score in the 35 non-English languages matches English (59.7 vs 57.8).",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"Clipstral reaches 59.7 R@1 over all languages ... (59.7 vs 57.8)\". TestingCatalog repeats this."
+    },
+    {
+      "claim": "The model reads images and video clips at native resolution and aspect ratio. Its performance stays consistent from 224 to 1036 pixels. Video clips use 16 frames.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"consistent from 224 to 1036 px\"; spec table says video clips (16 frames). TestingCatalog: native resolution and aspect ratio, 16 frames per video clip, 224 to 1036 pixels."
+    },
+    {
+      "claim": "Text can be of any length with no fixed limit, using a multilingual tokenizer with 131k entries. Mistral says most existing encoders cap text at 32 to 77 tokens and support only English, and many don't handle video.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"a 131k-entry multilingual tokenizer and no fixed context limit\"; most cap text at 32-77 tokens. TestingCatalog repeats this."
+    },
+    {
+      "claim": "Embeddings are 1024-dimensional. The model is an image-video-text dual encoder (contrastive embedding model).",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral spec table: Embedding size 1024; Type image-video-text dual encoder. TestingCatalog: all producing 1,024-dimensional embeddings; dual encoder."
+    },
+    {
+      "claim": "Embedding images, videos and text in a shared space makes media collections searchable. A query can be a sentence, a photo, or a video clip. Search, classification and deduplication reduce to a nearest-neighbour lookup.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"makes large media collections searchable. A search query can be an image or video similar to the desired items, or a sentence.\" TestingCatalog: a query can be a sentence, a photo, or a video clip; nearest-neighbor lookup."
+    },
+    {
+      "claim": "Listed uses: text-to-image and text-to-video search, visual search with a photo of an object, zero-shot classification with categories written as text, and dataset curation (near-duplicates, mismatched captions).",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral's 'What you can build with it' list. TestingCatalog lists the same four uses."
+    },
+    {
+      "claim": "Clipstral runs on a single NVIDIA H100 or H200 GPU, so it can be deployed on-premise or in a company's VPC.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"Clipstral runs on a single NVIDIA H100 or H200 GPU, so it can be deployed on-premise or in your VPC\". TestingCatalog says the same."
+    },
+    {
+      "claim": "Latency was timed on a single NVIDIA H200 GPU in bfloat16 with torch.compile at 448 px. Mistral says no model is both faster and higher-scoring in all four task groups.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"on a single NVIDIA H200 GPU in bfloat16 with torch.compile, at 448 px. In all four task groups, no model is both faster and higher-scoring.\" TestingCatalog: no model was both faster and higher-scoring on a single H200."
+    },
+    {
+      "claim": "Mistral says it is already fine-tuning Clipstral through Mistral Forge for domain-specific retrieval and classification. Customers who want to adapt it are asked to contact Mistral.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Mistral: \"We are already fine-tuning Clipstral through Mistral Forge for domain-specific retrieval and classification\"; contact us. TestingCatalog repeats this."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "The roundup dates the release as 'Sun-Mon, Nov 29-30, 2026'. This is a slightly different date range from the primary source's single date of November 30, 2026.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Substack: \"Mistral releases Clipstral, a small open-weight model for image and video search ... (Sun-Mon, Nov 29-30, 2026)\"."
+    }
+  ]
+}
