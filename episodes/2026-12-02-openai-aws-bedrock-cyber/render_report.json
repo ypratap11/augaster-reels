@@ -1,0 +1,24 @@
+{
+  "duration_sec": 38.75,
+  "segments": 6,
+  "captions": 25,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-12-02-openai-aws-bedrock-cyber/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "OpenAI newsroom: OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+      "name": "Cyber Security News (Abinaya)",
+      "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/"
+    },
+    {
+      "name": "The Neuron (Corey Noles)",
+      "url": "https://www.theneuron.ai/news/aws-and-openai-bring-gpt-6-cyber-to-bedrock-and-engineers-to-customer-teams/"
+    }
+  ],
+  "approved": false
+}

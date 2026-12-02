@@ -1,0 +1,203 @@
+{
+  "title": "OpenAI and AWS expand partnership: GPT-6 Cyber models on Amazon Bedrock, $50,000 credits for eligible customers",
+  "episode_number": 36,
+  "cta": "service",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "name": "OpenAI newsroom: OpenAI and AWS expand partnership at re:Invent",
+      "fetched": true,
+      "published": "December 1, 2026",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/",
+      "name": "Cyber Security News (Abinaya)",
+      "fetched": true,
+      "published": "December 2, 2026",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 2,
+      "url": "https://www.theneuron.ai/news/aws-and-openai-bring-gpt-6-cyber-to-bedrock-and-engineers-to-customer-teams/",
+      "name": "The Neuron (Corey Noles)",
+      "fetched": true,
+      "published": "Dec 1, 2026",
+      "kind": "original_reporting"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "OpenAI and AWS announced an expanded partnership on December 1, 2026, tied to AWS re:Invent.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] Dated December 1, 2026, titled 'OpenAI and AWS expand partnership at re:Invent'. [1] 'OpenAI announced GPT-6.2 Cyber on December 1, 2026, as part of an expanded partnership with Amazon Web Services'. [2] Dated Dec 1, 2026, 'At AWS re:Invent in Las Vegas...'."
+    },
+    {
+      "claim": "Eligible AWS customers can now access GPT-6 Cyber on Amazon Bedrock through Daybreak Red.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'Eligible AWS customers can now access GPT-6 Cyber through Daybreak Red'. [1] Same, for authorized security testing. [2] 'brings GPT-6 Cyber to approved customers through Daybreak Red'."
+    },
+    {
+      "claim": "GPT-6 Sol and GPT-6 Luna are available through Daybreak Blue to eligible AWS customers.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'GPT-6 Sol and GPT-6 Luna through Daybreak Blue'. [1] Daybreak Blue offers GPT-6 Sol and GPT-6 Luna for defensive work. [2] Same pairing."
+    },
+    {
+      "claim": "GPT-6.2 Cyber is 'coming soon' to Bedrock, with stronger performance on cyber tasks and more efficient token use. It is not yet available.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'GPT-6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use.' [1] The model available to Bedrock customers now is GPT-6 Cyber, the predecessor. This conflicts with the headline of [1], which says 'Releases GPT-6.2 Cyber'."
+    },
+    {
+      "claim": "OpenAI is offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries'. [1] 'up to $25 million in AWS credits to eligible essential-services customers'. [2] 'up to $25 million available in total'."
+    },
+    {
+      "claim": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock. [1] prints it as 'up to $50,000'.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock.' [1] 'each receiving up to $50,000'. [2] '$50,000 in AWS credits per eligible customer in essential-services industries'."
+    },
+    {
+      "claim": "The credits expire March 31, 2027.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'Credits expire March 31, 2027.' [1] 'valid through March 31, 2027'."
+    },
+    {
+      "claim": "JPMorgan Chase is using OpenAI Cyber models on Amazon Bedrock for red teaming and penetration testing. Its security team decides what changes to make.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'JPMorgan Chase is putting OpenAI Cyber models to work on Amazon Bedrock for red teaming and penetration testing.' [1] Same, noting the bank's security team still decides. [2] separately lists JPMorgan Chase as a customer running OpenAI workloads on AWS, without the red-teaming detail."
+    },
+    {
+      "claim": "OpenAI and AWS are connecting AWS Continuum (code vulnerabilities) with Daybreak to help teams prioritize which vulnerabilities to fix first.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'connect AWS Continuum for code vulnerabilities with Daybreak'. [1] 'connects AWS Continuum with Daybreak'. [2] 'linked OpenAI's Daybreak security program with AWS Continuum'."
+    },
+    {
+      "claim": "Continuum uses evidence from the customer's AWS environment, including network paths and access permissions, to validate which vulnerabilities are exploitable before prioritizing them.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'uses evidence from the customer's AWS environment, including network paths and access permissions'. [1] 'such as network paths and access permissions'. [2] says only that it uses information about the AWS environment to assess risk."
+    },
+    {
+      "claim": "Developers with AWS Continuum access can bring a finding and its evidence into Codex through Daybreak. When Continuum proposes a patch, the developer can adapt and test it before deciding whether to merge.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] Developers 'can bring a finding and the evidence behind it into Codex through Daybreak'. [1] Same workflow. [2] mentions the Codex flow in less detail."
+    },
+    {
+      "claim": "Robinhood and Notion are cited as early examples. Robinhood's CISO says the Daybreak independent review improved fix quality in its evaluations. Notion says Continuum findings in Daybreak helped it prioritize and merge patches fast.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] Quotes from Evan McHenry (Robinhood Markets, Inc.) and Jacob Brackett (Notion). [1] 'OpenAI cited Robinhood and Notion as early examples'; neither company gave time-saved figures."
+    },
+    {
+      "claim": "OpenAI and AWS announced a joint engineering program. Forward deployed engineers from AWS, OpenAI and OpenAI Deployment Company will work with customers inside the customers' own AWS environments.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'FDEs from AWS, OpenAI, and OpenAI Deployment Company will work alongside customers... in their own AWS environments'. [1] 'joint engineering program to help enterprises deploy AI inside their own AWS environments'. [2] Engineers from AWS Forward Deployed Engineering, AWS Professional Services, OpenAI and OpenAI Deployment Company."
+    },
+    {
+      "claim": "The partnership builds on earlier steps: ChatGPT Enterprise became purchasable through AWS Marketplace 'last month' (November 2026), and OpenAI frontier models and Codex became generally available on AWS in June.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "[0] 'Last month, we made it easier for companies to buy ChatGPT Enterprise through AWS Marketplace.' [2] 'frontier models and Codex became generally available on AWS in June'; partnership 'expanded in February'. Each source covers a different part of the claim."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Amazon says GPT-6.2 Cyber is coming to Bedrock and directly through OpenAI. AWS plans to use both Cyber models in Continuum's code vulnerability service.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] 'Amazon says GPT-6.2 Cyber is coming to Bedrock and directly through OpenAI.' Single source."
+    },
+    {
+      "claim": "No release date or benchmark scores were given for GPT-6.2 Cyber, and the announcement did not say how many tokens it saves or whether costs fall.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "[1] 'it did not provide a release date or benchmark scores for the upgrade.' Source [0] gives only 'coming soon', consistent but not explicit. Single source."
+    },
+    {
+      "claim": "OpenAI says AWS and OpenAI are the first cloud provider and AI lab to jointly staff and deliver forward deployed engineering inside the customer's own environment. This is OpenAI's own claim, with no independent confirmation.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'AWS and OpenAI are the first cloud provider and AI lab to jointly staff and deliver forward deployed engineering...'. Single source."
+    },
+    {
+      "claim": "OpenAI says that in less than 6 months running on Bedrock, its models have grown faster than any other provider. This is a company claim with no figures given.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'In less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider.' Single source."
+    },
+    {
+      "claim": "Amazon Bedrock Managed Agents for OpenAI is available in public preview.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'Amazon Bedrock Managed Agents for OpenAI is available in public preview'. Single source."
+    },
+    {
+      "claim": "Access requires enrollment in OpenAI's Daybreak program, and the models are available in supported AWS Regions.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "[1] 'Access requires enrollment in OpenAI's Daybreak program, and the models are available in supported AWS Regions.' Single source. [2] says only 'approved customers'."
+    },
+    {
+      "claim": "The announcement is not the first Daybreak or Cyber availability on AWS. Daybreak first came to Bedrock in August, and GPT-6 Cyber had an initial restricted rollout in November.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] 'Daybreak first came to Bedrock in August'; 'GPT-6 Cyber's initial restricted rollout in November'. Source [0] does not state this. Single source. A search result titled 'Daybreak models are now available on AWS' on openai.com, 113 days old, was seen but not fetched."
+    }
+  ]
+}

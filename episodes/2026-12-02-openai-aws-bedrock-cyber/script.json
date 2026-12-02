@@ -1,0 +1,64 @@
+{
+  "episode": "2026-12-02",
+  "series": "Augaster AI Digest",
+  "story": "OpenAI and AWS expand their partnership: GPT-6 Cyber models on Amazon Bedrock and $50,000 in credits for eligible customers",
+  "sources": [
+    {
+      "name": "OpenAI newsroom: OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+      "name": "Cyber Security News (Abinaya)",
+      "url": "https://cybersecuritynews.com/openai-releases-gpt-6-2-cyber/"
+    },
+    {
+      "name": "The Neuron (Corey Noles)",
+      "url": "https://www.theneuron.ai/news/aws-and-openai-bring-gpt-6-cyber-to-bedrock-and-engineers-to-customer-teams/"
+    }
+  ],
+  "source_line": "Sources: OpenAI newsroom, Cyber Security News, The Neuron",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Up to $50,000 in AWS credits for AI security",
+      "point": "For eligible customers",
+      "narration": "Up to fifty thousand dollars in AWS credits for AI security tools."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "OpenAI and AWS expand their partnership",
+      "point": "GPT-6 Cyber on Amazon Bedrock",
+      "narration": "OpenAI and AWS expanded their partnership. Eligible customers can now use GPT six Cyber on Amazon Bedrock."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Credits cover qualifying Daybreak models",
+      "point": "Expire March 31, 2027",
+      "narration": "Credits cover qualifying Daybreak models on Bedrock. They expire March thirty-first, twenty twenty-seven."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "The catch: you have to be eligible",
+      "point": "Humans still make the calls",
+      "narration": "Credits target essential services industries, so check eligibility. Humans still make the calls."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Using AWS? Ask your IT provider",
+      "point": "Check if you qualify",
+      "narration": "Our take: if you use AWS, ask your IT provider whether you qualify."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER TECHNOLOGIES",
+      "title": "Want this set up for your business?",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Want this set up for your business? Link in bio."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+1
+00:00:00,100 --> 00:00:01,659
+Up to fifty thousand
+
+2
+00:00:01,659 --> 00:00:03,354
+dollars in AWS credits
+
+3
+00:00:03,354 --> 00:00:05,049
+for AI security tools.
+
+4
+00:00:05,349 --> 00:00:07,374
+OpenAI and AWS expanded
+
+5
+00:00:07,374 --> 00:00:10,488
+their partnership. Eligible customers
+
+6
+00:00:10,488 --> 00:00:11,889
+can now use GPT
+
+7
+00:00:11,889 --> 00:00:13,602
+six Cyber on Amazon
+
+8
+00:00:13,602 --> 00:00:14,459
+Bedrock.
+
+9
+00:00:14,759 --> 00:00:16,834
+Credits cover qualifying Daybreak
+
+10
+00:00:16,834 --> 00:00:18,332
+models on Bedrock. They
+
+11
+00:00:18,332 --> 00:00:20,407
+expire March thirty-first, twenty
+
+12
+00:00:20,407 --> 00:00:21,329
+twenty-seven.
+
+13
+00:00:21,629 --> 00:00:23,619
+Credits target essential services
+
+14
+00:00:23,619 --> 00:00:25,608
+industries, so check eligibility.
+
+15
+00:00:25,608 --> 00:00:26,935
+Humans still make the
+
+16
+00:00:26,935 --> 00:00:27,432
+calls.
+
+17
+00:00:27,732 --> 00:00:28,900
+Our take: if you
+
+18
+00:00:28,900 --> 00:00:30,130
+use AWS, ask your
+
+19
+00:00:30,130 --> 00:00:31,728
+IT provider whether you
+
+20
+00:00:31,728 --> 00:00:32,404
+qualify.
+
+21
+00:00:32,704 --> 00:00:34,288
+Full breakdown and sources
+
+22
+00:00:34,288 --> 00:00:35,545
+on augaster dot com.
+
+23
+00:00:35,545 --> 00:00:36,583
+Want this set up
+
+24
+00:00:36,583 --> 00:00:38,003
+for your business? Link
+
+25
+00:00:38,003 --> 00:00:38,549
+in bio.
+
