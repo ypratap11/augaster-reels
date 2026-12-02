@@ -1,0 +1,16 @@
+{
+  "duration_sec": 27.66,
+  "segments": 6,
+  "captions": 21,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "C:\\Pratap\\work\\augaster-reels\\extracted\\augaster-reels\\episodes\\2026-11-25-invoice-ai-audit\\reel.mp4",
+  "voice": "en-us-lessac-medium.onnx",
+  "sources": [
+    {
+      "name": "Invoice accuracy audit report (GitHub)",
+      "url": "https://github.com/ypratap11/invoice-processing-ai/blob/main/audit/REPORT.md"
+    }
+  ],
+  "approved": false
+}

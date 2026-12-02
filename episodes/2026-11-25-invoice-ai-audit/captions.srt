@@ -1,0 +1,84 @@
+1
+00:00:00,100 --> 00:00:01,382
+My invoice AI claimed
+
+2
+00:00:01,382 --> 00:00:03,251
+ninety-five percent accuracy. So
+
+3
+00:00:03,251 --> 00:00:04,052
+I tested it.
+
+4
+00:00:04,352 --> 00:00:06,075
+Fifty-three invoices with known
+
+5
+00:00:06,075 --> 00:00:07,696
+answers. Scoring rules locked
+
+6
+00:00:07,696 --> 00:00:08,912
+before the first run.
+
+7
+00:00:09,212 --> 00:00:10,839
+Result: zero of fifty-three
+
+8
+00:00:10,839 --> 00:00:12,086
+fully right. No line
+
+9
+00:00:12,086 --> 00:00:13,225
+items, and it paid
+
+10
+00:00:13,225 --> 00:00:14,364
+twice per invoice.
+
+11
+00:00:14,664 --> 00:00:15,839
+If your business runs
+
+12
+00:00:15,839 --> 00:00:16,623
+on AI, a demo
+
+13
+00:00:16,623 --> 00:00:17,798
+is not a measurement.
+
+14
+00:00:17,798 --> 00:00:18,680
+Test it on your
+
+15
+00:00:18,680 --> 00:00:19,512
+own documents.
+
+16
+00:00:19,812 --> 00:00:21,360
+After fixes, six. Gemini
+
+17
+00:00:21,360 --> 00:00:22,735
+with the same checks,
+
+18
+00:00:22,735 --> 00:00:24,283
+forty-eight, for under a
+
+19
+00:00:24,283 --> 00:00:25,028
+cent each.
+
+20
+00:00:25,328 --> 00:00:26,638
+Want your AI checked?
+
+21
+00:00:26,638 --> 00:00:27,456
+Link in bio.
+

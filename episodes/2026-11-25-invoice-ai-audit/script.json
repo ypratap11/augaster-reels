@@ -1,0 +1,56 @@
+{
+  "episode": "2026-11-25",
+  "series": "Augaster AI Digest",
+  "story": "I audited my own invoice AI: it claimed 95% accuracy and got 0 of 53 invoices fully right",
+  "sources": [
+    {
+      "name": "Invoice accuracy audit report (GitHub)",
+      "url": "https://github.com/ypratap11/invoice-processing-ai/blob/main/audit/REPORT.md"
+    }
+  ],
+  "source_line": "Source: full report and data on GitHub",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "I TESTED MY OWN AI",
+      "title": "It claimed 95% accuracy",
+      "point": "So I measured it",
+      "narration": "My invoice AI claimed ninety-five percent accuracy. So I tested it."
+    },
+    {
+      "kind": "news",
+      "label": "THE TEST",
+      "title": "53 invoices, answers known",
+      "point": "Scoring rules locked before the first run",
+      "narration": "Fifty-three invoices with known answers. Scoring rules locked before the first run."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT I FOUND",
+      "title": "0 of 53 fully right",
+      "point": "No line items. Billed twice per invoice",
+      "narration": "Result: zero of fifty-three fully right. No line items, and it paid twice per invoice."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "A demo is not a measurement",
+      "point": "Test AI on your own documents",
+      "narration": "If your business runs on AI, a demo is not a measurement. Test it on your own documents."
+    },
+    {
+      "kind": "analysis",
+      "label": "AFTER THE FIX",
+      "title": "Fixed: 6 of 53. Gemini: 48 of 53",
+      "point": "Same checks, under a cent per invoice",
+      "narration": "After fixes, six. Gemini with the same checks, forty-eight, for under a cent each."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER",
+      "title": "Want your AI checked?",
+      "point": "AI audits by Augaster",
+      "narration": "Want your AI checked? Link in bio."
+    }
+  ]
+}

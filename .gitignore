@@ -3,3 +3,8 @@ _check/
 _work/
 site/
 voices/
+
+# Private Upwork working notes (client details, pricing, employer mentions) - keep out of the public repo
+offers/upwork-proposals-*.md
+offers/upwork-market-scan-*.md
+offers/upwork-seen.txt
