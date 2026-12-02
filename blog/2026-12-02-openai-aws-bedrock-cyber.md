@@ -5,6 +5,7 @@ slug: "openai-aws-bedrock-cyber"
 description: "OpenAI and AWS announced an expanded partnership on December 1, 2026, tied to AWS re:Invent. Eligible AWS customers can now access GPT-6 Cyber on Amazon Bedr..."
 tags: ["AI", "OpenAI", "AWS", "AmazonBedrock", "CyberSecurity", "SmallBusiness"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DgdkjS_pUDx/"
 ---
 **What happened.** OpenAI and AWS announced an expanded partnership on December 1, 2026, tied to AWS re:Invent. Eligible AWS customers can now access GPT-6 Cyber on Amazon Bedrock through Daybreak Red. GPT-6 Sol and GPT-6 Luna are available through Daybreak Blue to eligible AWS customers. GPT-6.2 Cyber is "coming soon" to Bedrock, with stronger performance on cyber tasks and more efficient token use, but it is not yet available.
 
