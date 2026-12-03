@@ -1,0 +1,64 @@
+{
+  "episode": "2026-12-03",
+  "series": "Augaster AI Digest",
+  "story": "OpenAI brings ChatGPT dots AI agents to the $20 Plus plan worldwide",
+  "sources": [
+    {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/"
+    },
+    {
+      "name": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/"
+    },
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/"
+    }
+  ],
+  "source_line": "Sources: 9to5Mac, MacRumors, PYMNTS",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Plus now includes an AI agent",
+      "point": "$20 a month",
+      "narration": "ChatGPT Plus now includes an AI agent that works between chats."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "Dots reach Plus users worldwide",
+      "point": "December 2, 2026",
+      "narration": "OpenAI brought dots to Plus subscribers worldwide on December second, twenty twenty-six, including Europe."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Own cloud computer, connected apps",
+      "point": "Checks before key actions",
+      "narration": "Each dot has its own cloud computer, works through connected apps, and checks before important actions."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Useful, but the usage boost is temporary",
+      "point": "No end date announced",
+      "narration": "Twenty dollars a month buys help with routine tasks. The catch: extended usage is temporary, with no end date announced."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Start small, review the results",
+      "point": "",
+      "narration": "Our take: start small, and review what it does."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}

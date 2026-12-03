@@ -1,0 +1,211 @@
+{
+  "title": "OpenAI brings ChatGPT Dots AI agents to the $20 Plus plan worldwide",
+  "episode_number": 37,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/",
+      "name": "9to5Mac",
+      "fetched": true,
+      "published": "Dec 2 2026 - 6:55 am PT",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 1,
+      "url": "https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/",
+      "name": "MacRumors",
+      "fetched": true,
+      "published": "Wednesday December 2, 2026 8:48 am PST",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 2,
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/",
+      "name": "PYMNTS",
+      "fetched": true,
+      "published": "December 2, 2026",
+      "kind": "original_reporting"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "OpenAI announced the expansion of its dots AI agent to ChatGPT Plus subscribers on December 2, 2026.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "9to5Mac (Dec 2 2026): OpenAI is bringing Dots to more ChatGPT users 'today'. MacRumors (Dec 2, 2026): OpenAI 'today' expanded dots. PYMNTS: announced 'Wednesday (Dec. 2)'."
+    },
+    {
+      "claim": "ChatGPT Plus costs $20 per month.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "9to5Mac: access through the '$20/month Plus plan'. PYMNTS: 'its $20-per-month ChatGPT Plus subscription'. MacRumors gives no price."
+    },
+    {
+      "claim": "Dots are available to Plus subscribers worldwide/globally.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "9to5Mac: 'Dots are now available globally with Plus, Pro, Business Standard, and Business Premium'. MacRumors: 'rolling out dots to Plus subscribers worldwide'. PYMNTS does not say worldwide."
+    },
+    {
+      "claim": "The expansion extends dots to ChatGPT Plus/Pro users in Europe who did not have access before.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "PYMNTS: extends the offering to ChatGPT users in Europe on Plus/Pro plans who 'didn't have access before'. 9to5Mac: available including the EEA, UK and Switzerland. MacRumors: Pro in the EEA, UK and Switzerland gaining access."
+    },
+    {
+      "claim": "Dots were first introduced in September 2026, so the product is older than this expansion. PYMNTS puts the debut in late September.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "9to5Mac: 'First introduced in September'. PYMNTS: 'debuted dots in late September'; the OpenAI blog quote says 'Since introducing dots in September'."
+    },
+    {
+      "claim": "Dots have their own cloud computer and keep working between conversations using connected apps.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "9to5Mac: they 'keep working between conversations using their own cloud computer and connected apps'. MacRumors: ongoing work between conversations, drawing on connected apps. PYMNTS: dots have their own cloud computer."
+    },
+    {
+      "claim": "Dots are described as faster and better at following instructions, with fewer redundant permission requests, while still checking before important actions.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "9to5Mac: 'faster and better at following instructions, with fewer redundant permission requests while still checking before important actions'. PYMNTS quotes the OpenAI blog to the same effect."
+    },
+    {
+      "claim": "The updated/redesigned ChatGPT mobile experience is rolling out to Plus, Pro and Business users.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "9to5Mac: 'rolling out to Plus, Pro, and Business users'. MacRumors: gradually reaching Plus, Pro and Business users. PYMNTS: 'updated mobile experience' for Plus, Pro and Business users."
+    },
+    {
+      "claim": "Plus, Pro and Business plans include temporarily extended dots usage. No end date for the promotion was announced. Work started in ChatGPT Work or Codex still counts toward those tools' allowances.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "9to5Mac: temporarily extended Dots usage, no end date announced; Work or Codex work counts toward existing allowances. MacRumors: 'temporarily extended usage' and Work/Codex tasks 'still count toward those tools' allowances'. The no-end-date detail is in 9to5Mac only."
+    },
+    {
+      "claim": "ChatGPT Wallet lets a dot make purchases only after the user approves them. Wallet is limited to US Plus and Pro users.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "9to5Mac: 'Wallet requires approval for every purchase and is limited to US Plus and Pro users.' MacRumors: eligible US Plus subscribers gain Wallet; a dot completes a purchase after the user reviews and authorizes it."
+    },
+    {
+      "claim": "Dots can use saved logins through ChatGPT Password Manager or 1Password.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "9to5Mac: smoother sign-ins using 1Password or ChatGPT's Password Manager. MacRumors: with permission, the assistant can use ChatGPT Password Manager, a connected 1Password vault or a local password manager."
+    },
+    {
+      "claim": "An Activity view shows a dot's ongoing tasks and background monitoring.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "9to5Mac: tapping your Dot's profile shows ongoing work and background monitoring. MacRumors: 'An Activity view is also rolling out to help users track their dot's current tasks and background monitoring.'"
+    },
+    {
+      "claim": "OpenAI says dedicated email addresses for dots are coming.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "9to5Mac: 'Dedicated email addresses are coming soon'. MacRumors: dots will receive their own email addresses."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Dots previously required the $100/month plan for most users.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "9to5Mac: 'Dots previously required the $100/month plan for most users.' Only one source states this."
+    },
+    {
+      "claim": "Dots are available with Plus, Pro, Business Standard and Business Premium, including the EEA, UK and Switzerland.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "9to5Mac states this explicitly. MacRumors and PYMNTS cover only parts of it."
+    },
+    {
+      "claim": "Pro subscribers in the EEA, UK and Switzerland are gaining dots access after being excluded from the initial rollout.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "MacRumors: Pro subscribers in the EEA, UK and Switzerland are 'gaining access after being excluded from the initial rollout'. 9to5Mac lists those regions as covered but does not say Pro was excluded before."
+    },
+    {
+      "claim": "Plus access is rolling out gradually and may not appear on every account immediately.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "9to5Mac: 'Plus access is rolling out gradually, so it may not appear on every account immediately.'"
+    },
+    {
+      "claim": "The expansion followed a limited test with Plus subscribers on November 19.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "9to5Mac: 'The announcement follows November 19's limited test with Plus subscribers.'"
+    },
+    {
+      "claim": "Dots are powered by GPT-6 Astra, can operate 24/7 and link to more than 4,000 apps through OpenAI's plugin ecosystem. This describes the late-September debut.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "PYMNTS: 'Powered by OpenAI's GPT-6 Astra... can operate 24/7 and link to... more than 4,000 apps'. Only one source states this."
+    },
+    {
+      "claim": "The redesigned mobile app is also rolling out to iPhone Duo users. It remains unavailable on the iPhone SE and iPad. The wider rollout follows an initial release to a smaller group of subscribers last month.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "MacRumors only."
+    },
+    {
+      "claim": "Enterprise customers can try Dots at no additional charge through January 13, 2027, and billing begins January 14, 2027.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "9to5Mac states both dates. Only one source."
+    },
+    {
+      "claim": "OpenAI's tweet on December 2, 2026 said dots are included in Plus, Pro, Business and Enterprise plans worldwide, including the EU, UK, Iceland, Norway, Switzerland and Liechtenstein.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "9to5Mac embeds the OpenAI tweet dated December 2, 2026 with this text."
+    },
+    {
+      "claim": "CAVEAT: no primary OpenAI source (blog post or release notes) could be fetched. web_search surfaced openai.com/index/bringing-dots-to-more-people-in-chatgpt/ and the ChatGPT release notes, but a tool-use limit blocked fetching them. Every claim therefore rests on secondary original reporting only and is not primary-confirmed.",
+      "supported_by": [],
+      "evidence": "Fetch of the OpenAI pages failed with 'Server tool use limit exceeded'. These pages are not listed as sources."
+    }
+  ]
+}

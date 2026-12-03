@@ -1,0 +1,24 @@
+{
+  "duration_sec": 34.21,
+  "segments": 6,
+  "captions": 23,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-12-03-chatgpt-dots-plus-plan/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/"
+    },
+    {
+      "name": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/"
+    },
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/"
+    }
+  ],
+  "approved": false
+}
