@@ -5,6 +5,7 @@ slug: "chatgpt-dots-plus-plan"
 description: "OpenAI announced on December 2, 2026 that it is expanding its dots AI agent to ChatGPT Plus subscribers worldwide. The expansion also extends dots to Plus an..."
 tags: ["ChatGPT", "OpenAI", "AIAgents", "SmallBusiness", "AITools", "Productivity"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DggIVe2ucbo/"
 ---
 **What happened.** OpenAI announced on December 2, 2026 that it is expanding its dots AI agent to ChatGPT Plus subscribers worldwide. The expansion also extends dots to Plus and Pro users in Europe who did not have access before. Dots are not brand new: they were first introduced in September 2026, with PYMNTS placing the debut in late September. An updated ChatGPT mobile experience is also rolling out to Plus, Pro and Business users.
 
