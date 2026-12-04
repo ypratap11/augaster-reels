@@ -1,0 +1,180 @@
+{
+  "title": "DoorDash says hackers used AI tools to breach customer contact data, and warns of phishing",
+  "episode_number": 38,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+      "name": "DoorDash Help Center (security incident notice)",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://www.nrn.com/restaurant-delivery/doordash-says-hackers-used-ai-to-access-customer-data",
+      "name": "Nation's Restaurant News (Joe Guszkowski)",
+      "fetched": true,
+      "published": "December 4, 2026",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 2,
+      "url": "https://finance.yahoo.com/technology/ai/articles/doordash-hit-ai-enabled-cyberattack-044255662.html",
+      "name": "Yahoo Finance (Benzinga, Ananya Gairola)",
+      "fetched": true,
+      "published": "Thu, December 3, 2026 at 8:42 PM PST",
+      "kind": "original_reporting"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "DoorDash says unauthorized actors used AI tools to gain access to information about its users.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'unauthorized actors used AI tools to gain access to information about our users'; [1] hackers 'armed with AI tools gained access to some customer information'; [2] 'unauthorized actors' used AI tools to access customer information."
+    },
+    {
+      "claim": "DoorDash discovered the incident in November (2026).",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'In November, we discovered...'; [1] attack 'discovered last month' (article dated Dec 4, 2026); [2] AI tools used to access customer information 'in November'."
+    },
+    {
+      "claim": "The data accessed was mostly contact information: names, email addresses, phone numbers and delivery addresses (or drop-off locations).",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'vast majority... contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations'; [1] names, email addresses, phone numbers, delivery addresses; [2] names, email addresses, phone numbers and delivery addresses."
+    },
+    {
+      "claim": "DoorDash says full bank account information, payment card information and passwords were not accessed.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'No full bank account information, payment card information or passwords were accessed'; [1] 'No banking, payment, or password information was accessed'; [2] full bank account information, payment card details and passwords 'were not affected'."
+    },
+    {
+      "claim": "DoorDash says it shut down the unauthorized access, patched/secured the affected systems and launched an investigation.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'We shut down the unauthorized access, launched an investigation, and quickly patched the affected systems'; [1] 'able to quickly secure its systems'; investigation underway; [2] said it had 'shut down' the unauthorized access and launched an investigation."
+    },
+    {
+      "claim": "DoorDash has contacted law enforcement.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'We've contacted law enforcement in connection with this incident'; [1] 'law enforcement is involved'."
+    },
+    {
+      "claim": "DoorDash engaged an independent/outside cybersecurity firm to help with its response.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'engaged an independent cybersecurity firm'; [1] 'bringing in an outside cybersecurity firm'."
+    },
+    {
+      "claim": "DoorDash does not know who the attackers are or their motive.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'We have no evidence to indicate the identity or motive of the unauthorized actors'; [1] 'DoorDash does not know who is behind the attack'."
+    },
+    {
+      "claim": "DoorDash directly notified affected users and set up a dedicated call center for questions.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'directly notified affected users as required... set up a dedicated call center'; [1] 'contacted impacted customers and set up a call center'; [2] quotes the same sentence from the company."
+    },
+    {
+      "claim": "DoorDash urges users to stay alert for phishing and suspicious activity, e.g. urgent requests for sign-in codes, payment details, and unexpected 'verify your account' prompts.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'we always recommend people stay alert to phishing'; warning signs list 'Urgency, requests for sign-in codes or payment details, unfamiliar links, and unexpected \"verify your account\" prompts'; [1] customers urged to be wary of phishing, lists urgent requests for sign-in codes, payment details and unexpected verify-account prompts."
+    },
+    {
+      "claim": "DoorDash notes scammers may use AI to make scam messages more polished.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'AI can make scam messages more polished, so a clean message isn't proof it's real'; [1] scammers 'can use AI to make their messages seem more polished'."
+    },
+    {
+      "claim": "DoorDash says it was already using AI to find and fix vulnerabilities and is expanding that work in response.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'We were already using AI to find and fix vulnerabilities, and we're expanding that work'; [1] 'already been using AI to fix vulnerabilities... now expanding those efforts'."
+    },
+    {
+      "claim": "Timing: the DoorDash notice is undated on the page, but NRN (dated December 4, 2026) says the company made the statement 'Friday' (December 4, 2026), while the Yahoo/Benzinga article is stamped Thu, December 3, 2026 at 8:42 PM PST. The sources differ slightly on the disclosure date; the help-page URL says 'november-2026'.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] 'the company said Friday' with the article dated December 4, 2026; [2] publish stamp 'Thu, December 3, 2026 at 8:42 PM PST' (about 04:42 UTC on Dec 4). [0] prints no date."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "DoorDash has not said how many people were affected (single source: NRN).",
+      "supported_by": [
+        1
+      ],
+      "evidence": "[1] 'It did not say how many people were affected.' The help page gives no count, but does not explicitly state the omission."
+    },
+    {
+      "claim": "The company has not detailed how attackers deployed the AI tools (single source: Yahoo/Benzinga). DoorDash's notice says only that the actors 'used automated AI tools'.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] 'The company has not detailed how the attackers deployed AI tools or identified the individuals responsible.' [0] only says 'unauthorized actors used automated AI tools to gain access'."
+    },
+    {
+      "claim": "DoorDash says it has no evidence the information has been used to cause harm, and that users need not change passwords because passwords were not accessed (single source: primary).",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'we have no evidence the information has been used to cause harm'; 'Do I need to change my password? No. Passwords were not accessed.'"
+    },
+    {
+      "claim": "DoorDash says it will never ask users to share their password or login codes; the call center number is +1-833-918-5951 (US/Canada toll-free) or +1-214-393-3323 (international), using engagement number B177701 (single source: primary).",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'we will never ask you to share your password'; call center numbers and engagement number B177701 as printed on the page."
+    },
+    {
+      "claim": "For consumers, no government-issued ID numbers or driver's license information were accessed (single source: primary).",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'no government-issued identification numbers, driver's license information, passwords, full bank account information or payment card information were accessed'."
+    }
+  ]
+}

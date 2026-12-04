@@ -1,0 +1,24 @@
+{
+  "duration_sec": 35.72,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-12-04-doordash-ai-breach-phishing/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "DoorDash Help Center (security incident notice)",
+      "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+    },
+    {
+      "name": "Nation's Restaurant News (Joe Guszkowski)",
+      "url": "https://www.nrn.com/restaurant-delivery/doordash-says-hackers-used-ai-to-access-customer-data"
+    },
+    {
+      "name": "Yahoo Finance (Benzinga, Ananya Gairola)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/doordash-hit-ai-enabled-cyberattack-044255662.html"
+    }
+  ],
+  "approved": false
+}

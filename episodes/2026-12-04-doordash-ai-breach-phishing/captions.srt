@@ -1,0 +1,96 @@
+1
+00:00:00,100 --> 00:00:01,332
+Hackers used AI to
+
+2
+00:00:01,332 --> 00:00:03,268
+breach DoorDash customer data.
+
+3
+00:00:03,268 --> 00:00:04,559
+Watch for phishing.
+
+4
+00:00:04,859 --> 00:00:07,099
+DoorDash says unauthorized actors
+
+5
+00:00:07,099 --> 00:00:08,281
+used AI tools to
+
+6
+00:00:08,281 --> 00:00:10,645
+access user information, discovered
+
+7
+00:00:10,645 --> 00:00:11,579
+in November.
+
+8
+00:00:11,879 --> 00:00:13,576
+Names, emails, phone numbers
+
+9
+00:00:13,576 --> 00:00:15,218
+and delivery addresses were
+
+10
+00:00:15,218 --> 00:00:17,188
+accessed. DoorDash says passwords
+
+11
+00:00:17,188 --> 00:00:18,557
+and payment cards were
+
+12
+00:00:18,557 --> 00:00:18,940
+not.
+
+13
+00:00:19,240 --> 00:00:20,919
+The catch: contact details
+
+14
+00:00:20,919 --> 00:00:22,772
+make phishing believable, and
+
+15
+00:00:22,772 --> 00:00:24,046
+scammers may use AI
+
+16
+00:00:24,046 --> 00:00:25,320
+to polish messages.
+
+17
+00:00:25,620 --> 00:00:26,754
+Our take: warn your
+
+18
+00:00:26,754 --> 00:00:27,992
+team, and never share
+
+19
+00:00:27,992 --> 00:00:29,332
+sign-in codes on urgent
+
+20
+00:00:29,332 --> 00:00:29,951
+requests.
+
+21
+00:00:30,251 --> 00:00:31,987
+Full breakdown and sources
+
+22
+00:00:31,987 --> 00:00:33,364
+on augaster dot com.
+
+23
+00:00:33,364 --> 00:00:35,161
+Follow for weekly practical
+
+24
+00:00:35,161 --> 00:00:35,520
+AI.
+

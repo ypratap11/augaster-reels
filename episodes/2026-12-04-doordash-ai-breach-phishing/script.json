@@ -1,0 +1,64 @@
+{
+  "episode": "2026-12-04",
+  "series": "Augaster AI Digest",
+  "story": "DoorDash says hackers used AI tools to breach customer contact data, and warns of phishing",
+  "sources": [
+    {
+      "name": "DoorDash Help Center (security incident notice)",
+      "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+    },
+    {
+      "name": "Nation's Restaurant News (Joe Guszkowski)",
+      "url": "https://www.nrn.com/restaurant-delivery/doordash-says-hackers-used-ai-to-access-customer-data"
+    },
+    {
+      "name": "Yahoo Finance (Benzinga, Ananya Gairola)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/doordash-hit-ai-enabled-cyberattack-044255662.html"
+    }
+  ],
+  "source_line": "Sources: DoorDash Help Center, Nation's Restaurant News, Yahoo Finance (Benzinga)",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Hackers used AI to breach DoorDash",
+      "point": "Watch for phishing",
+      "narration": "Hackers used AI to breach DoorDash customer data. Watch for phishing."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "Unauthorized actors used AI tools",
+      "point": "Discovered in November",
+      "narration": "DoorDash says unauthorized actors used AI tools to access user information, discovered in November."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT WAS EXPOSED",
+      "title": "Mostly contact info, not payment data",
+      "point": "Names, emails, phones, addresses",
+      "narration": "Names, emails, phone numbers and delivery addresses were accessed. DoorDash says passwords and payment cards were not."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "The catch: phishing gets more believable",
+      "point": "Scammers may use AI too",
+      "narration": "The catch: contact details make phishing believable, and scammers may use AI to polish messages."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Brief your team on scam messages",
+      "point": "Never share sign-in codes",
+      "narration": "Our take: warn your team, and never share sign-in codes on urgent requests."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}
