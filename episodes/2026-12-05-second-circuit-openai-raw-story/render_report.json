@@ -20,5 +20,6 @@
       "url": "https://tokenpost.com/news/regulation/68938"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }

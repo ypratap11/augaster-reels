@@ -5,6 +5,7 @@ slug: "second-circuit-openai-raw-story"
 description: "The U.S. Court of Appeals for the Second Circuit revived a lawsuit brought by Raw Story Media and AlterNet Media against OpenAI. The case is not new. It was ..."
 tags: ["AI", "OpenAI", "Copyright", "SmallBusiness", "AITools", "DMCA"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DglLWowz0hr/"
 ---
 **What happened.** The U.S. Court of Appeals for the Second Circuit revived a lawsuit brought by Raw Story Media and AlterNet Media against OpenAI. The case is not new. It was filed in February 2024 (Feb. 28, 2024, per TokenPost), and the district court in the Southern District of New York dismissed it in November 2024 (Nov. 7, 2024, per TokenPost). Judge Colleen McMahon granted that dismissal. The appellate decision is dated December 4, 2026.
 
