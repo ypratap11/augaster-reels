@@ -1,0 +1,64 @@
+{
+  "episode": "2026-12-05",
+  "series": "Augaster AI Digest",
+  "story": "Appeals court revives Raw Story and AlterNet's copyright-removal lawsuit against OpenAI",
+  "sources": [
+    {
+      "name": "Do It For The Caselaw (Second Circuit opinion, No. 25-1756, with summary)",
+      "url": "https://doitforthecaselaw.com/decisions/second-circuit-25-1756/"
+    },
+    {
+      "name": "TheWrap",
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/"
+    },
+    {
+      "name": "TokenPost",
+      "url": "https://tokenpost.com/news/regulation/68938"
+    }
+  ],
+  "source_line": "Sources: Do It For The Caselaw (Second Circuit opinion), TheWrap, TokenPost",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "A dismissed OpenAI lawsuit is back",
+      "point": "Second Circuit revives the case",
+      "narration": "A dismissed lawsuit against OpenAI just came back to life."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "Appeals court revives publishers' suit",
+      "point": "Raw Story and AlterNet v. OpenAI",
+      "narration": "An appeals court revived Raw Story and AlterNet's copyright-removal suit. It was dismissed over standing."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Alleged removal of copyright info",
+      "point": "Text extraction involved copying",
+      "narration": "They allege OpenAI stripped copyright information before training. Text extraction involved copying, enough for standing."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "The catch: it only decides standing",
+      "point": "Fair use is still undecided",
+      "narration": "This only decides standing. Whether training is fair use remains open. Expect uncertainty."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Don't treat this as settled",
+      "point": "Read AI tool terms first",
+      "narration": "Our take: read AI tool terms before uploading client content. Don't treat this as settled."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER TECHNOLOGIES",
+      "title": "Want this set up for your business?",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Want this set up for your business? Link in bio."
+    }
+  ]
+}

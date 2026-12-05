@@ -1,0 +1,170 @@
+{
+  "title": "Appeals court revives news publishers' copyright-removal lawsuit against OpenAI",
+  "episode_number": 39,
+  "cta": "service",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://doitforthecaselaw.com/decisions/second-circuit-25-1756/",
+      "name": "Do It For The Caselaw (Second Circuit opinion, No. 25-1756, with summary)",
+      "fetched": true,
+      "published": "December 4, 2026",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+      "name": "TheWrap",
+      "fetched": true,
+      "published": "December 4, 2026 @ 6:00 PM",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 2,
+      "url": "https://tokenpost.com/news/regulation/68938",
+      "name": "TokenPost",
+      "fetched": true,
+      "published": "Dec 4, 2026, 6:44 PM EST",
+      "kind": "original_reporting"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "The U.S. Court of Appeals for the Second Circuit revived Raw Story Media and AlterNet Media's lawsuit against OpenAI.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Source 0: court vacated the judgment and remanded. Source 1: appeals court revived a lawsuit from Raw Story and AlterNet. Source 2: Second Circuit revived a lawsuit by Raw Story and AlterNet."
+    },
+    {
+      "claim": "The publishers allege OpenAI removed copyright management information (CMI) from their articles, in violation of the DMCA (17 U.S.C. § 1202(b)(1)), before using copies to train ChatGPT/its models.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Source 0: removed CMI 'before using copies of the articles to train ChatGPT'. Source 1: accused OpenAI of unlawfully removing copyright management information and training models. Source 2: Section 1202 of the DMCA; removed CMI before using altered copies to train its models."
+    },
+    {
+      "claim": "The ruling concerns only Article III standing. The court held the publishers plausibly allege standing because the method of CMI removal, 'text extraction', involved unauthorized copying of their articles, a traditional copyright injury.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "Source 0: 'plausibly allege they have Article III standing'; text extraction was unauthorized copying. Source 2: decision addresses whether publishers plausibly showed harm; found plausible harm from unauthorized copying during CMI removal. Source 1 says only that the amended complaint should not have been rejected."
+    },
+    {
+      "claim": "The decision does not decide whether OpenAI violated copyright law or whether training on the articles is fair use.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "Source 1: no decision has been made on whether OpenAI violated copyright law to train ChatGPT models. Source 2: does not determine whether OpenAI infringed copyrights or whether training qualifies as fair use."
+    },
+    {
+      "claim": "The Second Circuit vacated the district court's judgment and remanded for further proceedings. The district court had erred in denying leave to amend as futile.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Source 0: 'We VACATE the judgment of the district court and REMAND.' Source 1: vacated the judgment and remanded to allow the publishers to amend. Source 2: case returns to the S.D.N.Y."
+    },
+    {
+      "claim": "The district court (S.D.N.Y.) had dismissed the complaint for lack of Article III standing. The district court had also denied the publishers leave to amend as futile.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Source 0: dismissed for lack of Article III standing; denied leave to amend as futile. Source 1: Judge dismissed, saying outlets failed to show 'any actual adverse effects'. Source 2: dismissed because publishers had not shown concrete harm."
+    },
+    {
+      "claim": "The lawsuit was filed in February 2024, specifically Feb. 28, 2024 per TokenPost.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "Source 1: 'filed in February 2024'. Source 2: 'filed the lawsuit Feb. 28, 2024'."
+    },
+    {
+      "claim": "The original dismissal came in November 2024, specifically Nov. 7, 2024 per TokenPost. TheWrap and TokenPost name Judge Colleen McMahon as the dismissing judge. The opinion also names McMahon as the first-assigned judge who granted the dismissal.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Source 1: Judge Colleen McMahon dismissed the lawsuit in November 2024. Source 2: Judge Colleen McMahon dismissed the complaint Nov. 7, 2024. Source 0: first-assigned district court (McMahon, J., S.D.N.Y.) granted OpenAI's motion to dismiss. Only Source 2 prints the Nov. 7 date."
+    },
+    {
+      "claim": "The publishers' counsel is Stephen Match of Loevy + Loevy. He said the court recognized the harm to news publishers.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "Source 0 lists Stephen Stich Match, Loevy + Loevy, for the appellants. Source 1 quotes attorney Stephen Match of Loevy & Loevy."
+    },
+    {
+      "claim": "Timing and dating note: TheWrap's subhead describes the appeal as revisiting a 2024 federal court ruling. The appellate decision itself is dated December 4, 2026, so the dismissal is about two years old. The case is not a new lawsuit.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Source 1: 2nd Circuit 'will revisit a 2024 federal court ruling'; Source 2: dismissed Nov. 7, 2024; Source 0: Decided December 4, 2026."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "The Second Circuit decided the case on December 4, 2026 (Docket No. 25-1756). It was argued March 18, 2026.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Source 0 opinion header: 'Argued: March 18, 2026 Decided: December 4, 2026', Docket No. 25-1756. Sources 1 and 2 are dated December 4, 2026 but do not print the decision date or the argument date explicitly in those terms (Source 1 says 'Friday')."
+    },
+    {
+      "claim": "The decision was a panel decision with one dissent, from Judge Jacobs. The panel was Jacobs, Wesley and Lee.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Source 0: 'Before: JACOBS, WESLEY, and LEE'; 'Judge Jacobs dissents in a separate opinion.' The dissent says CMI removal is incidental to the harm. Sources 1 and 2 do not mention the dissent."
+    },
+    {
+      "claim": "Source detail on the district judge: the opinion says the case was later consolidated in an MDL before Judge Stein (S.D.N.Y.), who denied reconsideration and entered judgment for OpenAI. The opinion is the only source that states this.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Source 0: 'The district court presiding over the MDL (Stein, J., S.D.N.Y.) later denied the Publishers' motion for reconsideration and entered judgment in favor of OpenAI.'"
+    },
+    {
+      "claim": "The publishers appealed on July 16, 2025.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "Source 2: 'The publishers appealed July 16, 2025.' Not stated in the other sources."
+    },
+    {
+      "claim": "The publishers had not identified an instance where ChatGPT gave one of their articles to a user without the CMI, but the court still found plausible harm from unauthorized copying.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "Source 2 states this. Source 0 states that dissemination is not required for infringement and that the injury arises from the copying in the CMI-removal process."
+    },
+    {
+      "claim": "The defendants are OpenAI entities, including OpenAI Foundation (formerly OpenAI, Inc.). OpenAI is the creator of ChatGPT.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Source 0 caption and footnote 2: 'OpenAI, Inc., changed its name to OpenAI Foundation.'"
+    },
+    {
+      "claim": "The outlets had sought damages of at least $2,500 per violation and removal of copyrighted material from training sets. This is background from the original suit, not part of the ruling.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Source 1: seeking damages of at least $2,500 per violation, and demanded OpenAI remove all copyrighted material from data training sets."
+    }
+  ]
+}

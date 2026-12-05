@@ -1,0 +1,24 @@
+{
+  "duration_sec": 36.94,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-12-05-second-circuit-openai-raw-story/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "Do It For The Caselaw (Second Circuit opinion, No. 25-1756, with summary)",
+      "url": "https://doitforthecaselaw.com/decisions/second-circuit-25-1756/"
+    },
+    {
+      "name": "TheWrap",
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/"
+    },
+    {
+      "name": "TokenPost",
+      "url": "https://tokenpost.com/news/regulation/68938"
+    }
+  ],
+  "approved": false
+}
