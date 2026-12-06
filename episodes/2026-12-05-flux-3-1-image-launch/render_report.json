@@ -1,0 +1,28 @@
+{
+  "duration_sec": 32.07,
+  "segments": 6,
+  "captions": 25,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-12-05-flux-3-1-image-launch/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "Black Forest Labs blog (Introducing FLUX 3.1 Image)",
+      "url": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+      "name": "The Decoder (Matthias Bastian)",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
+    },
+    {
+      "name": "Unite.AI (AI-generated article, reviewed by editors)",
+      "url": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/"
+    },
+    {
+      "name": "BFL API documentation: FLUX 3.1 Image overview",
+      "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
+    }
+  ],
+  "approved": false
+}

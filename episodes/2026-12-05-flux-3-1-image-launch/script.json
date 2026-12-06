@@ -1,0 +1,68 @@
+{
+  "episode": "2026-12-05",
+  "series": "Augaster AI Digest",
+  "story": "Black Forest Labs launches FLUX 3.1 Image: 3-second AI image generation and editing from $0.015 per image",
+  "sources": [
+    {
+      "name": "Black Forest Labs blog (Introducing FLUX 3.1 Image)",
+      "url": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+      "name": "The Decoder (Matthias Bastian)",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/"
+    },
+    {
+      "name": "Unite.AI (AI-generated article, reviewed by editors)",
+      "url": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/"
+    },
+    {
+      "name": "BFL API documentation: FLUX 3.1 Image overview",
+      "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
+    }
+  ],
+  "source_line": "Sources: Black Forest Labs, The Decoder, Unite.AI, BFL API documentation",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "AI images in 3 seconds, from 1.5 cents",
+      "point": "FLUX 3.1 Image",
+      "narration": "AI images and edits in three seconds, from one and a half cents."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "FLUX 3.1 Image launched Dec 3",
+      "point": "Image Studio + BFL API",
+      "narration": "FLUX three point one Image launched December third in Image Studio and the API."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Fast $0.015 vs Quality $0.030",
+      "point": "Per 1 MP image",
+      "narration": "Fast mode costs one and a half cents per megapixel. Quality costs three cents, for text and detail."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Cheap ads and product shots, one catch",
+      "point": "API defaults to quality",
+      "narration": "Small shops can make ads and product shots cheaply. The catch: the API defaults to double-price quality."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Try free, then use fast mode",
+      "point": "Test before you commit",
+      "narration": "Our take: try the free option, then use fast mode for volume."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}

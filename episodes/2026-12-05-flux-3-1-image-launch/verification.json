@@ -1,0 +1,247 @@
+{
+  "title": "Black Forest Labs launches FLUX 3.1 Image: 3-second AI image generation and editing from $0.015 per image",
+  "episode_number": 40,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "name": "Black Forest Labs blog (Introducing FLUX 3.1 Image)",
+      "fetched": true,
+      "published": "December 3, 2026",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "name": "The Decoder (Matthias Bastian)",
+      "fetched": true,
+      "published": "Dec 4, 2026",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 2,
+      "url": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/",
+      "name": "Unite.AI (AI-generated article, reviewed by editors)",
+      "fetched": true,
+      "published": "December 3, 2026",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 3,
+      "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview",
+      "name": "BFL API documentation: FLUX 3.1 Image overview",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "Black Forest Labs released FLUX 3.1 Image on December 3, 2026 (the announcement date; The Decoder's coverage came a day later, on Dec 4, 2026).",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "BFL blog is dated December 3, 2026. Unite.AI: 'released FLUX 3.1 Image on December 3, 2026'. The Decoder is dated Dec 4, 2026 and does not state a release date."
+    },
+    {
+      "claim": "FLUX 3.1 Image is available today in Image Studio and through the BFL API, with a free try option.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "BFL: 'available today in Image Studio and through the BFL API' with a 'Try it free' link. Unite.AI: available in Image Studio and through the BFL API. The Decoder: users can try it free and developers can access the API."
+    },
+    {
+      "claim": "BFL says FLUX 3.1 Image generates or edits a 1 MP image in 3 seconds.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "BFL: 'Generate and edit images in 3 seconds' and 'from 1 MP in 3 seconds'. The Decoder: 1-megapixel image in three seconds. Unite.AI: 'about three seconds at 1 MP' for generation."
+    },
+    {
+      "claim": "BFL says it generates at resolutions up to 16 MP in under 15 seconds.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "BFL: '16 MP in under 15 seconds'. The Decoder: 'up to 16 megapixels in under 15 seconds'. Unite.AI: under 15 seconds at the top resolution."
+    },
+    {
+      "claim": "Fast mode costs $0.015 per 1 MP image.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "BFL: '$0.015 per image at 1 MP'. The Decoder: 'Fast mode costs 1.5 cents per 1-megapixel image'. Unite.AI: 'Fast mode costs $0.015 per 1 MP image'."
+    },
+    {
+      "claim": "Quality mode costs $0.030 per 1 MP image, twice the fast-mode price.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "BFL: '$0.030 per image at 1 MP'. The Decoder: 'Quality mode costs 3 cents'. Unite.AI: '$0.030', and says quality costs twice the fast rate, calculated from the two prices."
+    },
+    {
+      "claim": "Input images are included in both the fast and quality prices.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "BFL: 'Input images are included in both prices.' The Decoder: 'Both prices include input images.' Unite.AI: 'input images included in both prices'."
+    },
+    {
+      "claim": "The two modes have the same features. Fast is for high-volume generation and editing. Quality is for typography, fine detail and multi-reference consistency.",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": "BFL: use fast for high-volume work, quality when typography, fine detail or consistency across references matter. The Decoder and Unite.AI say the same. Docs: 'quality' (default) for typography, fine detail, multi-reference consistency and 4K; 'fast' for high-volume work, interactive previews and latency-sensitive pipelines."
+    },
+    {
+      "claim": "In the API, mode defaults to 'quality'.",
+      "supported_by": [
+        2,
+        3
+      ],
+      "evidence": "Docs: mode 'defaults to \"quality\"'. Unite.AI: the documentation makes quality the default."
+    },
+    {
+      "claim": "Generation and editing are supported at up to 4K, which is 16 MP.",
+      "supported_by": [
+        0,
+        2,
+        3
+      ],
+      "evidence": "BFL: 'supports generation and editing at up to 4K, or 16 MP'. Docs: 'Generate and edit images up to 4K'; 4k is 16.8 MP. Unite.AI says the same."
+    },
+    {
+      "claim": "Custom output size ranges from 0.25 to 16.82 MP, with a minimum side of 177 px and an aspect-ratio limit of 8:1. Dimensions need not be divisible by 16.",
+      "supported_by": [
+        2,
+        3
+      ],
+      "evidence": "Docs limits table: '0.25 to 16.82 megapixels, minimum side 177 px, within an 8:1 aspect ratio', 'no divisible-by-16 rule'. Unite.AI repeats the same figures."
+    },
+    {
+      "claim": "Mask-based editing lets users paint or brush over the area to change. Only the masked pixels can change and the rest of the image stays intact.",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": "BFL: 'Everything outside that area stays intact.' The Decoder: 'Users can mask the area they want to edit'. Unite.AI: the mask defines which pixels can change. Docs mention painted masks."
+    },
+    {
+      "claim": "Users can specify hex colour codes and draw bounding boxes to position objects or edits. The API accepts 1 to 32 boxes per request.",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": "BFL: 'specify a hex code... or draw bounding boxes'. The Decoder: 'specify exact color codes, and use bounding boxes'. Docs: '1 to 32 boxes per request'. Unite.AI repeats the 1 to 32 figure."
+    },
+    {
+      "claim": "Multi-reference input: the API accepts up to 10 reference images, each at most 20 MB.",
+      "supported_by": [
+        2,
+        3
+      ],
+      "evidence": "Docs: 'Up to 10 images (20 MB max each, URL or base64)'. Unite.AI: 'up to 10 images, each no larger than 20 MB'."
+    },
+    {
+      "claim": "BFL says the model keeps people and products consistent across multiple references and edits. It is pitched at advertisers, e-commerce catalogs and virtual try-on, and media concept art and storyboards.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "BFL: 'keeps the subjects consistent across multiple edits'. The Decoder: pitched to advertisers needing consistency. Unite.AI lists the same target uses."
+    },
+    {
+      "claim": "The model can edit, translate or add text inside images while matching existing lettering. It can also change weather, season, lighting or gaze, and do style transfer from a second reference image.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "BFL: 'change, translate, or add text within an image while matching its existing lettering'; style transfer from a second image. Unite.AI repeats these capabilities."
+    },
+    {
+      "claim": "In third-party Elo rankings, FLUX 3.1 Image moves up 14 places from FLUX 3 Image and scores above Nano Banana 2.1. This is BFL's claim, and the charts cite Artificial Analysis Elo.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "BFL: 'moves up 14 places from FLUX 3 Image and scores above Nano Banana 2.1'. The Decoder: 'ranks 14 places higher... ahead of Nano Banana 2.1, according to the company'. Unite.AI: BFL reports the same."
+    },
+    {
+      "claim": "Companies can license FLUX weights and fine-tune them on their own data, IP, products or style, with support from BFL's forward-deployed engineers, and run the models on their own infrastructure.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "BFL: 'license FLUX weights and fine-tune them... run on your own infrastructure'. The Decoder: 'Companies can license the model and fine-tune it on their own data.' Unite.AI repeats the engineers and own-infrastructure points."
+    },
+    {
+      "claim": "Web grounding is optional and off by default. 'auto' lets the model decide per request, and 'force' always attempts a lookup before generating, with a fallback if the lookup fails.",
+      "supported_by": [
+        2,
+        3
+      ],
+      "evidence": "Docs grounding table: 'off' (default), 'auto', 'force' ('falls back gracefully'). Unite.AI describes the same behaviour."
+    },
+    {
+      "claim": "API behaviour: results come back via a polling_url unless a webhook is supplied. Signed result URLs expire after 1 hour. Output is JPEG by default or PNG. safety_tolerance runs from 0 (strictest) to 4, default 2.",
+      "supported_by": [
+        2,
+        3
+      ],
+      "evidence": "Docs: 'download... within 1 hour'; output_format 'jpeg (default) or png'; safety_tolerance '0 (strictest) to 4, default 2'. Unite.AI repeats these details."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "The BFL speed charts give per-mode timings that differ from the headline '3 seconds'. Text-to-image at 1 MP is 2.7s (fast) and 3.2s (quality). Image editing is 4.0s (fast) and 4.5s (quality). The edit timings are longer than 3 seconds.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Chart alt text on the BFL blog: 'FLUX 3.1 fast (4.0s) and quality (4.5s) edit faster than every frontier model shown'. Text-to-image chart: 'fast (2.7s) and quality (3.2s)'."
+    },
+    {
+      "claim": "The BFL speed-across-resolutions chart gives 4K (16 MP) timings of 13.0s–20.5s across modes and tasks. The upper end is above the '<15 seconds' headline.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Chart alt text: '1K (1 MP) in 2.7s–4.5s through 2K (4 MP) to 4K (16 MP) in 13.0s–20.5s for text-to-image and image editing'."
+    },
+    {
+      "claim": "BFL describes FLUX 3.1 Image as 'the fastest frontier image model in the world'. This is a company claim, and only the BFL blog states it.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "BFL blog: 'FLUX 3.1 Image is the fastest frontier image model in the world.'"
+    },
+    {
+      "claim": "The API endpoint is POST https://api.bfl.ai/v1/flux-3.1-image.",
+      "supported_by": [
+        3
+      ],
+      "evidence": "Docs quickstart posts to https://api.bfl.ai/v1/flux-3.1-image."
+    }
+  ]
+}
