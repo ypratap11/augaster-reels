@@ -24,5 +24,6 @@
       "url": "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }

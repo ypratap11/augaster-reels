@@ -5,6 +5,7 @@ slug: "flux-3-1-image-launch"
 description: "Black Forest Labs (BFL) released FLUX 3.1 Image on December 3, 2026. It is available now in Image Studio and through the BFL API, with a free try option. BFL..."
 tags: ["AI", "FLUX", "ImageGeneration", "SmallBusiness", "Marketing", "GenerativeAI"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/Dgly2ONBayZ/"
 ---
 **What happened.** Black Forest Labs (BFL) released FLUX 3.1 Image on December 3, 2026. It is available now in Image Studio and through the BFL API, with a free try option. BFL says the model generates or edits a 1 MP image in 3 seconds, and generates at resolutions up to 16 MP in under 15 seconds.
 
