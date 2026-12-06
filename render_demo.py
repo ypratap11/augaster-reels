@@ -216,7 +216,7 @@ def main():
                             "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
                             "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out],
                            stdin=subprocess.PIPE)
-    thumb_done = False
+    thumb_done, previewed = False, set()
     for fno in range(int(total * FPS)):
         t = fno / FPS
         seg = next(s for s in reversed(timeline) if t >= s["start"])
@@ -235,6 +235,11 @@ def main():
         if not thumb_done and sc["kind"] == "card" and local > 1.0:
             frame.save(os.path.join(outdir, "thumbnail.png"))
             thumb_done = True
+        si = timeline.index(seg)
+        if si not in previewed and local >= seg["dur"] * 0.85:
+            os.makedirs(os.path.join(outdir, "preview"), exist_ok=True)
+            frame.save(os.path.join(outdir, "preview", f"scene-{si + 1}.png"))
+            previewed.add(si)
         enc.stdin.write(frame.tobytes())
     enc.stdin.close()
     if enc.wait() != 0:

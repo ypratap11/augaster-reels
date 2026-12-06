@@ -45,4 +45,5 @@ jobs:
             demos/${{ inputs.demo }}/demo.mp4
             demos/${{ inputs.demo }}/thumbnail.png
             demos/${{ inputs.demo }}/captions.srt
+            demos/${{ inputs.demo }}/preview/
           retention-days: 30
