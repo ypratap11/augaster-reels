@@ -42,7 +42,7 @@ F_CAP = rr.font("SemiBold", 34)
 
 COLORS = {"prompt": B["accent"], "tool": B["muted"], "out": (205, 210, 230), "say": B["text"],
           "block": (244, 114, 114), "ok": (126, 222, 156), "dim": (120, 125, 160)}
-PREFIX = {"prompt": "> ", "tool": "⏺ ", "block": "✗ ", "ok": "✓ ", "say": "", "out": "  ", "dim": "  "}
+PREFIX = {"prompt": "> ", "tool": "● ", "block": "✗ ", "ok": "✓ ", "say": "", "out": "  ", "dim": "  "}
 PAD_START, PAD_END = 0.35, 0.75
 
 TERM = (60, 140, 1190, 930)          # x0, y0, x1, y1
