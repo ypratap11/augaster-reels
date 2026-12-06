@@ -8,3 +8,7 @@ voices/
 offers/upwork-proposals-*.md
 offers/upwork-market-scan-*.md
 offers/upwork-seen.txt
+offers/service-offers-*.md
+offers/crash-course-*.md
+demos/*/_work/
+demos/*/demo.mp4

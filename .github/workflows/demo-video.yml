@@ -1,0 +1,48 @@
+name: Demo video
+
+# Renders a narrated 1920x1080 demo video from demos/<folder>/demo.json.
+# Manual only. Nothing is committed or published: the MP4 is attached to the run as an artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      demo:
+        description: "Folder name in demos/, e.g. claude-team-setup"
+        required: true
+        default: claude-team-setup
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    container: python:3.12-slim-bookworm
+    timeout-minutes: 40
+    steps:
+      - name: Install system packages
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends git ffmpeg fonts-inter fonts-dejavu-core curl ca-certificates >/dev/null
+
+      - uses: actions/checkout@v4
+
+      - name: Cache voice models
+        uses: actions/cache@v4
+        with:
+          path: voices
+          key: voices-piper-lessac-kokoro-v1
+
+      - name: Setup (Python packages + voice)
+        run: bash setup.sh
+
+      - name: Render
+        run: python render_demo.py "demos/${{ inputs.demo }}/demo.json" --voice kokoro:af_heart
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: demo-${{ inputs.demo }}
+          path: |
+            demos/${{ inputs.demo }}/demo.mp4
+            demos/${{ inputs.demo }}/thumbnail.png
+            demos/${{ inputs.demo }}/captions.srt
+          retention-days: 30

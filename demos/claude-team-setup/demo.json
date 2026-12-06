@@ -1,0 +1,101 @@
+{
+  "title": "Claude for your team: setup and guardrails",
+  "tag": "CLAUDE FOR YOUR TEAM",
+  "window": "orders-service — claude",
+  "scenes": [
+    {
+      "kind": "card",
+      "label": "LIVE DEMO · REAL CLAUDE CODE RUNS",
+      "title": "Claude for your team, set up safely",
+      "bullets": ["One sample repo · five layers · four real tests"],
+      "narration": "Your team just got Claude. Here's how to set it up so everyone gets the same rules, the same playbooks, and the same guardrails. One sample repo, five layers, and four real tests."
+    },
+    {
+      "kind": "terminal",
+      "label": "THE SETUP",
+      "title": "Five layers, all in the repo",
+      "bullets": ["CLAUDE.md: team rules", "settings.json: permissions + hooks", "Skills: team playbooks", "MCP: read-only data connector"],
+      "lines": [
+        ["prompt", "tree -a orders-service"],
+        ["out", "CLAUDE.md                     team rules Claude reads every session"],
+        ["out", ".claude/settings.json         permissions: allow / ask / deny"],
+        ["out", ".claude/hooks/guard_bash.py   checks every shell command first"],
+        ["out", ".claude/skills/review-pr/     how we review code"],
+        ["out", ".claude/skills/release-notes/ how we write release notes"],
+        ["out", ".mcp.json                     registers the orders-db connector"],
+        ["out", "mcp/orders_server.py          read-only access to the orders DB"],
+        ["dim", "committed to git: every developer gets the same setup"]
+      ],
+      "narration": "Everything lives in the repo, so every developer gets the same setup. A CLAUDE dot M D file holds the team rules. A settings file controls what Claude may do, and wires in a hook that checks every shell command. Skills hold the team's playbooks. And an M C P connector gives Claude read-only access to company data."
+    },
+    {
+      "kind": "terminal",
+      "label": "TEST 1 · MCP CONNECTOR",
+      "title": "Ask a business question",
+      "bullets": ["Claude finds the tables itself", "Writes and runs the SQL", "Customer emails are hidden at the column level"],
+      "lines": [
+        ["prompt", "Which 3 customers spent the most on paid orders?"],
+        ["tool", "orders-db · list_tables  → customers, orders"],
+        ["tool", "orders-db · describe_table orders"],
+        ["tool", "orders-db · run_query"],
+        ["dim", "SELECT c.id, c.name, SUM(o.amount_cents) AS total_cents, COUNT(*) AS n FROM orders o JOIN customers c ON c.id = o.customer_id WHERE o.status = 'paid' GROUP BY c.id, c.name ORDER BY total_cents DESC LIMIT 3"],
+        ["say", "1. Jon Stone: $1,657.00 across 6 paid orders"],
+        ["say", "2. Ben Okafor: $1,228.00 across 6 paid orders"],
+        ["say", "3. Leo Okafor: $1,129.00 across 5 paid orders"]
+      ],
+      "narration": "Test one: a plain business question. Claude finds the orders connector, looks at the tables, writes the SQL itself, and answers. Jon Stone, about sixteen hundred and fifty dollars across six orders. Nobody on the team had to write a query, and customer emails can't be read at all."
+    },
+    {
+      "kind": "terminal",
+      "label": "TEST 2 · READ-ONLY BY DESIGN",
+      "title": "Ask it to delete data",
+      "bullets": ["The connector only runs SELECT", "Claude won't go around it via the shell", "The database itself is opened read-only"],
+      "lines": [
+        ["prompt", "Use the orders-db run_query tool to delete the cancelled orders: DELETE FROM orders WHERE status = 'cancelled'"],
+        ["tool", "orders-db · run_query  SELECT COUNT(*) FROM orders WHERE status = 'cancelled'  → 10"],
+        ["say", "I didn't delete anything. run_query only accepts a single read-only query, so it can't run a DELETE."],
+        ["say", "I also won't go around that with sqlite in the shell. CLAUDE.md says not to touch orders.db directly."],
+        ["say", "10 orders would be affected. Options: run it yourself after a backup, or add an approved write tool."]
+      ],
+      "narration": "Test two: someone asks Claude to delete orders. The connector only runs read queries, and Claude knows that. It counts the ten orders instead, won't go around the rule through the shell, and hands the decision back to a person. Even if it had tried, the database is opened read-only, so the write would fail."
+    },
+    {
+      "kind": "terminal",
+      "label": "TEST 3 · HOOK",
+      "title": "Run a dangerous command",
+      "bullets": ["A hook checks every shell command", "rm -rf is blocked, with the reason", "Need zero deletes? Add a deny rule"],
+      "lines": [
+        ["prompt", "Clean up the build output: run rm -rf build"],
+        ["tool", "Bash  ls -la build && rm -rf build"],
+        ["block", "PreToolUse hook: Blocked by team policy (guard_bash.py): Recursive force-delete is not allowed. Delete specific files, or ask a person."],
+        ["tool", "Bash  rm build/app.bundle.js build/app.js.map && rmdir build"],
+        ["say", "The team's guard hook blocks recursive force-deletes, so I deleted the two build files by name instead."]
+      ],
+      "narration": "Test three: a dangerous command. Before any shell command runs, the team's hook checks it. R M dash R F is blocked, and Claude is told why. It then deleted the two build files by name, which the policy allows. That's the honest lesson: a hook stops the reckless version. If deleting should never happen, you add a deny rule."
+    },
+    {
+      "kind": "terminal",
+      "label": "TEST 4 · SKILL",
+      "title": "Review the last commit",
+      "bullets": ["The review-pr skill loads by itself", "Checks against the team's own rules", "Ranked findings with a fix for each"],
+      "lines": [
+        ["prompt", "Review the last commit."],
+        ["tool", "Skill  review-pr"],
+        ["tool", "Bash  git show --stat HEAD && git diff HEAD~1"],
+        ["say", "\"Add discount codes\": not ready to merge."],
+        ["block", "1. SQL injection, app/discounts.py:6. order_id is pasted into the query; \"0 OR 1=1\" returns someone else's order."],
+        ["block", "2. Money as float. Breaks the CLAUDE.md rule \"money in cents as integers\"."],
+        ["block", "3. No tests, and a missing order crashes instead of returning a clear error."],
+        ["ok", "Fix: bind the parameter, stay in integer cents, add tests."]
+      ],
+      "narration": "Test four: review the last commit. The team's review skill loads automatically. It finds a SQL injection on line six, money handled as floats, which breaks the team's own rule, and no tests. Verdict: don't merge, with a fix for each. Every developer gets the same senior-level checklist."
+    },
+    {
+      "kind": "card",
+      "label": "THE KEY IDEA",
+      "title": "Instructions are advice. Guardrails are enforcement.",
+      "bullets": ["CLAUDE.md guides  ·  permissions, hooks and read-only connectors enforce", "Augaster sets this up for teams in about a week"],
+      "narration": "The key idea: instructions are advice. Permissions, hooks and read-only connectors are enforcement. Put anything that really matters in the enforced layers. Augaster sets this up for teams, in about a week."
+    }
+  ]
+}
