@@ -5,6 +5,7 @@ slug: "qwen4-35b-a3b-local-model"
 description: "Alibaba's Qwen team has released Qwen4-35B-A3B on Hugging Face. It is the first open-weight model in the Qwen4 family. The closed Qwen4-Max flagship launched..."
 tags: ["AI", "SmallBusiness", "OpenSource", "Qwen", "Alibaba", "GenerativeAI"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DgoZTUIpuy-/"
 ---
 **What happened.** Alibaba's Qwen team has released Qwen4-35B-A3B on Hugging Face. It is the first open-weight model in the Qwen4 family. The closed Qwen4-Max flagship launched in mid-November. The new model is licensed under Apache 2.0, which permits commercial use, modification and redistribution, including fine-tuning, distilling and deploying in proprietary products.
 

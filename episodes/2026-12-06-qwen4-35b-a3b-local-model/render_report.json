@@ -20,5 +20,6 @@
       "url": "https://www.techeblog.com/alibaba-qwen4-35b-a3b-open-weight-model-release-demo/"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }
