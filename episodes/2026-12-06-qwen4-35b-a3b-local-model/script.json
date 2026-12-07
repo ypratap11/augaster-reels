@@ -1,0 +1,64 @@
+{
+  "episode": "2026-12-06",
+  "series": "Augaster AI Digest",
+  "story": "Alibaba's Qwen team releases Qwen4-35B-A3B, an Apache 2.0 open-weights model that businesses can use commercially",
+  "sources": [
+    {
+      "name": "Hugging Face blog (Welcome Qwen 4)",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "name": "VentureBeat (Carl Franzen)",
+      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+    },
+    {
+      "name": "TechEBlog (Jackson Chung)",
+      "url": "https://www.techeblog.com/alibaba-qwen4-35b-a3b-open-weight-model-release-demo/"
+    }
+  ],
+  "source_line": "Sources: Hugging Face, VentureBeat, TechEBlog",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Alibaba's new open AI model",
+      "point": "Apache 2.0, commercial use OK",
+      "narration": "Alibaba released an AI model you can download and use commercially."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "Qwen4-35B-A3B is out on Hugging Face",
+      "point": "First open-weight Qwen4 model",
+      "narration": "Alibaba's Qwen team put Qwen four, thirty-five B on Hugging Face. It's licensed Apache two point oh."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Text, image and video in, text out",
+      "point": "1M-token context window",
+      "narration": "It takes text, image and video, with a one million token context."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Build on it, but test first",
+      "point": "Fine-tune and ship commercially",
+      "narration": "The license lets you fine-tune it and ship it in products. The catch: test hardware needs first."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Pilot before you switch",
+      "point": "",
+      "narration": "Our take: pilot it on one task and compare it against your current tool before switching."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}

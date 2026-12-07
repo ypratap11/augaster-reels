@@ -1,0 +1,24 @@
+{
+  "duration_sec": 32.88,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-12-06-qwen4-35b-a3b-local-model/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "Hugging Face blog (Welcome Qwen 4)",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "name": "VentureBeat (Carl Franzen)",
+      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops"
+    },
+    {
+      "name": "TechEBlog (Jackson Chung)",
+      "url": "https://www.techeblog.com/alibaba-qwen4-35b-a3b-open-weight-model-release-demo/"
+    }
+  ],
+  "approved": false
+}

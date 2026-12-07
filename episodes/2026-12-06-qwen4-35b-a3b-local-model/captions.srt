@@ -1,0 +1,96 @@
+1
+00:00:00,100 --> 00:00:01,563
+Alibaba released an AI
+
+2
+00:00:01,563 --> 00:00:03,026
+model you can download
+
+3
+00:00:03,026 --> 00:00:04,431
+and use commercially.
+
+4
+00:00:04,731 --> 00:00:06,365
+Alibaba's Qwen team put
+
+5
+00:00:06,365 --> 00:00:08,062
+Qwen four, thirty-five B
+
+6
+00:00:08,062 --> 00:00:09,570
+on Hugging Face. It's
+
+7
+00:00:09,570 --> 00:00:11,330
+licensed Apache two point
+
+8
+00:00:11,330 --> 00:00:11,707
+oh.
+
+9
+00:00:12,007 --> 00:00:13,295
+It takes text, image
+
+10
+00:00:13,295 --> 00:00:14,415
+and video, with a
+
+11
+00:00:14,415 --> 00:00:16,039
+one million token context.
+
+12
+00:00:16,339 --> 00:00:17,494
+The license lets you
+
+13
+00:00:17,494 --> 00:00:18,700
+fine-tune it and ship
+
+14
+00:00:18,700 --> 00:00:19,805
+it in products. The
+
+15
+00:00:19,805 --> 00:00:21,262
+catch: test hardware needs
+
+16
+00:00:21,262 --> 00:00:21,715
+first.
+
+17
+00:00:22,015 --> 00:00:23,107
+Our take: pilot it
+
+18
+00:00:23,107 --> 00:00:24,044
+on one task and
+
+19
+00:00:24,044 --> 00:00:25,396
+compare it against your
+
+20
+00:00:25,396 --> 00:00:27,113
+current tool before switching.
+
+21
+00:00:27,413 --> 00:00:29,150
+Full breakdown and sources
+
+22
+00:00:29,150 --> 00:00:30,527
+on augaster dot com.
+
+23
+00:00:30,527 --> 00:00:32,323
+Follow for weekly practical
+
+24
+00:00:32,323 --> 00:00:32,683
+AI.
+

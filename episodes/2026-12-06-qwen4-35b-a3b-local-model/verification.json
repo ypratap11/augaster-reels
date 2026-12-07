@@ -1,0 +1,248 @@
+{
+  "title": "Alibaba releases Qwen4-35B-A3B, a free Apache 2.0 open-weights model that runs on a 24 GB laptop",
+  "episode_number": 41,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://huggingface.co/blog/qwen4",
+      "name": "Hugging Face blog (Welcome Qwen 4)",
+      "fetched": true,
+      "published": "December 4, 2026",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+      "name": "VentureBeat (Carl Franzen)",
+      "fetched": true,
+      "published": "11:44 am, PT, December 4, 2026",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 2,
+      "url": "https://www.techeblog.com/alibaba-qwen4-35b-a3b-open-weight-model-release-demo/",
+      "name": "TechEBlog (Jackson Chung)",
+      "fetched": true,
+      "published": "December 4, 2026",
+      "kind": "original_reporting"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "Alibaba's Qwen team released Qwen4-35B-A3B on Hugging Face.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face!' [1] 'Alibaba released Qwen4-35B-A3B on Hugging Face and ModelScope'. [2] 'Weights appear on Hugging Face and ModelScope'."
+    },
+    {
+      "claim": "The model is licensed under Apache 2.0.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'licensed under Apache-2.0'. [1] 'released the weights under Apache 2.0'. [2] 'under the Apache 2.0 license'."
+    },
+    {
+      "claim": "The license permits commercial use, modification and redistribution (fine-tuning, distilling and deploying in proprietary products).",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[2] 'permits commercial use, modification, and redistribution'. [1] Apache 2.0 allows organizations to download, fine-tune, distill and deploy it in proprietary commercial products."
+    },
+    {
+      "claim": "Qwen4-35B-A3B is the first open-weight model in Alibaba's Qwen4 family. The closed Qwen4-Max flagship launched in mid-November.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] 'first open-weight model in its fourth-generation family'; 'closed Qwen4-Max flagship launched in mid-November'. [2] 'first open-weight model from its Qwen4 series' (no Qwen4-Max mention)."
+    },
+    {
+      "claim": "The model takes text, image and video inputs and produces text output.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'native text, image, and video inputs → text output'. [1] 'native text, image, and video understanding'. [2] 'accepts text, images, and video, then produces text replies'."
+    },
+    {
+      "claim": "The context window is 1M tokens.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] '1M token context window'. [1] '1-million-token context window'."
+    },
+    {
+      "claim": "The native context window is exactly 1,048,576 tokens.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] 'native 1,048,576-token context window'. [2] 'A native context window holds 1,048,576 tokens'."
+    },
+    {
+      "claim": "It is a Mixture-of-Experts model with about 35B main parameters.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] '~35B main parameters'. [1] 'core language model contains 35 billion parameters organized into 256 experts'. [2] 'around 3 billion of the total 35 billion parameters'."
+    },
+    {
+      "claim": "Active parameters per token: VentureBeat and TechEBlog print about 3 billion.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] 'activates just 3 billion parameters per token'. [2] 'activates around 3 billion ... for each token'. This disagrees with Hugging Face's ~3.8B."
+    },
+    {
+      "claim": "Total parameters including the n-gram embedding table are about 56-57B. The table is about 20-20.5B and sits at layer two.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] '~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total)'. [1] '56.82 billion total parameters on disk'; '20-billion-parameter n-gram embedding table'. [2] 'approximately 56 to 57 billion'."
+    },
+    {
+      "claim": "The model has 256 experts, with eight routed experts plus one shared expert active per token.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] '256 routed experts'; 'eight selected experts and the shared expert'. [1] '256 experts, with only eight routed experts and one shared expert'."
+    },
+    {
+      "claim": "The reasoning effort setting has levels xhigh, high, low and off.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'reasoning_effort levels (\"xhigh\", \"high\", \"low\", \"off\")'. [1] 'reasoning_effort parameter (xhigh, high by default, low, or off)'."
+    },
+    {
+      "claim": "Alibaba's cloud API price is $0.06 per million input tokens and $0.36 per million output tokens (TechEBlog gives approximate cents).",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] 'qwen4-35b-a3b at $0.06 per million input tokens and $0.36 per million output tokens'. [2] 'approximately six cents per million tokens, with an output of approximately thirty-six cents'."
+    },
+    {
+      "claim": "On the Artificial Analysis Intelligence Index the model scores 25 at maximum reasoning effort. This is the highest among open-weight models under 150B total parameters.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] 'scores 25' on Intelligence Index v5.0.2; 'higher ... than any other model under 150 billion total parameters'. [2] 'scores 25 on the Artificial Analysis Intelligence Index'; 'outperforms all other open-weight models with less than 150 billion parameters'."
+    },
+    {
+      "claim": "It beats the dense Qwen3.8-27B on 10 of 12 published benchmarks. It beats the larger Qwen3.8-Flash-Next on some tests and trails it on others (e.g. coding, GPQA).",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] 'beats Qwen3.8-27B on 10 tests'; trails Flash-Next on FrontierCode-AA 2.0, Terminal-Bench 4.1 and GPQA. [2] 'outperforms ... Qwen3.8-27B ... in 10 of the twelve tests'; larger model 'continues to outperform' on some coding and science questions. [0] says only that it is 'comparable' to Qwen 3.8 Flash Next."
+    },
+    {
+      "claim": "Day-0 tooling support includes llama.cpp, vLLM, SGLang and MLX.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX'. [1] 'vLLM, SGLang ... llama.cpp, Ollama ... mlx-vlm'."
+    },
+    {
+      "claim": "Day-0 tooling support includes Ollama.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] lists Ollama among local builds. [2] 'including Ollama, llama.cpp, vLLM, SGLang, and Apple's MLX'."
+    },
+    {
+      "claim": "AMD announced day-zero support for Ryzen AI Max PCs and Radeon GPUs.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] 'AMD announced day-zero support for Ryzen AI Max PCs and Radeon GPUs'. [2] 'AMD revealed day-zero benchmarks ... on Ryzen AI Max processors and Radeon graphics'."
+    },
+    {
+      "claim": "Weights are also on ModelScope.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] and [2] both say 'Hugging Face and ModelScope'."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Release date: all three sources are dated December 4, 2026, and the release is described as happening that week. Alibaba's own announcement was not fetched, so the exact release time is unconfirmed.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'Published December 4, 2026'. [1] Byline '11:44 am, PT, December 4, 2026'. [2] 'By Jackson Chung December 4, 2026'; 'released ... this week'."
+    },
+    {
+      "claim": "Active parameters per token: Hugging Face prints ~3.8B.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] '~3.8B active parameters per token'."
+    },
+    {
+      "claim": "Quantized versions need roughly 18 GB to 25 GB of memory, which VentureBeat says is small enough for a 24 GB MacBook. This is not 24 GB for every build: the top of the range exceeds 24 GB, and the lower figures depend on quantization and on keeping the n-gram table on an SSD.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "[1] 'compressed versions of the model require roughly 18 GB to 25 GB of memory — small enough to run locally on a standard 24 GB Apple MacBook Air or MacBook Pro'; LM Studio build 'roughly 22 GB'; 3-bit GGUF 'fit into 18 GB at short context' with the n-gram table offloaded to an SSD."
+    },
+    {
+      "claim": "The 4-bit model needs 21 to 25 GB of memory when the lookup table is kept on SSD, which TechEBlog says suits a Mac with 24 GB unified memory.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] 'the 4-bit model will need between 21 and 25 GB of memory, which is good for a Mac with 24 GB of unified memory'."
+    },
+    {
+      "claim": "An embedded tweet in TechEBlog says the 4-bit file is 35 GB, with 11.5 GB of it an n-gram table kept off the GPU. It fits one RTX 5090 at about 25 GB on the card with context loaded. This is a user's claim, not TechEBlog's own, and sits uneasily with the 21-25 GB figure.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] Quoted tweet from @witcheer: 'a 4-bit file is 35 GB, and it fits one RTX 5090 with a 131K context'."
+    },
+    {
+      "claim": "The model is open-weight, not open-source by the OSI definition. Alibaba withholds the training datasets, and the model scores 39/100 on Artificial Analysis's Openness Index.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "[1] 'open-weight, not fully open-source ... withholds its pre-training and post-training datasets'; '39 out of 100'."
+    },
+    {
+      "claim": "Alibaba's launch post on X says it 'runs on a single GPU when quantized'.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "[1] quotes @Alibaba_Qwen's launch announcement on X. Not independently verified."
+    },
+    {
+      "claim": "Verification gap: no Alibaba-authored announcement (Qwen blog, model card or X post) could be fetched. The Hugging Face blog is a partner's launch post written with the Qwen team. The 24 GB laptop claim is stated only by VentureBeat and TechEBlog, and the Hugging Face post does not mention it.",
+      "supported_by": [],
+      "evidence": "Extra fetches of the Qwen model card and web searches for Alibaba's own announcement failed with 'Server tool use limit exceeded'."
+    }
+  ]
+}
