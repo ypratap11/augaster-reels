@@ -5,6 +5,7 @@ slug: "cohere-transcribe-2-nano"
 description: "Cohere has released Transcribe 2 and Transcribe 2 Nano, free open-source speech-to-text models for dictation and meeting notes. They update the first Cohere ..."
 tags: ["AI", "SmallBusiness", "SpeechToText", "OpenSource", "Productivity", "MeetingNotes"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DgrFKNNsbyR/"
 ---
 **What happened.** Cohere has released Transcribe 2 and Transcribe 2 Nano, free open-source speech-to-text models for dictation and meeting notes. They update the first Cohere Transcribe model, which came out in March 2026 (cohere-transcribe-03-2026). An Arabic version followed in July 2026.
 

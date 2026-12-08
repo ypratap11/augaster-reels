@@ -20,5 +20,6 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }
