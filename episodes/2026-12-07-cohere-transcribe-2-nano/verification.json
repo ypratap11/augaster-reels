@@ -1,0 +1,163 @@
+{
+  "title": "Cohere releases Transcribe 2 and Nano, free open-source speech-to-text models for dictation and meeting notes",
+  "episode_number": 42,
+  "cta": "service",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "name": "TechCrunch (Ivan Mehta)",
+      "fetched": true,
+      "published": "2026-12-07",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 1,
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+      "name": "The Neuron daily digest",
+      "fetched": true,
+      "published": "2026-12-07 (page titled Tuesday, December 8)",
+      "kind": "roundup"
+    },
+    {
+      "index": 2,
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "name": "Cohere Labs Hugging Face model card (Transcribe 2 Nano)",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    },
+    {
+      "index": 3,
+      "url": "https://cohere.com/blog/transcribe-2",
+      "name": "Cohere blog: Transcribe 2",
+      "fetched": false,
+      "published": "",
+      "kind": "primary"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "The announcement is not older than the sources imply. The first Cohere Transcribe model came out in March 2026 (cohere-transcribe-03-2026), and an Arabic version came out in July 2026. Transcribe 2 and Nano are the updates.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "TechCrunch: first transcription model released in March with 14 languages, Arabic version in July. Model card refers to the previous release 'cohere-transcribe-03-2026' and the earlier Arabic model 'cohere-transcribe-arabic-07-2026'."
+    },
+    {
+      "claim": "Transcribe 2 Nano is a 450-million-parameter model.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "TechCrunch: Nano version 'with 450 million parameters'. Model card: 'open-weight 450M-parameter speech recognition (ASR) model'."
+    },
+    {
+      "claim": "Nano is designed to run on consumer or everyday devices and is suited to on-device use.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "TechCrunch: 'can run on consumer devices'. The Neuron: 'designed to run on everyday devices'. Model card: 'suited to on-device use, low-latency workloads, and high-volume serving'."
+    },
+    {
+      "claim": "The models support 14 languages.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "The Neuron: 'two downloadable speech recognition models supporting 14 languages'. Model card: Nano is 'for 14 languages'. TechCrunch only gives 14 languages for the March model."
+    },
+    {
+      "claim": "The new models add word-level timestamps and automatic language detection.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "TechCrunch: 'gains word-level timestamps and automatic language detection'. The Neuron lists both. Model card: 'adds word-level timestamps, detects the spoken language'."
+    },
+    {
+      "claim": "The models offer a verbatim mode and a clean mode. Clean mode drops fillers such as 'uh' and repeated words, and suits dictation.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "TechCrunch: 'verbatim and clean model [sic]', clean useful for dictation apps like Superwhisper, Handy and TypeWhisper. The Neuron: word-for-word or cleaned-up transcripts. Model card: transcript_mode='clean' leaves fillers out, 'which suits dictation'."
+    },
+    {
+      "claim": "The models are released under the Apache 2.0 license and are downloadable open-weight models.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "The Neuron: 'Both models are available under a permissive Apache 2.0 license' and are 'downloadable'. Model card: 'governed by an Apache 2.0 license' and 'open-weight'. No source uses the word 'free' or states a price."
+    },
+    {
+      "claim": "Cohere's benchmark: Transcribe 2 scored a 4.39% word error rate on the Open ASR Leaderboard's 7 public English sets. This is the average over seven public English test datasets, not a general accuracy figure.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "The Neuron: '4.39% word error rate across seven public English-language test datasets'. Model card table: 'Open ASR Leaderboard, 7 public sets' = 4.39 for Cohere Transcribe 2 (5.22 for Nano, 6.26 for the 03-2026 model)."
+    },
+    {
+      "claim": "Transcribe 2 has a lower word error rate than the previous version.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "TechCrunch: 'lower word error rate than its previous version'. Model card benchmark table shows 4.39 for Transcribe 2 vs 6.26 for Transcribe (03-2026) on the 7 public sets."
+    },
+    {
+      "claim": "Cohere says Transcribe 2 is the highest-ranked open model on the Hugging Face Open ASR leaderboard.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "TechCrunch: 'highest-ranked open model on HuggingFace's OpenASR leaderboard'. Model card: 'most accurate open model on the Open ASR Leaderboard, third overall behind two commercial APIs'."
+    },
+    {
+      "claim": "The sources disagree on closed-model comparison. TechCrunch says Cohere claimed Transcribe 2 beats closed models such as ElevenLabs Scribe v3. The model card says it ranks third overall behind two commercial APIs.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "TechCrunch: 'beats closed models like ElevenLabs Scribe v3'. Model card: 'third overall behind two commercial APIs'. Cohere's blog snippet from search (page not fetched) says Nano beats ElevenLabs Scribe v3 and Mistral Voxtral Mini Transcribe 3 on English."
+    },
+    {
+      "claim": "Cohere says Transcribe 2 was trained to handle background noise, far-field speech and echo. The model card says it leads the Far-field ASR Leaderboard.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "TechCrunch: 'adequately trained to handle background noise, far-field speech, and echo'. Model card: 'it leads the Far-field ASR Leaderboard'."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Cohere launched Transcribe 2 and a Nano version on Monday, December 7, 2026.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "TechCrunch (published 2026-12-07): \"On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2\" plus a Nano version. The Neuron says Cohere 'released' both but gives no date. The model card prints no date. The Cohere blog could not be fetched, so the date is not confirmed by a second readable source."
+    },
+    {
+      "claim": "Transcribe 2 is still a 2-billion-parameter model.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "TechCrunch: 'The Transcribe 2 is still a 2-billion-parameter model'. The model card only says Nano is a quarter the size of the previous 2B release (03-2026) and does not state Transcribe 2's size."
+    },
+    {
+      "claim": "Limits: the model does not do speaker diarization. It does not support free-form prompts or custom vocabulary lists.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "Model card: 'No speaker diarization' (pair with an external model for multi-speaker audio). 'free-form text prompts and custom vocabulary lists are not supported'."
+    }
+  ]
+}

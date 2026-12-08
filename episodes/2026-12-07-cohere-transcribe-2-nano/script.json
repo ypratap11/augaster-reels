@@ -1,0 +1,64 @@
+{
+  "episode": "2026-12-07",
+  "series": "Augaster AI Digest",
+  "story": "Cohere releases Transcribe 2 and Nano, free open-source speech-to-text models for dictation and meeting notes",
+  "sources": [
+    {
+      "name": "TechCrunch (Ivan Mehta)",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    },
+    {
+      "name": "The Neuron daily digest",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "name": "Cohere Labs Hugging Face model card (Transcribe 2 Nano)",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+    }
+  ],
+  "source_line": "Sources: TechCrunch, The Neuron, Cohere Labs Hugging Face model card",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Free speech-to-text for everyday devices",
+      "point": "Cohere Transcribe 2 and Nano",
+      "narration": "Free speech-to-text that can run on everyday devices? Cohere just released Transcribe two and Nano."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "Cohere ships two open models",
+      "point": "Apache 2.0, free to download",
+      "narration": "The models are free to download under Apache two point zero."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Clean mode drops the fillers",
+      "point": "14 languages supported",
+      "narration": "They support fourteen languages. Clean mode drops fillers like uh, which suits dictation."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Cheaper notes, with a catch",
+      "point": "Benchmarks are Cohere's own",
+      "narration": "Free models could cut transcription costs. The catch: accuracy figures are Cohere's own, and setup needs technical help."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Test it on your own audio",
+      "point": "Don't trust benchmarks alone",
+      "narration": "Our take: test it on your own recordings first."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER TECHNOLOGIES",
+      "title": "Want this set up for your business?",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Want this set up for your business? Link in bio."
+    }
+  ]
+}

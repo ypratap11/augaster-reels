@@ -1,0 +1,24 @@
+{
+  "duration_sec": 32.73,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-12-07-cohere-transcribe-2-nano/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "TechCrunch (Ivan Mehta)",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    },
+    {
+      "name": "The Neuron daily digest",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
+    },
+    {
+      "name": "Cohere Labs Hugging Face model card (Transcribe 2 Nano)",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+    }
+  ],
+  "approved": false
+}
