@@ -5,6 +5,7 @@ slug: "nano-banana-3-gemini"
 description: "On December 8, 2026, Google announced and began rolling out Nano Banana 3, its newest image model, in the Gemini app. The Gemini app announcement was written..."
 tags: ["AI", "Gemini", "NanoBanana3", "SmallBusiness", "GoogleAI", "ContentCreation"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DgtduULJN9a/"
 ---
 **What happened.** On December 8, 2026, Google announced and began rolling out Nano Banana 3, its newest image model, in the Gemini app. The Gemini app announcement was written by Kate Trono, Product Management Director for Media Generation in the Gemini app, and Johnnie Manzari, Distinguished Designer at Google DeepMind.
 

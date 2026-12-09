@@ -20,5 +20,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }
