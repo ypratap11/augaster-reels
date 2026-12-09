@@ -1,0 +1,156 @@
+{
+  "title": "Google launches Nano Banana 3 in Gemini: custom brand styles, precise object edits and a template gallery",
+  "episode_number": 43,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "name": "Google blog (Gemini app announcement)",
+      "fetched": true,
+      "published": "Dec 08, 2026",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://aienews.org/digest/2026-12-08/",
+      "name": "AI News Hub daily digest, 8 Dec 2026",
+      "fetched": true,
+      "published": "December 8, 2026",
+      "kind": "roundup"
+    },
+    {
+      "index": 2,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "name": "Google blog (Nano Banana 3 model announcement, DeepMind authors)",
+      "fetched": true,
+      "published": "Dec 08, 2026",
+      "kind": "primary"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "Google announced and began rolling out Nano Banana 3, its newest image model, in the Gemini app on Dec 08, 2026. This is a same-day launch, not an older announcement.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] dated Dec 08, 2026: 'Starting today, we're introducing a redesigned image experience in Gemini alongside the release of our best image model yet, Nano Banana 3'. [2] dated Dec 08, 2026: 'Today we're introducing Nano Banana 3'. [1] the 8 Dec digest lists Verge ('announcing its new Nano Banana 3 image model today') and Wired ('Today, Google debuted a new interface')."
+    },
+    {
+      "claim": "Gemini now lets users build a custom style (the Verge headline says it can match your custom style).",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'Create your custom style... build a custom style'. [1] Verge summary: 'you can now build a \"custom style\" to use with images'."
+    },
+    {
+      "claim": "Nano Banana 3 does precise object-level edits. Gemini identifies individual objects so users can select and edit one element while the rest of the image stays intact.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "[0] 'Gemini can identify individual objects on your canvas, so you can select and edit specific elements while keeping the rest of your vision intact.' [2] 'Pick out any object in an image and edit it while the rest of the scene stays intact.'"
+    },
+    {
+      "claim": "Nano Banana 3 can generate images with transparent backgrounds, for stickers, icons and design assets.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] 'generate images with transparent backgrounds out of the box... stickers, icons, and design assets'. [2] 'Make any background transparent'. [1] Engadget headline: 'Google's Nano Banana 3 can generate transparent images'."
+    },
+    {
+      "claim": "Nano Banana 3 can split a flat image into separate editable layers (background, objects, text).",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[2] 'Prompt a flat image into separate layers: the background, the objects, and the text.' [1] Engadget summary: 'now supports layers as well as transparent images'. [0] does not mention layers."
+    },
+    {
+      "claim": "Every image created or edited with Nano Banana 3 in Gemini includes an imperceptible SynthID watermark and C2PA Content Credentials.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "[0] 'outputs include an imperceptible SynthID watermark alongside C2PA Content Credentials'. [2] 'Every image generated or edited with Nano Banana 3 carries our imperceptible SynthID watermark and C2PA Content Credentials'."
+    },
+    {
+      "claim": "The Gemini app announcement is written by Kate Trono (Product Management Director, Media Generation, Gemini app) and Johnnie Manzari (Distinguished Designer, Google DeepMind). Wired says Manzari is a former iPhone camera designer now at DeepMind.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] author bylines and titles. [1] Wired summary: 'Former iPhone camera designer Johnnie Manzari, now at DeepMind'."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Nano Banana 3 was released on a Tuesday and is described by Bloomberg as the third installment of the Nano Banana model.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "[1] quotes the Bloomberg summary: 'Google released a third installment of its Nano Banana artificial intelligence model Tuesday'. 8 Dec 2026 is a Tuesday. The two Google pages do not use the phrase 'third installment'."
+    },
+    {
+      "claim": "Custom styles are built by uploading a few reference images or saving favorite colors and fonts. A style is applied by @mentioning it with tags like @stylename or @mybrand. It works on creating or editing any image (invites, social posts, flyers, slide presentations). Styles can be shared. Pre-populated styles and styles co-created with artists (Don Toliver, Shawna X, Katharine T Jacobs, Studio Brasch, Bruna Bismara and more) are available.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'Upload a few reference images or save your favorite colors and fonts... Then @mention it using tags like @stylename or @mybrand... You can even share your style with others.' [1] does not give these details. [2] mentions brand and style control from multiple reference images only for the model/API."
+    },
+    {
+      "claim": "The Gemini app gets a new gallery where users choose a template or style to start from.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'Choose a template or style from our new gallery and bring these to your images.' The sources fetched do not repeat this independently. Wired in [1] only says Google 'debuted a new interface for making higher-quality images'."
+    },
+    {
+      "claim": "Users can recolor an object with a specific hex code or restyle text by naming a font.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] 'Recolor an object with a specific hex code, or restyle text by naming a font.'"
+    },
+    {
+      "claim": "In the Gemini app, users can create up to four images at once, or up to 10 for Google AI Pro and Ultra subscribers.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'You can create up to four images at once — or up to 10 for Google AI Pro and Ultra subscribers'."
+    },
+    {
+      "claim": "All Gemini users 18 and older have access to Nano Banana 3, though limits vary depending on your subscription. The reimagined image experience is rolling out in Gemini today.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'All Gemini users 18 and older have access to Nano Banana 3, though limits vary depending on your subscription.' [2] says 'rolling out globally' and 'For everyone: Try it in the Gemini app', but does not state the 18+ age limit or subscription limits."
+    },
+    {
+      "claim": "Nano Banana 3 is rolling out globally starting today in the Gemini app, Google Search, Gemini Notebook, Google Flow, Google AI Studio (paid API key or AI Pro/Ultra), the Gemini API paid tier, Google Antigravity, Gemini for business, Google Ads, Google Pics and Docs/Slides/Drive for AI Pro/Ultra/AI Pro for Education subscribers, and in Adobe, Comfy, Figma Weave and others.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] 'Starting today, Nano Banana 3 is rolling out globally' followed by the product list. [1] lists a separate Google post on 'Create and edit images in Search with Nano Banana 3', which supports only the Search part."
+    },
+    {
+      "claim": "Nano Banana 3 outputs 1K and 2K natively, with options to upscale up to 4K and 8K. It can also output SVG in the API or Google Flow, giving editable text and scene-aware effects.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] 'native 1K and 2K outputs, with options to upscale up to 4K and 8K'; 'Request SVG outputs in the API or Google Flow'."
+    },
+    {
+      "claim": "Price: neither Google page lists a separate price for Nano Banana 3 in Gemini. The only price-related statement is Bloomberg's, via the digest: the launch aims at a wider audience 'without increasing cost'. This is single-source and unverified.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "[1] Bloomberg summary: 'vying to bring its image generation and photo editing technology to a wider audience without increasing cost.' [0] and [2] state subscription-dependent limits, but no price."
+    }
+  ]
+}

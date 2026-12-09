@@ -1,0 +1,92 @@
+1
+00:00:00,100 --> 00:00:01,571
+Google's Gemini can now
+
+2
+00:00:01,571 --> 00:00:02,816
+edit one object and
+
+3
+00:00:02,816 --> 00:00:04,175
+leave the rest alone.
+
+4
+00:00:04,475 --> 00:00:06,086
+On December eighth, twenty
+
+5
+00:00:06,086 --> 00:00:08,030
+twenty-six, Google began rolling
+
+6
+00:00:08,030 --> 00:00:09,363
+out Nano Banana three
+
+7
+00:00:09,363 --> 00:00:10,085
+in Gemini.
+
+8
+00:00:10,385 --> 00:00:11,670
+Build a custom style,
+
+9
+00:00:11,670 --> 00:00:13,598
+make transparent backgrounds, and
+
+10
+00:00:13,598 --> 00:00:14,936
+split flat images into
+
+11
+00:00:14,936 --> 00:00:15,953
+editable layers.
+
+12
+00:00:16,253 --> 00:00:17,908
+For small businesses, that
+
+13
+00:00:17,908 --> 00:00:19,448
+could mean faster social
+
+14
+00:00:19,448 --> 00:00:21,159
+graphics. The catch: images
+
+15
+00:00:21,159 --> 00:00:22,756
+carry a SynthID watermark
+
+16
+00:00:22,756 --> 00:00:24,296
+and Content Credentials.
+
+17
+00:00:24,596 --> 00:00:25,558
+Our take: test it
+
+18
+00:00:25,558 --> 00:00:26,759
+on one campaign before
+
+19
+00:00:26,759 --> 00:00:28,009
+changing your workflow.
+
+20
+00:00:28,309 --> 00:00:30,046
+Full breakdown and sources
+
+21
+00:00:30,046 --> 00:00:31,423
+on augaster dot com.
+
+22
+00:00:31,423 --> 00:00:33,219
+Follow for weekly practical
+
+23
+00:00:33,219 --> 00:00:33,579
+AI.
+

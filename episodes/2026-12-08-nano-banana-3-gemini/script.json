@@ -1,0 +1,64 @@
+{
+  "episode": "2026-12-08",
+  "series": "Augaster AI Digest",
+  "story": "Google launches Nano Banana 3 in Gemini with custom styles, precise object edits and transparent backgrounds",
+  "sources": [
+    {
+      "name": "Google blog (Gemini app announcement)",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
+    {
+      "name": "AI News Hub daily digest, 8 Dec 2026",
+      "url": "https://aienews.org/digest/2026-12-08/"
+    },
+    {
+      "name": "Google blog (Nano Banana 3 model announcement, DeepMind authors)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    }
+  ],
+  "source_line": "Sources: Google blog, AI News Hub",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Edit one object, keep the rest",
+      "point": "Gemini's new image trick",
+      "narration": "Google's Gemini can now edit one object and leave the rest alone."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "Nano Banana 3 lands in Gemini",
+      "point": "Rolling out Dec 8, 2026",
+      "narration": "On December eighth, twenty twenty-six, Google began rolling out Nano Banana three in Gemini."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Custom styles, clean backgrounds, layers",
+      "point": "Transparent PNG-style assets",
+      "narration": "Build a custom style, make transparent backgrounds, and split flat images into editable layers."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Faster graphics, with a catch",
+      "point": "Watermark + Content Credentials",
+      "narration": "For small businesses, that could mean faster social graphics. The catch: images carry a SynthID watermark and Content Credentials."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Test it on one campaign first",
+      "point": "",
+      "narration": "Our take: test it on one campaign before changing your workflow."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}
