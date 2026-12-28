@@ -1,12 +1,13 @@
 name: Make episode
 
 # One reel a day, from 8:30 AM Pacific (was three; cut 2026-12-27 to fit the API budget,
-# review around 2027-01-10). GitHub's scheduler sometimes runs late or skips a run, so this
-# checks every hour at :30 until 10 PM and posts only if nothing has been published since
-# the slot opened. A skipped hour just means the post goes out an hour later.
+# review around 2027-01-10). GitHub drops most scheduled runs: an hourly cron really started
+# only every 4-9 hours (Dec 2026). So this asks every 10 minutes from 8:30 AM to 10 PM Pacific
+# (the UTC hours below cover summer and winter time) and posts only if nothing has been
+# published since the slot opened. After 2 failed tries in a day it stops, to protect the budget.
 on:
   schedule:
-    - cron: "30 * * * *"
+    - cron: "7,17,27,37,47,57 0-5,15-23 * * *"
   workflow_dispatch:
     inputs:
       title:
@@ -23,6 +24,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: read
 
 concurrency:
   group: episode
@@ -60,12 +62,18 @@ jobs:
                   name, h, m = started[-1]
                   opened = now.replace(hour=h, minute=m, second=0, microsecond=0) - dt.timedelta(minutes=5)
                   since = opened.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-                  req = urllib.request.Request(
-                      f"https://api.github.com/repos/{os.environ['REPO']}/commits?sha=main&since={since}&per_page=100",
-                      headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}", "Accept": "application/vnd.github+json"})
-                  msgs = [c["commit"]["message"] for c in json.load(urllib.request.urlopen(req))]
+                  def api(path):
+                      req = urllib.request.Request(
+                          f"https://api.github.com/repos/{os.environ['REPO']}/{path}",
+                          headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}", "Accept": "application/vnd.github+json"})
+                      return json.load(urllib.request.urlopen(req))
+                  msgs = [c["commit"]["message"] for c in api(f"commits?sha=main&since={since}&per_page=100")]
+                  # Skipped checks end as "success", so every failure is a real (paid) try.
+                  failed = api(f"actions/workflows/episode.yml/runs?status=failure&created=%3E%3D{since}&per_page=1")["total_count"]
                   if any(m.startswith("Published") for m in msgs):
                       run, why = False, f"{name} slot already posted"
+                  elif failed >= 2:
+                      run, why = False, f"{failed} failed tries today, stopping to protect the budget"
                   else:
                       why = f"{name} slot open, nothing posted since {opened:%H:%M}"
           print(f"{now:%a %H:%M} Pacific: run={run}, mode={mode} ({why})")

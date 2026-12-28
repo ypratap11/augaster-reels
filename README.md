@@ -23,7 +23,7 @@ python3 make_episode.py --story story.json
 Roundups (AIToolsRecap, AI Weekly, Ground News…) are used as leads only: the picker follows them to the primary announcement and checks its date, and the generator requires every claim to have two sources, at least one primary or original reporting.
 
 ## Scheduled pipeline (GitHub Actions)
-`.github/workflows/episode.yml` checks hourly and posts once a day (8:30 AM to 10 PM Pacific) if nothing has been published since 8:25 AM, so a skipped GitHub trigger only delays a post: pick → generate → render → commit `episodes/<date-slug>/` → upload artifacts → publish to Instagram when the repo variable `AUTO_PUBLISH` is `true` and the safety gate in `publish_instagram.py` passes.
+`.github/workflows/episode.yml` asks GitHub for a check every 10 minutes from 8:30 AM to 10 PM Pacific (GitHub drops most scheduled runs) and posts once a day if nothing has been published since 8:25 AM. It stops after 2 failed tries in a day: pick → generate → render → commit `episodes/<date-slug>/` → upload artifacts → publish to Instagram when the repo variable `AUTO_PUBLISH` is `true` and the safety gate in `publish_instagram.py` passes.
 - One-time: add the repo secret `A_API_KEY` (your Anthropic API key; the workflow passes it to the scripts as `ANTHROPIC_API_KEY`) (Settings → Secrets and variables → Actions).
 - Manual run: Actions → Make episode → Run workflow; optionally give a title and space-separated source URLs to skip the picker.
 
