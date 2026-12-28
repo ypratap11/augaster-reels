@@ -20,5 +20,6 @@
       "url": "https://aiweekly.co/alerts/anthropic-opens-claude-saved-logins-beta-to-us-paid-users"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }

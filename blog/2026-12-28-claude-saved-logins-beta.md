@@ -5,6 +5,7 @@ slug: "claude-saved-logins-beta"
 description: "Anthropic has opened a beta of Saved Logins for Claude. The feature lets Claude sign in to websites for you, using a username and password you've stored, whe..."
 tags: ["Claude", "Anthropic", "AI", "SmallBusiness", "Automation", "AITools"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DhgU2DtzPET/"
 ---
 **What happened.** Anthropic has opened a beta of Saved Logins for Claude. The feature lets Claude sign in to websites for you, using a username and password you've stored, whenever Claude uses its browser.
 
