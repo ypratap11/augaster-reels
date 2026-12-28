@@ -1,0 +1,218 @@
+{
+  "title": "Anthropic opens Claude Saved Logins beta: Claude can store website passwords and sign in for paid US users",
+  "episode_number": 44,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you",
+      "name": "Claude Help Center (Anthropic)",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic",
+      "name": "The Next Web (Ana Maria Constantin)",
+      "fetched": true,
+      "published": "December 25, 2026 - 6:13 pm GMT",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 2,
+      "url": "https://aiweekly.co/alerts/anthropic-opens-claude-saved-logins-beta-to-us-paid-users",
+      "name": "AI Weekly alert",
+      "fetched": true,
+      "published": "December 26, 2026 at 09:31 UTC (updated December 27, 2026)",
+      "kind": "roundup"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "Saved logins are in beta and rolling out gradually on Pro, Max and Ultra plans in the US.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Help page: 'Saved logins are in beta and are rolling out gradually on Pro, Max, and Ultra plans in the US.' TNW: in beta and reaching US users on paid Pro, Max and Ultra plans gradually. AI Weekly repeats this, citing TNW."
+    },
+    {
+      "claim": "Saved logins let Claude sign in to websites for the user using a stored username and password, when Claude uses its browser.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Help page: 'save a website login so Claude can sign in for you when it uses its browser.' TNW headline: Claude can now store your passwords and sign in to websites for you."
+    },
+    {
+      "claim": "The feature works on Claude on the web, iOS/iPhone and Mac (Mac has a built-in browser). The help page also says the Mac app needs macOS 15 or later and that Claude Duet is supported, except in the Android app.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Help page lists web, Claude for Mac (macOS 15 or later), Claude for iOS and Claude Duet. TNW: works on the web, iPhones and Macs, with a built-in browser. AI Weekly: web app, iPhone, and built-in browser on Mac."
+    },
+    {
+      "claim": "It does not work yet in the Android or Windows apps. The help page also lists Claude in Chrome as unsupported.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Help page: 'They don't work in Claude for Android, Claude for Windows, or Claude in Chrome yet.' TNW: Android and Windows apps do not support it yet. AI Weekly says the same. TNW also says the Chrome extension doesn't support it."
+    },
+    {
+      "claim": "Default 'Ask every time' mode: the user approves each sign-in with a passkey. The password is locked with a key that Anthropic does not hold.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Help page table: 'You approve each sign-in with your passkey'; 'Encrypted and locked with your passkey'; the password is encrypted with a key that 'Anthropic doesn't hold'. TNW and AI Weekly say the same."
+    },
+    {
+      "claim": "'Always allow' mode: Claude can sign in to that site without asking (it may still ask in some cases), and Anthropic holds the key that decrypts the stored password.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Help page: 'Claude can sign in without asking'; 'Encrypted with a key Anthropic holds'; Claude may still ask for approval in some cases. TNW: 'in most cases' without asking; Anthropic holds the key."
+    },
+    {
+      "claim": "Scheduled tasks using the cloud browser can use an 'Always allow' login. The user approves it the first time a task needs it, and later runs usually don't ask.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Help page, 'Scheduled tasks': the first time a task needs the login, Claude asks you to approve it, and 'Later runs usually don't need to ask.' TNW: a scheduled task needs approval only the first time."
+    },
+    {
+      "claim": "Anthropic's warning: once a login is approved for a task, 'Claude can sign in and act as you on that site while you're away.'",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Help page 'Important' note under Scheduled tasks. TNW quotes the help page warning. AI Weekly quotes the same line."
+    },
+    {
+      "claim": "Password fields are hidden from Claude, but Claude may still see a password if the website shows it on the page.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "Help page: 'We hide password fields from Claude, but Claude may see your password if the site shows it on the page.' TNW says the same. AI Weekly mentions only the hiding."
+    },
+    {
+      "claim": "Anthropic says it does not use saved passwords to train its models.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Help page: 'We don't use saved passwords to train our models.' TNW and AI Weekly report the same."
+    },
+    {
+      "claim": "Saved passwords expire 90 days after the user last saved them, whatever the permission mode. Expired passwords can't be used and are deleted from Anthropic's database. Sites and usernames do not expire automatically.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "Help page: 'Saved passwords expire 90 days after you last saved them.' TNW and AI Weekly say stored passwords expire after 90 days. Only the help page gives the 'last saved' definition and the deletion and username details."
+    },
+    {
+      "claim": "Many banks can't be saved. The fetched help page only says saved logins 'may not be available on all sites' and doesn't mention banks, so this rests on TNW, with AI Weekly repeating it.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "TNW: users cannot save logins for many banks, the company says. AI Weekly: 'blocks many banks outright.' The help page says only that some sites may not offer the save option."
+    },
+    {
+      "claim": "Deleting a saved login does not sign Claude out of sites. The cloud browser can stay signed in for up to seven days after it was last used.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "Help page: removing a login 'doesn't sign Claude out'; cloud browser stays signed in 'for up to seven days after it's last used'. TNW says the same."
+    },
+    {
+      "claim": "Anthropic's safety guidance says its measures lower the risk of prompt injection but don't remove it. It advises starting with low-risk scheduled tasks and not scheduling ones that make purchases, send messages or open sensitive files. This comes from the linked safety page, which I did not fetch.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "TNW's 'What critics and Anthropic say' section. AI Weekly repeats it, citing TNW."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Users can't view or export a saved password. Saved logins don't replace a password manager.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Help page: 'They don't replace your password manager, and you can't view or export a saved password.'"
+    },
+    {
+      "claim": "Saved passwords are encrypted at rest with AES-256-GCM, each login has its own key held by Anthropic, and usernames are also encrypted with an Anthropic-held key. In Ask every time mode the password is additionally encrypted with a passkey-unlocked key.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Help page section 'How your login information is encrypted'."
+    },
+    {
+      "claim": "Anthropic can see the site and username of a saved login in either permission mode.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Help page: 'Anthropic can see the site and your username.'"
+    },
+    {
+      "claim": "Anthropic emails users when a login is set to 'Always allow'.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "TNW: 'Anthropic says it emails users when a login is set to Always allow.' The fetched help page excerpt doesn't state this. Single source."
+    },
+    {
+      "claim": "Timing, TNW: TNW published on December 25, 2026 and says Anthropic 'announced saved logins on Tuesday'. That is probably Tuesday, December 22, 2026, though TNW doesn't give the date.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "TNW published_time 2026-12-25T18:13:04+00:00; text says it was announced on Tuesday."
+    },
+    {
+      "claim": "Timing, AI Weekly: the alert was published December 26, 2026 (updated December 27) and is based on TNW's report. It is not an independent source.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "AI Weekly byline: 'Published December 26, 2026 at 09:31 UTC'; 'The Next Web reported'; 'Originally reported by thenextweb.com'."
+    },
+    {
+      "claim": "Timing, help page: it is labeled 'Updated this week' and prints no announcement date.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Help page header text. The fetched page gives no launch date."
+    },
+    {
+      "claim": "POSSIBLE EARLIER ANNOUNCEMENT, UNVERIFIED: a search snippet from Anthropic's changelog (claude.com/changelog/saved-logins-for-browser-tasks) shows 'Beta Dec 18, 2026'. If correct, the launch predates the Tuesday date TNW gives and the Dec 25-26 coverage. I could not fetch that page because the fetch tool hit its limit, so I did not list it as a source. It needs a re-check before use.",
+      "supported_by": [],
+      "evidence": "Search-result snippet only: 'Beta Dec 18, 2026 ... Saved logins are in beta and rolling out gradually on Pro, Max, and Ultra plans in the US.' Not fetched."
+    },
+    {
+      "claim": "TNW says the help page gives no date for a launch outside the US.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "TNW: 'Anthropic's help page gives no date for a launch outside the US.' The fetched help page lists only US availability."
+    }
+  ]
+}

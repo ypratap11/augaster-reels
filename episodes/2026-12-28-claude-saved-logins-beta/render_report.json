@@ -1,0 +1,24 @@
+{
+  "duration_sec": 31.88,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-12-28-claude-saved-logins-beta/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "Claude Help Center (Anthropic)",
+      "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"
+    },
+    {
+      "name": "The Next Web (Ana Maria Constantin)",
+      "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+    },
+    {
+      "name": "AI Weekly alert",
+      "url": "https://aiweekly.co/alerts/anthropic-opens-claude-saved-logins-beta-to-us-paid-users"
+    }
+  ],
+  "approved": false
+}

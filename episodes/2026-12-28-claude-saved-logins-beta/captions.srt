@@ -1,0 +1,96 @@
+1
+00:00:00,100 --> 00:00:01,113
+Claude can now log
+
+2
+00:00:01,113 --> 00:00:02,319
+into websites for you.
+
+3
+00:00:02,619 --> 00:00:04,421
+Anthropic's beta lets Claude
+
+4
+00:00:04,421 --> 00:00:05,409
+sign in with a
+
+5
+00:00:05,409 --> 00:00:07,269
+stored password. It's rolling
+
+6
+00:00:07,269 --> 00:00:08,258
+out on US Pro,
+
+7
+00:00:08,258 --> 00:00:09,595
+Max and Ultra plans.
+
+8
+00:00:09,895 --> 00:00:11,207
+By default, you approve
+
+9
+00:00:11,207 --> 00:00:12,317
+each sign-in with a
+
+10
+00:00:12,317 --> 00:00:13,881
+passkey. Always allow mostly
+
+11
+00:00:13,881 --> 00:00:14,588
+skips that.
+
+12
+00:00:14,888 --> 00:00:16,270
+Scheduled tasks can use
+
+13
+00:00:16,270 --> 00:00:17,653
+it, but approved logins
+
+14
+00:00:17,653 --> 00:00:18,716
+let Claude act as
+
+15
+00:00:18,716 --> 00:00:20,045
+you while you're away.
+
+16
+00:00:20,045 --> 00:00:21,215
+Many banks can't be
+
+17
+00:00:21,215 --> 00:00:21,693
+saved.
+
+18
+00:00:21,993 --> 00:00:23,309
+Our take: start with
+
+19
+00:00:23,309 --> 00:00:25,196
+low-risk tasks. Skip purchases
+
+20
+00:00:25,196 --> 00:00:26,111
+and messages.
+
+21
+00:00:26,411 --> 00:00:28,147
+Full breakdown and sources
+
+22
+00:00:28,147 --> 00:00:29,524
+on augaster dot com.
+
+23
+00:00:29,524 --> 00:00:31,321
+Follow for weekly practical
+
+24
+00:00:31,321 --> 00:00:31,680
+AI.
+

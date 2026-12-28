@@ -1,0 +1,64 @@
+{
+  "episode": "2026-12-28",
+  "series": "Augaster AI Digest",
+  "story": "Anthropic opens Claude Saved Logins beta: Claude can store website passwords and sign in for paid US users",
+  "sources": [
+    {
+      "name": "Claude Help Center (Anthropic)",
+      "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"
+    },
+    {
+      "name": "The Next Web (Ana Maria Constantin)",
+      "url": "https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic"
+    },
+    {
+      "name": "AI Weekly alert",
+      "url": "https://aiweekly.co/alerts/anthropic-opens-claude-saved-logins-beta-to-us-paid-users"
+    }
+  ],
+  "source_line": "Sources: Claude Help Center (Anthropic), The Next Web, AI Weekly",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Claude can now log in for you",
+      "point": "Saved Logins beta",
+      "narration": "Claude can now log into websites for you."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "Saved Logins beta opens",
+      "point": "Pro, Max, Ultra · US",
+      "narration": "Anthropic's beta lets Claude sign in with a stored password. It's rolling out on US Pro, Max and Ultra plans."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Two approval modes",
+      "point": "Passkey vs Always allow",
+      "narration": "By default, you approve each sign-in with a passkey. Always allow mostly skips that."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Handy, but there's a catch",
+      "point": "Claude can act as you",
+      "narration": "Scheduled tasks can use it, but approved logins let Claude act as you while you're away. Many banks can't be saved."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Start with low-risk tasks",
+      "point": "No purchases or messages",
+      "narration": "Our take: start with low-risk tasks. Skip purchases and messages."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}
