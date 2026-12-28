@@ -46,7 +46,7 @@ Reels (news, already automated, 7 rotating beats in `pick_story.py`), plus carou
 ## 5. 30-day calendar (Nov 21 – Dec 20)
 | Day | Slot | What |
 |---|---|---|
-| Daily | 8:30 / 12:30 / 5:30 PT | News reels (automated; Money Lab Tue/Fri midday) |
+| Daily | 8:30 PT | One news reel (automated; cut from three a day on 2026-12-27) |
 | Mon | evening | Carousel (prompts or tools) |
 | Thu | evening | Carousel (warnings, comparisons or industry prompts) |
 | Sun | any | Share the week's best reel to Story |

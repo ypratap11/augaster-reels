@@ -1,9 +1,9 @@
 name: Make episode
 
-# Three reels a day, in Pacific time slots: morning (from 8:30 AM), midday (from 12:30 PM)
-# and evening (from 5:30 PM). GitHub's scheduler sometimes runs late or skips a run, so this
-# checks every hour at :30 and posts only when a slot is open and nothing has been
-# published since it opened. A skipped hour just means the post goes out an hour later.
+# One reel a day, from 8:30 AM Pacific (was three; cut 2026-12-27 to fit the API budget,
+# review around 2027-01-10). GitHub's scheduler sometimes runs late or skips a run, so this
+# checks every hour at :30 until 10 PM and posts only if nothing has been published since
+# the slot opened. A skipped hour just means the post goes out an hour later.
 on:
   schedule:
     - cron: "30 * * * *"
@@ -49,7 +49,7 @@ jobs:
           from zoneinfo import ZoneInfo
           pac = ZoneInfo("America/Los_Angeles")
           now = dt.datetime.now(pac)
-          slots = [("morning", 8, 30), ("midday", 12, 30), ("evening", 17, 30)]
+          slots = [("daily", 8, 30)]
           # The open slot is the latest one that has started today, until 10 PM.
           started = [s for s in slots if (now.hour, now.minute) >= (s[1], s[2] - 5)]
           run, mode, why = True, os.environ.get("MODE_IN") or "news", "manual run"
@@ -68,9 +68,6 @@ jobs:
                       run, why = False, f"{name} slot already posted"
                   else:
                       why = f"{name} slot open, nothing posted since {opened:%H:%M}"
-                      # Money Lab: the midday slot on Tuesdays and Fridays posts from the queue.
-                      if name == "midday" and now.isoweekday() in (2, 5):
-                          mode = "queue"
           print(f"{now:%a %H:%M} Pacific: run={run}, mode={mode} ({why})")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"run={'true' if run else 'false'}\nmode={mode}\n")
