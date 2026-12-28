@@ -16,6 +16,7 @@ Needs ANTHROPIC_API_KEY. Skips stories already covered in episodes/ and anything
 involving Oracle, Wipro or a Wipro client.
 """
 import argparse, datetime, json, os, re, sys
+from urllib.parse import urlparse
 
 import anthropic
 
@@ -46,16 +47,46 @@ SCHEMA = {
         "slug": {"type": "string", "description": "2-4 lowercase words joined by hyphens"},
         "announced": {"type": "string", "description": "Date of the announcement, YYYY-MM-DD"},
         "why": {"type": "string", "description": "One sentence: why a small-business owner should care"},
-        "urls": {
+        "sources": {
             "type": "array",
-            "items": {"type": "string"},
-            "description": "2-4 source URLs: the primary source (company announcement) first, then independent coverage",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "url": {"type": "string"},
+                    "kind": {"type": "string", "enum": ["primary", "original_reporting", "roundup"],
+                             "description": "roundup = digest, newsletter, aggregator or any page that only summarizes other outlets"},
+                },
+                "required": ["url", "kind"],
+                "additionalProperties": False,
+            },
+            "description": "2-4 sources: the primary source (company announcement) first, then independent coverage. At least two must not be roundups",
         },
         "runners_up": {"type": "array", "items": {"type": "string"}, "description": "Other candidates considered"},
     },
-    "required": ["title", "slug", "announced", "why", "urls", "runners_up"],
+    "required": ["title", "slug", "announced", "why", "sources", "runners_up"],
     "additionalProperties": False,
 }
+
+# Known digests/aggregators: never count as a real source, whatever kind the model gives them.
+ROUNDUP_HOSTS = ("aitoolsrecap.com", "aiweekly.co", "aienews.org", "ground.news")
+
+
+def usable_urls(sources):
+    """Source URLs in order, without duplicates. Raises ValueError unless at least two are real
+    (primary or original reporting): make_episode.py needs three claims confirmed by two sources,
+    and a digest's one-line mention can't confirm them."""
+    kinds = {}
+    for s in sources:
+        host = (urlparse(s["url"]).hostname or "").lower()
+        if not re.match(r"https?://", s["url"]):
+            continue
+        listed = any(host == h or host.endswith("." + h) for h in ROUNDUP_HOSTS)
+        kinds.setdefault(s["url"], "roundup" if listed else s["kind"])
+    real = [u for u, k in kinds.items() if k != "roundup"]
+    if len(real) < 2:
+        raise ValueError(f"picker returned fewer than two non-roundup sources: {kinds}")
+    return real + [u for u, k in kinds.items() if k == "roundup"]
+
 
 SYSTEM = """You pick the story for the Augaster AI Digest, a 30-second video for small-business owners (local services, shops, consultants, small SaaS teams).
 
@@ -67,9 +98,9 @@ Search the web and pick the single most useful AI story announced in the given d
 Avoid: funding rounds, research benchmarks, rumors, opinion pieces, stories already covered (listed below), and anything involving Oracle, Wipro, or any Wipro client company.
 Good places to find leads: aitoolsrecap.com/ai-news-today, aiweekly.co/ai-news-today, ground.news, the OpenAI API changelog, Anthropic and Google announcements, Hugging Face trending, TechFundingNews, Crunchbase News.
 Roundups and aggregators are leads only: always follow them to the underlying announcement, and check its date there. A story that a roundup presents as new but that was announced before the window is not eligible. Do not treat cumulative figures (total downloads, all-time stars) as daily or weekly numbers.
-Return 2-4 source URLs you actually found: the primary announcement first, then at least one independent original report. Use a roundup URL only as a last extra source. Every URL must be a specific article or product page, not a home page.
+Return 2-4 sources you actually found: the primary announcement first, then at least one independent original report. At least two must be primary or original reporting; a roundup may only be an extra beyond those two, and must be labeled "roundup". The two real sources must each state at least three of the same key facts (what, who, when, price, availability), because every fact in the video has to appear in both. If a story has only one real article, pick a different story. Every URL must be a specific article or product page, not a home page.
 Set "announced" to the date in the primary source.
-Before returning, open each URL with web_fetch and keep only pages whose article text you could actually read; some sites block fetching. If fewer than two readable sources remain (one of them primary or original reporting), find replacements or pick a different story."""
+Before returning, open each URL with web_fetch and keep only pages whose article text you could actually read; some sites block fetching. If fewer than two readable primary or original-reporting sources remain, find replacements or pick a different story."""
 
 
 def covered_stories():
@@ -92,9 +123,7 @@ def pick(client, today, since, covered, beat):
     print(f"searching AI news {since}..{today} (beat: {beat or 'any'})…", file=sys.stderr)
     story = call(client, SYSTEM, content, SCHEMA, tools=tools)
 
-    urls = [u for u in dict.fromkeys(story["urls"]) if re.match(r"https?://", u)]
-    if len(urls) < 2:
-        raise ValueError(f"picker returned fewer than two usable sources: {story['urls']}")
+    urls = usable_urls(story.pop("sources"))
     if BLOCKED.search(story["title"]) or any(BLOCKED.search(u) for u in urls):
         raise ValueError(f"picked an off-limits story: {story['title']}")
     story["urls"] = urls
