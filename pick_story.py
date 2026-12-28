@@ -55,15 +55,17 @@ SCHEMA = {
                     "url": {"type": "string"},
                     "kind": {"type": "string", "enum": ["primary", "original_reporting", "roundup"],
                              "description": "roundup = digest, newsletter, aggregator or any page that only summarizes other outlets"},
+                    "read": {"type": "boolean", "description": "true only if you opened this page with web_fetch and read the article text"},
                 },
-                "required": ["url", "kind"],
+                "required": ["url", "kind", "read"],
                 "additionalProperties": False,
             },
             "description": "2-4 sources: the primary source (company announcement) first, then independent coverage. At least two must not be roundups",
         },
+        "names_off_limits": {"type": "boolean", "description": "true if any source page names Oracle, Wipro or a Wipro client, even in passing"},
         "runners_up": {"type": "array", "items": {"type": "string"}, "description": "Other candidates considered"},
     },
-    "required": ["title", "slug", "announced", "why", "sources", "runners_up"],
+    "required": ["title", "slug", "announced", "why", "sources", "names_off_limits", "runners_up"],
     "additionalProperties": False,
 }
 
@@ -72,19 +74,19 @@ ROUNDUP_HOSTS = ("aitoolsrecap.com", "aiweekly.co", "aienews.org", "ground.news"
 
 
 def usable_urls(sources):
-    """Source URLs in order, without duplicates. Raises ValueError unless at least two are real
-    (primary or original reporting): make_episode.py needs three claims confirmed by two sources,
+    """Source URLs the picker actually read, in order, without duplicates. Raises ValueError unless
+    at least two are real (primary or original reporting): make_episode.py needs three claims confirmed by two sources,
     and a digest's one-line mention can't confirm them."""
     kinds = {}
     for s in sources:
         host = (urlparse(s["url"]).hostname or "").lower()
-        if not re.match(r"https?://", s["url"]):
+        if not s["read"] or not re.match(r"https?://", s["url"]):
             continue
         listed = any(host == h or host.endswith("." + h) for h in ROUNDUP_HOSTS)
         kinds.setdefault(s["url"], "roundup" if listed else s["kind"])
     real = [u for u, k in kinds.items() if k != "roundup"]
     if len(real) < 2:
-        raise ValueError(f"picker returned fewer than two non-roundup sources: {kinds}")
+        raise ValueError(f"picker returned fewer than two non-roundup sources it had read: {kinds}")
     return real + [u for u, k in kinds.items() if k == "roundup"]
 
 
@@ -100,7 +102,9 @@ Good places to find leads: aitoolsrecap.com/ai-news-today, aiweekly.co/ai-news-t
 Roundups and aggregators are leads only: always follow them to the underlying announcement, and check its date there. A story that a roundup presents as new but that was announced before the window is not eligible. Do not treat cumulative figures (total downloads, all-time stars) as daily or weekly numbers.
 Return 2-4 sources you actually found: the primary announcement first, then at least one independent original report. At least two must be primary or original reporting; a roundup may only be an extra beyond those two, and must be labeled "roundup". The two real sources must each state at least three of the same key facts (what, who, when, price, availability), because every fact in the video has to appear in both. If a story has only one real article, pick a different story. Every URL must be a specific article or product page, not a home page.
 Set "announced" to the date in the primary source.
-Before returning, open each URL with web_fetch and keep only pages whose article text you could actually read; some sites block fetching. If fewer than two readable primary or original-reporting sources remain, find replacements or pick a different story."""
+Before returning, open each URL with web_fetch and keep only pages whose article text you could actually read; some sites block fetching. If fewer than two readable primary or original-reporting sources remain, find replacements or pick a different story.
+Your searches and fetches are limited: keep at least four fetches for reading the final story's sources, and settle on a well-covered story early. Never return a page you have not opened as read=true.
+The fact-checker rejects any story whose source pages name Oracle, Wipro or a Wipro client, even in passing (a partner or signatory list counts). If a page you read names one, set names_off_limits=true or, better, pick a different story."""
 
 
 def covered_stories():
@@ -118,11 +122,13 @@ def pick(client, today, since, covered, beat):
              "Any beat is fine; pick the single most useful story.\n")
     content = (f"Today is {today}. Pick the best story announced between {since} and {today}.\n{focus}\n"
                "Already covered (do not repeat):\n" + ("\n".join(f"- {c}" for c in covered) or "- none"))
-    tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 12},
-             {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": 8}]
+    tools = [{"type": "web_search_20260209", "name": "web_search", "max_uses": 15},
+             {"type": "web_fetch_20260209", "name": "web_fetch", "max_uses": 12}]
     print(f"searching AI news {since}..{today} (beat: {beat or 'any'})…", file=sys.stderr)
     story = call(client, SYSTEM, content, SCHEMA, tools=tools)
 
+    if story.pop("names_off_limits"):
+        raise ValueError(f"sources name an off-limits company: {story['title']}")
     urls = usable_urls(story.pop("sources"))
     if BLOCKED.search(story["title"]) or any(BLOCKED.search(u) for u in urls):
         raise ValueError(f"picked an off-limits story: {story['title']}")
@@ -137,17 +143,25 @@ def main():
     ap.add_argument("--days", type=int, default=3)
     ap.add_argument("--today", default=datetime.date.today().isoformat())
     ap.add_argument("--beat", choices=list(BEATS), help="force a beat (default: rotate)")
+    ap.add_argument("--avoid", action="append", default=[],
+                    help="headline already rejected in this run (repeat); also skips the beat and looks back a week")
     args = ap.parse_args()
 
     today = datetime.date.fromisoformat(args.today)
     since = today - datetime.timedelta(days=args.days)
-    covered = covered_stories()
+    week = today - datetime.timedelta(days=max(args.days, 7))  # for fallbacks: slow weeks have few stories
+    covered = covered_stories() + [f"rejected, do not pick: {t}" for t in args.avoid]
     client = anthropic.Anthropic()
-    beat = args.beat or next_beat()
+    beat = args.beat or (None if args.avoid else next_beat())
+    if args.avoid:
+        since = week
     try:
         story = pick(client, today, since, covered, beat)
     except (ValueError, SystemExit) as e:
-        print(f"warning: beat '{beat}' gave no usable story ({e}); trying any beat", file=sys.stderr)
+        if beat is None:
+            raise SystemExit(str(e))
+        print(f"warning: beat '{beat}' gave no usable story ({e}); trying any beat, past week", file=sys.stderr)
+        since = week
         try:
             story = pick(client, today, since, covered, None)
         except ValueError as e2:

@@ -125,7 +125,15 @@ jobs:
           else
             args=(--story "$RUNNER_TEMP/story.json")
           fi
-          dir=$(python make_episode.py "${args[@]}" --date "$(TZ=America/Los_Angeles date +%F)" --print-dir)
+          make() { python make_episode.py "$@" --date "$(TZ=America/Los_Angeles date +%F)" --print-dir; }
+          if ! dir=$(make "${args[@]}"); then
+            # The fact-checker rejected the story (off-limits, or too few confirmed claims): try one other story.
+            if [ -n "$TITLE" ]; then exit 1; fi
+            rejected=$(python -c "import json, sys; print(json.load(open(sys.argv[1]))['title'])" "$RUNNER_TEMP/story.json")
+            echo "::warning::story rejected, trying one more: $rejected"
+            python pick_story.py --avoid "$rejected" --out "$RUNNER_TEMP/story2.json"
+            dir=$(make --story "$RUNNER_TEMP/story2.json")
+          fi
           echo "dir=$dir" >> "$GITHUB_OUTPUT"
           echo "name=$(basename "$dir")" >> "$GITHUB_OUTPUT"
 
