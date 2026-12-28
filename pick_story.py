@@ -127,6 +127,8 @@ def pick(client, today, since, covered, beat):
     print(f"searching AI news {since}..{today} (beat: {beat or 'any'})…", file=sys.stderr)
     story = call(client, SYSTEM, content, SCHEMA, tools=tools)
 
+    # One line of printable text: the title ends up in GitHub's log, where a new line could start a command.
+    story["title"] = " ".join("".join(c if c.isprintable() else " " for c in story["title"]).split())
     if story.pop("names_off_limits"):
         raise ValueError(f"sources name an off-limits company: {story['title']}")
     urls = usable_urls(story.pop("sources"))

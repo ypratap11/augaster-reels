@@ -130,7 +130,7 @@ jobs:
             # The fact-checker rejected the story (off-limits, or too few confirmed claims): try one other story.
             if [ -n "$TITLE" ]; then exit 1; fi
             rejected=$(python -c "import json, sys; print(json.load(open(sys.argv[1]))['title'])" "$RUNNER_TEMP/story.json")
-            echo "::warning::story rejected, trying one more: $rejected"
+            echo "::warning::story rejected, trying one more"
             python pick_story.py --avoid "$rejected" --out "$RUNNER_TEMP/story2.json"
             dir=$(make --story "$RUNNER_TEMP/story2.json")
           fi
