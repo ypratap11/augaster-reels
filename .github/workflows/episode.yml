@@ -108,7 +108,12 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.A_API_KEY }}
-        run: python pick_story.py --out "$RUNNER_TEMP/story.json"
+        shell: bash
+        run: |
+          # Model and web text gets printed below: turn off workflow commands until this step ends.
+          tok=$(python -c "import secrets; print(secrets.token_hex(16))")
+          echo "::stop-commands::$tok"; trap 'echo "::$tok::"' EXIT
+          python pick_story.py --out "$RUNNER_TEMP/story.json"
 
       - name: Generate episode
         if: steps.when.outputs.run == 'true' && steps.when.outputs.mode == 'news' && (inputs.title != '' || steps.pick.outcome == 'success')
@@ -120,6 +125,9 @@ jobs:
           TITLE: ${{ inputs.title }}
           URLS: ${{ inputs.urls }}
         run: |
+          # Model and web text gets printed below: turn off workflow commands until this step ends.
+          tok=$(python -c "import secrets; print(secrets.token_hex(16))")
+          echo "::stop-commands::$tok"; trap 'echo "::$tok::"' EXIT
           if [ -n "$TITLE" ]; then
             args=(--title "$TITLE"); for u in $URLS; do args+=(--url "$u"); done
           else
@@ -130,7 +138,7 @@ jobs:
             # The fact-checker rejected the story (off-limits, or too few confirmed claims): try one other story.
             if [ -n "$TITLE" ]; then exit 1; fi
             rejected=$(python -c "import json, sys; print(json.load(open(sys.argv[1]))['title'])" "$RUNNER_TEMP/story.json")
-            echo "::warning::story rejected, trying one more"
+            echo "story rejected, trying one more"
             python pick_story.py --avoid "$rejected" --out "$RUNNER_TEMP/story2.json"
             dir=$(make --story "$RUNNER_TEMP/story2.json")
           fi
