@@ -1,0 +1,24 @@
+{
+  "duration_sec": 35.19,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-12-30-california-ab-1609-human-support/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "NBC Palm Springs",
+      "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/29/new-california-law-requires-large-companies-to-offer-access-to-human-customer-service-representatives"
+    },
+    {
+      "name": "EconoTimes (Helena Ward)",
+      "url": "https://econotimes.com/California-Law-Requires-Large-Businesses-to-Offer-Human-Customer-Service-1790861"
+    },
+    {
+      "name": "AB 1609 chaptered bill text (Chapter 733), PDF hosted by Orrick",
+      "url": "https://media.orrick.com/Media%20Library/public/files/ailawcenter/2026/09/20250ab1609_91.pdf"
+    }
+  ],
+  "approved": false
+}

@@ -1,0 +1,170 @@
+{
+  "title": "California's AB 1609 takes effect Jan. 1: big companies must offer a human for customer service and can't pass off chatbots as people",
+  "episode_number": 46,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/29/new-california-law-requires-large-companies-to-offer-access-to-human-customer-service-representatives",
+      "name": "NBC Palm Springs",
+      "fetched": true,
+      "published": "December 29, 2026",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 1,
+      "url": "https://econotimes.com/California-Law-Requires-Large-Businesses-to-Offer-Human-Customer-Service-1790861",
+      "name": "EconoTimes (Helena Ward)",
+      "fetched": true,
+      "published": "Dec 30, 2026, 5:50 PM UTC",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 2,
+      "url": "https://media.orrick.com/Media%20Library/public/files/ailawcenter/2026/09/20250ab1609_91.pdf",
+      "name": "AB 1609 chaptered bill text (Chapter 733), PDF hosted by Orrick",
+      "fetched": true,
+      "published": "Approved by Governor September 28, 2026",
+      "kind": "primary"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "A large private business may not represent that a customer service chatbot is a human.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] large companies cannot misrepresent AI chatbots as human representatives. [1] They cannot portray a chatbot as a person. [2] Sec. 22626(a): shall not represent that a customer service chatbot is a human."
+    },
+    {
+      "claim": "Businesses must disclose that a customer service chatbot is artificial when a reasonable person might be misled into thinking it is human.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] disclose a chatbot's artificial identity when a reasonable person might otherwise mistake it for a human. [2] 22626(b): clear and conspicuous disclosure if a reasonable person is likely to be misled."
+    },
+    {
+      "claim": "The law applies to businesses with more than $500 million in annual revenue. The bill defines this as gross annual revenue nationally.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] businesses generating more than $500 million in annual revenue. [1] more than $500 million in gross annual revenue nationally. [2] 22625(g): more than $500,000,000 in gross annual revenue nationally."
+    },
+    {
+      "claim": "During regular business hours, covered businesses must give customers a simple way to ask for a human customer service agent.",
+      "supported_by": [
+        0,
+        2
+      ],
+      "evidence": "[0] a simple way to request assistance from a person during business hours. [2] 22627(a): a simple customer service feature that allows customers to request to connect to a customer service agent, during at least regular business hours."
+    },
+    {
+      "claim": "After a request, the business must make a good-faith effort to connect the customer with a human agent within 15 minutes. Alternatively, it must schedule a specific appointment within one business day.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] good-faith effort to connect within 15 minutes or schedule an appointment within one business day. [1] same, and the good-faith requirement does not guarantee a connection within 15 minutes. [2] 22627(b)(1)(A)-(B)."
+    },
+    {
+      "claim": "The 15-minute connection requirement does not apply to requests or connections made by email, web-based contact form or voicemail.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] the law does not require a business to connect or respond within 15 minutes for email, online contact form or voicemail. [2] 22627(e)(1)."
+    },
+    {
+      "claim": "Penalties are up to $5,000 for a first (initial) violation and $10,000 for each subsequent violation.",
+      "supported_by": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "[0] up to $5,000 for a first violation and $10,000 for each subsequent violation. [1] same. [2] 22628(b): civil penalty not exceeding $5,000 for an initial violation and $10,000 for each subsequent violation."
+    },
+    {
+      "claim": "Public prosecutors can enforce the law.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] Public prosecutors can enforce its provisions. [2] 22628(a)."
+    },
+    {
+      "claim": "Exemptions cover consumer reporting agencies, qualifying regulated telecommunications and water services, and specified hospital communications. The bill also exempts exclusive business lines.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] exempts consumer reporting agencies, qualifying regulated telecommunications and water services, and specified hospital communications. [2] 22628(g)(1)-(4)."
+    },
+    {
+      "claim": "A 'customer' is a natural person residing in California, with residence determined by the account address.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] customer covers natural persons residing in California, determined by account address. [2] 22625(b)."
+    },
+    {
+      "claim": "The bill's author is Assemblymember Rick Chavez Zbur.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] Assemblymember Rick Chavez Zbur authored the measure. [2] heading reads AB 1609, Zbur. Customer service chatbots."
+    },
+    {
+      "claim": "Gov. Newsom signed AB 1609 on Sept. 28, 2026. The announcement is therefore about three months older than the late-December coverage implies.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "[1] Newsom signed the Right to Human Customer Service Act on Sept. 28 (the page is dated 2026). [2] Approved by Governor September 28, 2026. Filed with Secretary of State September 28, 2026. [0] gives no signing date."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Businesses must make a good-faith effort to avoid hold or wait times over 15 minutes after connecting with an agent, and to keep cumulative hold, wait or escalation-queue times to no more than one hour total.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] 22627(c). Not stated in the other two sources."
+    },
+    {
+      "claim": "Public prosecutors can enforce the law, and it creates no private right of action.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] 22628(a): an action may be brought by a public prosecutor. 22628(d): no private right of action. [1] says only that public prosecutors can enforce it, so the no-private-action point is stated only in [2]."
+    },
+    {
+      "claim": "AB 1609 is Chapter 733 of the Statutes of 2026. It adds Chapter 22.6.1 (Sections 22625 and following) to the Business and Professions Code.",
+      "supported_by": [
+        2
+      ],
+      "evidence": "[2] Assembly Bill No. 1609, Chapter 733; adds Chapter 22.6.1 (commencing with Section 22625) to Division 8 of the Business and Professions Code."
+    },
+    {
+      "claim": "The requirements take effect Jan. 1, 2027.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "[1] says the requirements take effect Jan. 1, 2027. [0] says only 'taking effect Friday' in a Dec. 29, 2026 article, which implies Jan 1 without stating it. [2] refers to 'as of January 1, 2027' but does not state an effective date. A second explicit source, such as the governor's release, was not obtained because the search and fetch tool limit was hit."
+    },
+    {
+      "claim": "The California Chamber of Commerce urged Newsom to veto the bill, and the Communications Workers of America District 9 sponsored it. EconoTimes attributes the Chamber's position to The Independent.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "[1] says the Chamber urged a veto (per The Independent) and that the measure was sponsored by Communications Workers of America District 9. Single source."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "episode": "2026-12-30",
+  "series": "Augaster AI Digest",
+  "story": "California's AB 1609 takes effect Jan. 1: big companies must offer a human for customer service and can't pass off chatbots as people",
+  "sources": [
+    {
+      "name": "NBC Palm Springs",
+      "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/29/new-california-law-requires-large-companies-to-offer-access-to-human-customer-service-representatives"
+    },
+    {
+      "name": "EconoTimes (Helena Ward)",
+      "url": "https://econotimes.com/California-Law-Requires-Large-Businesses-to-Offer-Human-Customer-Service-1790861"
+    },
+    {
+      "name": "AB 1609 chaptered bill text (Chapter 733), PDF hosted by Orrick",
+      "url": "https://media.orrick.com/Media%20Library/public/files/ailawcenter/2026/09/20250ab1609_91.pdf"
+    }
+  ],
+  "source_line": "Sources: NBC Palm Springs, EconoTimes, AB 1609 chaptered bill text (Chapter 733, hosted by Orrick)",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Big companies must offer you a human",
+      "point": "California AB 1609, Jan. 1",
+      "narration": "From January first, big companies must offer Californians a human. Chatbots can't pose as people."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "AB 1609 targets large businesses",
+      "point": "Over $500M in annual revenue",
+      "narration": "California's law covers companies above five hundred million dollars in annual revenue."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Ask for a human, get one fast",
+      "point": "15 minutes or an appointment",
+      "narration": "Customers can ask for a human. Companies must try connecting within fifteen minutes, or book an appointment."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Small shops likely fall under the line",
+      "point": "The catch: expectations will rise",
+      "narration": "Small shops likely fall under that line. The catch: customers may expect the same from you."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Be clear about bots, make humans easy",
+      "point": "Good practice, law or not",
+      "narration": "Our take: label chatbots clearly and make reaching a person easy, law or not."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}
