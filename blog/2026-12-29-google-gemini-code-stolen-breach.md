@@ -5,6 +5,7 @@ slug: "google-gemini-code-stolen-breach"
 description: "Google said an attacker stole code from two of its Gemini AI models. The company disclosed the incident on Tuesday, Dec. 29, 2026."
 tags: ["AI", "Gemini", "Cybersecurity", "SmallBusiness", "GoogleAI", "AITools"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DhjlEW_hplN/"
 ---
 **What happened.** Google said an attacker stole code from two of its Gemini AI models. The company disclosed the incident on Tuesday, Dec. 29, 2026.
 

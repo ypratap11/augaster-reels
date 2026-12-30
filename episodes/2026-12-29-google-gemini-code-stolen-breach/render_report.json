@@ -16,5 +16,6 @@
       "url": "https://www.techbuzz.ai/articles/google-confirms-gemini-ai-code-stolen-in-security-breach"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }
