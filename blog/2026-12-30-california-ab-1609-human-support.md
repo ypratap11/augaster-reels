@@ -5,6 +5,7 @@ slug: "california-ab-1609-human-support"
 description: "California's AB 1609 takes effect January 1. Written by Assemblymember Rick Chavez Zbur, it was signed by Gov. Newsom on Sept. 28, 2026, so the late-December..."
 tags: ["AI", "SmallBusiness", "CustomerService", "Chatbots", "California", "AIRegulation"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DhlmuhbtOZT/"
 ---
 **What happened.** California's AB 1609 takes effect January 1. Written by Assemblymember Rick Chavez Zbur, it was signed by Gov. Newsom on Sept. 28, 2026, so the late-December coverage is about three months behind the actual announcement. The law says a large private business may not represent that a customer service chatbot is a human. It applies to businesses with more than $500 million in annual revenue, which the bill defines as gross annual revenue nationally.
 
