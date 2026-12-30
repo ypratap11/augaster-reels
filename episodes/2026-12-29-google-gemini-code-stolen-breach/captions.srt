@@ -1,0 +1,92 @@
+1
+00:00:00,100 --> 00:00:01,618
+Even Google got hacked.
+
+2
+00:00:01,618 --> 00:00:03,078
+One employee login led
+
+3
+00:00:03,078 --> 00:00:04,537
+to stolen Gemini code.
+
+4
+00:00:04,837 --> 00:00:07,069
+On Tuesday, December twenty-ninth,
+
+5
+00:00:07,069 --> 00:00:08,939
+Google disclosed an attacker
+
+6
+00:00:08,939 --> 00:00:10,266
+stole code from two
+
+7
+00:00:10,266 --> 00:00:11,472
+Gemini AI models.
+
+8
+00:00:11,772 --> 00:00:13,079
+The attacker used an
+
+9
+00:00:13,079 --> 00:00:14,841
+employee credential to break
+
+10
+00:00:14,841 --> 00:00:15,864
+into a cloud or
+
+11
+00:00:15,864 --> 00:00:17,796
+testing environment Google used
+
+12
+00:00:17,796 --> 00:00:18,876
+for model tests.
+
+13
+00:00:19,176 --> 00:00:20,512
+The catch: one stolen
+
+14
+00:00:20,512 --> 00:00:21,680
+login can open the
+
+15
+00:00:21,680 --> 00:00:23,016
+door, even at giants.
+
+16
+00:00:23,316 --> 00:00:24,891
+Our take: use multifactor
+
+17
+00:00:24,891 --> 00:00:26,522
+sign-in, and remove access
+
+18
+00:00:26,522 --> 00:00:27,647
+when staff leave.
+
+19
+00:00:27,947 --> 00:00:29,531
+Full breakdown and sources
+
+20
+00:00:29,531 --> 00:00:30,788
+on augaster dot com.
+
+21
+00:00:30,788 --> 00:00:31,825
+Want this set up
+
+22
+00:00:31,825 --> 00:00:33,246
+for your business? Link
+
+23
+00:00:33,246 --> 00:00:33,792
+in bio.
+

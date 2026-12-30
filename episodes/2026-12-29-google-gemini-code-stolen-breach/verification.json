@@ -1,0 +1,119 @@
+{
+  "title": "Google says an attacker used an employee login to steal code from two Gemini AI models",
+  "episode_number": 45,
+  "cta": "service",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://gvwire.com/2026/12/29/google-says-attacker-stole-code-from-two-of-its-ai-models/",
+      "name": "GV Wire (syndicated New York Times article by Kate Conger and Dustin Volz)",
+      "fetched": true,
+      "published": "December 29, 2026",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 1,
+      "url": "https://www.techbuzz.ai/articles/google-confirms-gemini-ai-code-stolen-in-security-breach",
+      "name": "The Tech Buzz",
+      "fetched": true,
+      "published": "Dec 29, 2026, 2:30 PM EST",
+      "kind": "roundup"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "Google said an attacker stole code from two of its Gemini AI models, and Google disclosed this on Tuesday, Dec. 29, 2026.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "Source 0: Google said on Tuesday that an attacker had broken into its systems and stolen code from two of its AI models. Source 1 (dated Dec 29, 2026): Google disclosed a breach that exposed the source code of two Gemini AI models."
+    },
+    {
+      "claim": "The attacker got in through an employee credential.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "Source 0: the vulnerability involved \"an employee credential\". Source 1: the attacker used a compromised employee credential."
+    },
+    {
+      "claim": "The intrusion was into a cloud or testing environment that Google used to test its models.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "Source 0: the hacker gained access to a cloud system that Google used to test its models. Source 1: the breach targeted a testing environment where Google develops and refines its models."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Google said it does not believe any insiders were involved, even though an employee's login was used.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Source 0 only. Source 1 does not say this and instead speculates about phishing, an insider threat or credentials from another breach. This has no second source."
+    },
+    {
+      "claim": "The intrusion occurred on Dec. 24 and 25 (2026).",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Source 0 only: the intrusion occurred on Dec. 24 and 25, the company said. Source 1 says only \"last week\", which is vague and does not confirm the dates. This has no second source."
+    },
+    {
+      "claim": "The two models were Gemini 4 Hydrogen and Gemini 4 Carbon, versions released in November.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Source 0 only. Source 1 says Google has not specified which Gemini variants were compromised, so the sources disagree. Google's own post was not read, so this is unconfirmed."
+    },
+    {
+      "claim": "Google has not specified which Gemini variants were compromised.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Source 1 only. This conflicts with the model names in source 0."
+    },
+    {
+      "claim": "Google disclosed the incident in a regulatory filing.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Source 1 only: \"according to a regulatory filing\", citing CNBC. Source 0 says only that Google \"said\" it and quotes a statement, with no mention of a filing. This is unconfirmed."
+    },
+    {
+      "claim": "Google blocked the hacker's access and is working with law enforcement.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Source 0 only: Google said it blocked the hacker's access to its systems and was working with law enforcement. This has no second source."
+    },
+    {
+      "claim": "Google said the intruder did not appear to have accessed customer data or tampered with the models, and there is no indication that other models, including unreleased next-generation ones, were accessed.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Source 0 only, quoting Heather Adkins, Google VP of security engineering. Source 1 says the models themselves weren't directly accessed, which is not the same statement as 'no customer data' or 'no tampering'. This is unconfirmed."
+    },
+    {
+      "claim": "The New York Times reported this is the first time a major AI developer has confirmed its proprietary code was stolen by an outsider.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Source 0 only. Source 1 calls it one of the most significant AI IP thefts disclosed by a major tech company, which is a different claim."
+    },
+    {
+      "claim": "Google has not revealed the attacker's identity or motives, or how long the credential was compromised.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "Source 1 only. Source 0 says the severity was not clear and the exact method was unknown, but it does not state this explicitly."
+    },
+    {
+      "claim": "Limit of this check: the Google primary announcement and the CNBC article were not read.",
+      "supported_by": [],
+      "evidence": "My web_fetch of the CNBC article returned url_not_accessible. A search surfaced a Google post at blog.google (\"Unauthorized exfiltration from a testing environment\") and several independent reports. My tool-use limit was exceeded before I could fetch any of them. I listed no extra sources and did not use them for any claim. Every claim above lacks the required two-source confirmation, and the claims with a single source are marked as such."
+    }
+  ]
+}
