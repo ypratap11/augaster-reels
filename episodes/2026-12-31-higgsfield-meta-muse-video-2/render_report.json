@@ -32,5 +32,6 @@
       "url": "https://research.meta.ai/blog/muse-video2-and-image2"
     }
   ],
-  "approved": false
+  "approved": true,
+  "approved_by": "auto-publish gate"
 }

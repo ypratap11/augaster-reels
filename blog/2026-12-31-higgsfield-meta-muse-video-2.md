@@ -5,6 +5,7 @@ slug: "higgsfield-meta-muse-video-2"
 description: "Higgsfield has made Meta's new video model, Muse Video 2, available on its platform to creators and teams. The model is made by Meta; Higgsfield is a third-p..."
 tags: ["AIVideo", "SmallBusiness", "MetaAI", "Higgsfield", "VideoMarketing", "AITools"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DhoMFrLIafi/"
 ---
 **What happened.** Higgsfield has made Meta's new video model, Muse Video 2, available on its platform to creators and teams. The model is made by Meta; Higgsfield is a third-party platform offering it. Meta itself announced Muse Video 2 and Muse Image 2 on December 16, 2026, about 12 days before Higgsfield's December 28 announcement. Meta's rollout began that day in Muse and the Meta API.
 
