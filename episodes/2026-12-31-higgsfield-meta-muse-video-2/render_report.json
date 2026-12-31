@@ -1,0 +1,36 @@
+{
+  "duration_sec": 33.37,
+  "segments": 6,
+  "captions": 23,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2026-12-31-higgsfield-meta-muse-video-2/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "Higgsfield press release via PR Newswire on Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-meta-muse-video-180000260.html"
+    },
+    {
+      "name": "Higgsfield Meta Muse Video 2 product page",
+      "url": "https://higgsfield.ai/meta-muse/video-2"
+    },
+    {
+      "name": "Small Business Trends",
+      "url": "https://smallbiztrends.com/meta-launches-muse-2-ai-models-for-creating-and-editing-video-and-images/"
+    },
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/"
+    },
+    {
+      "name": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+      "name": "Meta AI Research blog",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+    }
+  ],
+  "approved": false
+}

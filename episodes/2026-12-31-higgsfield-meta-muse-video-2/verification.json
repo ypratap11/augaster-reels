@@ -1,0 +1,244 @@
+{
+  "title": "Higgsfield adds Meta's Muse Video 2: AI video clips up to 30 seconds with built-in sound",
+  "episode_number": 47,
+  "cta": "follow",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-meta-muse-video-180000260.html",
+      "name": "Higgsfield press release via PR Newswire on Yahoo Finance",
+      "fetched": true,
+      "published": "Mon, December 28, 2026 at 10:00 AM PST",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://higgsfield.ai/meta-muse/video-2",
+      "name": "Higgsfield Meta Muse Video 2 product page",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    },
+    {
+      "index": 2,
+      "url": "https://smallbiztrends.com/meta-launches-muse-2-ai-models-for-creating-and-editing-video-and-images/",
+      "name": "Small Business Trends",
+      "fetched": true,
+      "published": "Dec 18, 2026",
+      "kind": "roundup"
+    },
+    {
+      "index": 3,
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+      "name": "Engadget",
+      "fetched": true,
+      "published": "Dec. 16, 2026 7:09 pm EST",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 4,
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "name": "Meta Newsroom",
+      "fetched": true,
+      "published": "December 16, 2026",
+      "kind": "primary"
+    },
+    {
+      "index": 5,
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "name": "Meta AI Research blog",
+      "fetched": true,
+      "published": "December 16, 2026",
+      "kind": "primary"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "Higgsfield made Meta Muse Video 2, Meta's new video model, available on its platform to creators and teams.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] press release: Higgsfield 'today made Meta Muse Video 2, Meta's new video model, available' and 'available today on Higgsfield'. [1] page: 'Now on Higgsfield'; 'available on the Higgsfield Free plan'."
+    },
+    {
+      "claim": "Muse Video 2 is a model made by Meta; Higgsfield is a third-party platform offering it.",
+      "supported_by": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "evidence": "[0] 'Meta's new video model'; [1] 'Muse Video 2 is Meta's AI video model with native audio'; [3] Meta announced two new models; [4] 'our most capable models for creating and editing video and images'."
+    },
+    {
+      "claim": "Meta itself announced Muse Video 2 and Muse Image 2 on December 16, 2026, about 12 days before Higgsfield's Dec. 28 announcement. Meta's rollout began that day in Muse and the Meta API.",
+      "supported_by": [
+        3,
+        4,
+        5
+      ],
+      "evidence": "[4] Meta Newsroom post dated December 16, 2026: 'Today, we're introducing...'. [5] Meta AI Research blog dated December 16, 2026. [3] Engadget, Dec. 16, 2026: new models 'are beginning their rollout today', and quotes Zuckerberg's Dec 16 post."
+    },
+    {
+      "claim": "Muse Video 2 can generate individual clips up to 30 seconds long.",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence": "[4] 'individual clips up to 30 seconds long'; [3] 'up to 30 seconds long with synced audio'; [2] 'clips up to 30 seconds'; [5] 'Up to 30 seconds, from a prompt'; [0] and [1] '4 to 30 seconds'."
+    },
+    {
+      "claim": "On Higgsfield, each generation is 4 to 30 seconds long (five seconds by default).",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'four to 30 seconds ... five seconds by default'; [1] 'From 4 to 30 seconds in a single generation'. Only [0] states the five-second default."
+    },
+    {
+      "claim": "Muse Video 2 generates audio (music, room tone, sound effects) together with the picture, from the prompt.",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "evidence": "[0] 'generates music, room tone and sound effects together with the picture'; [1] 'Describe the music, room tone and sound effects to generate them alongside the picture'; [4] 'audio synchronized to what's happening on screen'; [3] 'synced audio'; [2] 'audio synchronized to the action'."
+    },
+    {
+      "claim": "On Higgsfield, users can add up to 20 images (visual direction), 5 video clips (motion and camera movement) and 5 audio clips (sound) as references.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'up to 20 images ... five video clips ... five audio clips'; [1] 'up to 20 images ... 5 videos ... 5 audio clips'."
+    },
+    {
+      "claim": "Muse Video 2 can edit an existing video with a prompt and extend a clip past its last frame. Higgsfield offers both as Edit and Extend.",
+      "supported_by": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "evidence": "[0] 'Edit and Extend'; [1] 'Edit and Extend Your Clips'; [4] 'you can extend a clip in Muse, generating new footage that carries forward the motion, lighting, and audio'; [3] 'A user can ask for modifications and edits'."
+    },
+    {
+      "claim": "On Higgsfield, aspect ratios run from vertical 9:16 to ultra-wide 21:9. The product page lists 16:9, 9:16, 1:1, 4:3, 3:4 and 21:9.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'formats from vertical 9:16 to ultra-wide 21:9'; [1] FAQ lists '16:9, 9:16, 1:1, 4:3, 3:4 and 21:9'."
+    },
+    {
+      "claim": "Pricing on Higgsfield: the product page says Muse Video 2 is available on the Free plan and new accounts get free credits at sign-up. The press release says the cost of each generation appears on the Generate button and points to the pricing page for plan details.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[1] 'available on the Higgsfield Free plan, and new accounts get free credits at sign-up'; [0] 'The cost of each generation is shown on the Generate button before it starts. Plan details are on the Higgsfield pricing page.' Each source states only its own part."
+    },
+    {
+      "claim": "Muse can turn a single request into a longer, multi-scene video by creating clips for multiple scenes and putting them together.",
+      "supported_by": [
+        2,
+        3,
+        4
+      ],
+      "evidence": "[4] 'Muse can turn a single request into a video by creating clips for multiple scenes'; [3] 'stitch multiple clips together into a longer video'; [2] same, citing Meta."
+    },
+    {
+      "claim": "Meta says Muse can use an image or video reference to keep characters and style consistent across new scenes.",
+      "supported_by": [
+        2,
+        4
+      ],
+      "evidence": "[4] 'give it an image or video as a reference to help keep the same characters and style'; [2] paraphrases the same."
+    },
+    {
+      "claim": "In Meta's own products, Muse Video 2 and Muse Image 2 power features in Muse, Meta AI, Instagram, Edits, WhatsApp and Messenger.",
+      "supported_by": [
+        2,
+        3,
+        4
+      ],
+      "evidence": "[4] 'now upgrading your creativity on Instagram, Edits, WhatsApp, and Messenger'; [3] Instagram Restyle video Stories, WhatsApp image generation, Edits effects; [2] same list."
+    },
+    {
+      "claim": "Meta will use the models for video generation in Ads Creative Studio and image generation in Meta Advantage+ creative.",
+      "supported_by": [
+        2,
+        4
+      ],
+      "evidence": "[4] 'power image generation in Meta Advantage+ creative and video generation in Ads Creative Studio'; [2] repeats this."
+    },
+    {
+      "claim": "Developers can use Muse Video 2 through the Meta Model API and Muse Code.",
+      "supported_by": [
+        2,
+        4
+      ],
+      "evidence": "[4] 'Developers can also use Muse Video 2 and Muse Image 2 through the Meta Model API and Muse Code'; [2] same."
+    },
+    {
+      "claim": "Images and videos made with Muse or Meta AI carry Content Seal, an invisible watermark that helps identify AI-generated media.",
+      "supported_by": [
+        2,
+        3
+      ],
+      "evidence": "[3] 'The Content Seal watermark will be applied to any images or videos made with Muse or Meta AI'; [2] 'Content Seal, an invisible watermark'."
+    },
+    {
+      "claim": "Higgsfield says it is used by more than 40 million people. Its press release also says it offers 40+ models.",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "[0] 'used by more than 40 million people'; [1] 'Trusted by 40M+ users worldwide'. Only [0] states '40+ models'. These are Higgsfield's own claims."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "Higgsfield's announcement of Muse Video 2 availability is dated Dec. 28, 2026 (PR Newswire, 10:00 AM PST, San Francisco).",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] dateline 'SAN FRANCISCO, Dec. 28, 2026 /PRNewswire/'. The Higgsfield product page [1] prints no date."
+    },
+    {
+      "claim": "On Higgsfield, prompts can be up to 32,000 characters.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'a prompt of up to 32,000 characters'. Not stated on [1]."
+    },
+    {
+      "claim": "On Higgsfield, every option renders 720p video with sound.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "[0] 'Every option renders 720p video with sound'. [1] does not state a resolution."
+    },
+    {
+      "claim": "The original Muse Video model never reached general release and had been in preview since July.",
+      "supported_by": [
+        3
+      ],
+      "evidence": "[3] 'The original Muse Video model never made it to general release, but has been in preview since July.' Single source."
+    },
+    {
+      "claim": "Meta's API price for Muse Video 2 is $0.08 / second (input and output video). Muse Image 2 is $0.01 / image.",
+      "supported_by": [
+        5
+      ],
+      "evidence": "[5] 'Muse Video 2 $0.08 / second input and output video; Muse Image 2 $0.01 / image'. Single source. This is Meta's API price, not Higgsfield's."
+    }
+  ]
+}

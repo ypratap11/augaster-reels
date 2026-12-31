@@ -1,0 +1,76 @@
+{
+  "episode": "2026-12-31",
+  "series": "Augaster AI Digest",
+  "story": "Higgsfield adds Meta's Muse Video 2: AI video clips up to 30 seconds with built-in sound",
+  "sources": [
+    {
+      "name": "Higgsfield press release via PR Newswire on Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-meta-muse-video-180000260.html"
+    },
+    {
+      "name": "Higgsfield Meta Muse Video 2 product page",
+      "url": "https://higgsfield.ai/meta-muse/video-2"
+    },
+    {
+      "name": "Small Business Trends",
+      "url": "https://smallbiztrends.com/meta-launches-muse-2-ai-models-for-creating-and-editing-video-and-images/"
+    },
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/"
+    },
+    {
+      "name": "Meta Newsroom",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+      "name": "Meta AI Research blog",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+    }
+  ],
+  "source_line": "Sources: Higgsfield (PR Newswire), Engadget, Meta Newsroom, Small Business Trends",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "30-second AI video clips, with sound",
+      "point": "Now on Higgsfield",
+      "narration": "AI video clips up to thirty seconds, with sound, are on Higgsfield."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "Higgsfield adds Meta's Muse Video 2",
+      "point": "Meta's model, third-party platform",
+      "narration": "Higgsfield now offers Meta's Muse Video two. Meta made the model; Higgsfield is a third-party platform."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Picture and sound from one prompt",
+      "point": "Plus Edit and Extend tools",
+      "narration": "It generates music, room tone and effects with the picture. You can edit or extend clips."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "Quick product videos, but check the cost",
+      "point": "Cost shows on the Generate button",
+      "narration": "Quick product videos with sound from one prompt. The catch: costs show per generation, so check pricing first."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Test one clip first",
+      "point": "Review before you post",
+      "narration": "Our take: test one clip first, then review it before posting."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER AI DIGEST",
+      "title": "Full breakdown + sources",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Follow for weekly practical AI."
+    }
+  ]
+}
