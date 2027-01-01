@@ -1,0 +1,28 @@
+{
+  "duration_sec": 36.72,
+  "segments": 6,
+  "captions": 24,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "output": "/__w/augaster-reels/augaster-reels/episodes/2027-01-01-minicpm-o-5-5-open/reel.mp4",
+  "voice": "kokoro:af_heart",
+  "sources": [
+    {
+      "name": "OpenBMB Docs: MiniCPM-o 5.5 overview",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5"
+    },
+    {
+      "name": "MLQ.ai",
+      "url": "https://mlq.ai/news/openbmb-open-sources-minicpm-o-55-a-full-duplex-model-that-runs-on-ipad/"
+    },
+    {
+      "name": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/openbmb-ships-minicpm-o-55-35b-omni-agent-on-an-m4-ipad"
+    },
+    {
+      "name": "OpenBMB MiniCPM-o 5.5 model card (Hugging Face)",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    }
+  ],
+  "approved": false
+}

@@ -1,0 +1,256 @@
+{
+  "title": "OpenBMB releases MiniCPM-o 5.5 as a free Apache 2.0 open-weights voice, video and agent model that runs locally, even on an M4 iPad",
+  "episode_number": 48,
+  "cta": "service",
+  "sources": [
+    {
+      "index": 0,
+      "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5",
+      "name": "OpenBMB Docs: MiniCPM-o 5.5 overview",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    },
+    {
+      "index": 1,
+      "url": "https://mlq.ai/news/openbmb-open-sources-minicpm-o-55-a-full-duplex-model-that-runs-on-ipad/",
+      "name": "MLQ.ai",
+      "fetched": true,
+      "published": "Dec 29, 2026",
+      "kind": "original_reporting"
+    },
+    {
+      "index": 2,
+      "url": "https://aiweekly.co/alerts/openbmb-ships-minicpm-o-55-35b-omni-agent-on-an-m4-ipad",
+      "name": "AI Weekly",
+      "fetched": true,
+      "published": "December 30, 2026",
+      "kind": "roundup"
+    },
+    {
+      "index": 3,
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "name": "OpenBMB MiniCPM-o 5.5 model card (Hugging Face)",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    },
+    {
+      "index": 4,
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "name": "OpenBMB MiniCPM-o GitHub README (cached copy)",
+      "fetched": true,
+      "published": "",
+      "kind": "primary"
+    }
+  ],
+  "kept": [
+    {
+      "claim": "OpenBMB describes MiniCPM-o 5.5 as the world's first native full-duplex omni-modal agent model, built on a 35B-A3B MoE architecture (vendor's own claim).",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": "Docs and HF card: \"world's first native full-duplex omni-modal agent model\", 35B-A3B MoE. MLQ and AI Weekly repeat this and attribute it to OpenBMB."
+    },
+    {
+      "claim": "Code and model weights are released under the Apache License 2.0 (Apache-2.0).",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": "Docs: \"Apache-2.0 (code and model weights)\". HF: weights and code under Apache License 2.0. MLQ and AI Weekly also say Apache 2.0."
+    },
+    {
+      "claim": "The model has 35B total and 3B activated parameters (35B-A3B).",
+      "supported_by": [
+        0,
+        1
+      ],
+      "evidence": "Docs table: \"35B total, 3B activated (35B-A3B)\". MLQ: about 35 billion total parameters with about 3 billion active per step."
+    },
+    {
+      "claim": "Parameter count is given as about 35.9 billion (MLQ, citing the Hugging Face listing) and as 36B total (AI Weekly). The HF page metadata says \"36B parameters\". The OpenBMB docs say 35B total. Sources round differently.",
+      "supported_by": [
+        1,
+        2,
+        3
+      ],
+      "evidence": "MLQ: checkpoint about 35.9 billion parameters. AI Weekly: \"36B total parameters\". HF meta description: \"Any-to-Any model with 36B parameters\"."
+    },
+    {
+      "claim": "The model listens, watches and speaks while thinking and calling tools. OmniAgent-Flow uses time-division multiplexing so live video, audio, speech output, reasoning and tool calls share one timeline.",
+      "supported_by": [
+        0,
+        1,
+        3
+      ],
+      "evidence": "Docs: OmniAgent-Flow uses time-division multiplexing on one timeline. HF: uses TDM to interleave video and audio perception, speech generation, reasoning and tool execution on a unified timeline. MLQ says the same."
+    },
+    {
+      "claim": "OpenBMB reports scores of 76.6 on Omni-StreamingEval, 86.4 on FDB v1.5 and 60.0 on FDB v3. It compares these with Doubao-Seed-Realtime-1.0 (61.5), GPT-Live-1 (80.1) and Gemini 4 Live (59.0), and calls the model SOTA among omni-modal models under 100B parameters. The figures are OpenBMB's own tests and MLQ says they have not been independently reproduced.",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": "Docs and HF give the same numbers and comparison scores. MLQ says \"The results have not been independently reproduced\". AI Weekly says none of the figures have independent reproduction."
+    },
+    {
+      "claim": "Lookahead Expert Scheduling 2.0 (LES 2.0) extends lookahead expert scheduling from decoding to prefill. OpenBMB says it cuts on-device memory by 82% (42.4 → 7.58 GiB) and P95 frame-level decision latency from 2.28 s to 0.88 s. This is a vendor-reported figure for memory footprint and latency, not an independent benchmark.",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": "Docs: \"cutting on-device memory by 82% (42.4 → 7.58 GiB)\" and latency 2.28 s to 0.88 s. HF says the same. MLQ and AI Weekly repeat the figures and attribute them to OpenBMB."
+    },
+    {
+      "claim": "The optimizations enable real-time local full-duplex interaction on an M4 iPad. OpenBMB makes this claim and no independent test is cited.",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": "Docs: \"even running locally on an M4 iPad\". HF: \"enabling real-time local full-duplex interaction on M4 iPad\". MLQ: enough to run full-duplex interaction in real time on an M4 iPad. AI Weekly quotes the same line."
+    },
+    {
+      "claim": "Official weights are available in BF16, GGUF, AWQ and GPTQ formats.",
+      "supported_by": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "evidence": "Docs list BF16, GGUF, AWQ and GPTQ checkpoints. HF links BF16, GGUF, AWQ and GPTQ. MLQ and AI Weekly list BF16, GGUF, GPTQ and AWQ."
+    },
+    {
+      "claim": "Checkpoints are hosted on both Hugging Face and ModelScope, and the files are identical.",
+      "supported_by": [
+        0,
+        3
+      ],
+      "evidence": "Docs: \"available on both Hugging Face and ModelScope; the files are identical\". HF card links ModelScope copies of each checkpoint."
+    },
+    {
+      "claim": "An optional vision-only DSpark draft model is available for speculative decoding. It supports text and vision only, and duplex mode is unsupported.",
+      "supported_by": [
+        1,
+        2,
+        3
+      ],
+      "evidence": "HF: DSpark is an optional draft model for speculative decoding, text and vision only, duplex unsupported. MLQ mentions a small draft model for faster text and vision decoding. AI Weekly mentions a vision-only DSpark draft model."
+    },
+    {
+      "claim": "Deployment is supported via Transformers, vLLM / vLLM-Omni, SGLang-Omni and llama.cpp-omni, and the docs also list llama.cpp. Local GGUF inference runs on Apple Silicon Macs via llama.cpp-omni.",
+      "supported_by": [
+        0,
+        1,
+        3
+      ],
+      "evidence": "Docs list the frameworks and say GGUF is for llama.cpp-omni and local runs on Apple Silicon Macs. MLQ lists vLLM, vLLM-Omni, SGLang-Omni, llama.cpp and llama.cpp-omni. HF lists the same serving stacks."
+    },
+    {
+      "claim": "Day-0 hardware support covers Huawei Ascend, Intel, MetaX and Houmo AI.",
+      "supported_by": [
+        0,
+        1,
+        3
+      ],
+      "evidence": "Docs, HF and MLQ all list these four."
+    },
+    {
+      "claim": "DuFlex lets developers define what the agent watches, when it speaks or acts silently, which tools it calls, and whether results come as speech or UI.",
+      "supported_by": [
+        0,
+        1,
+        3
+      ],
+      "evidence": "Docs describe DuFlex as letting developers define these behaviors. MLQ and HF describe the same configuration layer."
+    },
+    {
+      "claim": "CPM-o Desktop pairs live interaction with background tasks and can drive external coding agents such as Codex and Claude Code.",
+      "supported_by": [
+        0,
+        1,
+        3
+      ],
+      "evidence": "Docs: it can drive Codex or Claude Code for background tasks during live interaction. HF: AgentBus and shared memory dispatch, update and cancel background tasks. MLQ says the same."
+    },
+    {
+      "claim": "A live demo and an official platform API are available for MiniCPM-o 5.5.",
+      "supported_by": [
+        0,
+        3
+      ],
+      "evidence": "Docs link a live demo and an API guide. HF links \"Try It Live\" and an API Guide."
+    },
+    {
+      "claim": "The AI Weekly post and MLQ article are later than the release and restate the Hugging Face model card. The model-card claims are therefore not independent confirmations, and both articles are dated Dec 29-30, 2026.",
+      "supported_by": [
+        1,
+        2
+      ],
+      "evidence": "MLQ is dated Dec 29, 2026 and cites the HF card and GitHub. AI Weekly is dated December 30, 2026 and says \"Originally reported by huggingface.co\"."
+    },
+    {
+      "claim": "The sources state no price. Weights are free to download under Apache 2.0, but the hosted platform API pricing is not given. 'Free' is therefore only supported as a licence and download point, not as a stated price.",
+      "supported_by": [
+        0,
+        3
+      ],
+      "evidence": "Docs and HF cover download links and the licence only and give no pricing."
+    }
+  ],
+  "dropped": [
+    {
+      "claim": "The model takes text, image, audio and video input and produces text and speech output.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Docs table: \"Text, image, audio and video input; text and speech output\". No second source states this explicitly."
+    },
+    {
+      "claim": "On the OmniInteract test in OpenBMB's chart, Doubao-Seed-Realtime-1.0 scores 65.2 against 54.4 for MiniCPM-o 5.5. The model leads five of six full-duplex tests in that chart.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "MLQ cites the GitHub radar chart image. I could not read the image, and the cached GitHub README I fetched does not mention 5.5. Single source only."
+    },
+    {
+      "claim": "The docs also report OmniLiveAct (Task Pass@1) of 35.0 for MiniCPM-o 5.5, against baselines of 2.3 / 3.7 / 6.3.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Docs evaluation table. Single source only."
+    },
+    {
+      "claim": "The realtime full-duplex vLLM-Omni server is documented as starting on two H100 80 GB GPUs. The M4 iPad claim is a separate on-device setup.",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Docs: start the /v1/realtime?duplex=1 server on two H100 80 GB GPUs. The HF card has no such statement."
+    },
+    {
+      "claim": "MLQ reports that the weights were published on Dec. 29 (2026) and that the model was first offered as an API on Dec. 23, six days earlier. It attributes this to the GitHub README. I could not confirm it in a primary source: the docs and HF card I fetched carry no release date, and the cached GitHub README I fetched does not mention 5.5. MLQ's Dec. 29 dating of the weights is the only source.",
+      "supported_by": [
+        1
+      ],
+      "evidence": "MLQ: published weights on Dec. 29 under Apache 2.0, six days after launching the API on Dec. 23. AI Weekly published Dec 30, 2026 and only says the release came recently. It gives no release date."
+    },
+    {
+      "claim": "OpenBMB is running a MiniCPM-o 5.5 Challenge (Dec 30 – Jan 25, $ 18,000 prize pool).",
+      "supported_by": [
+        0
+      ],
+      "evidence": "Docs navigation banner. Single source only."
+    }
+  ]
+}

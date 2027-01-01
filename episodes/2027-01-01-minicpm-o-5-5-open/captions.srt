@@ -1,0 +1,96 @@
+1
+00:00:00,100 --> 00:00:01,753
+Open voice and video
+
+2
+00:00:01,753 --> 00:00:03,406
+AI that OpenBMB says
+
+3
+00:00:03,406 --> 00:00:04,772
+runs on an iPad.
+
+4
+00:00:05,072 --> 00:00:07,389
+OpenBMB released MiniCPM-o five
+
+5
+00:00:07,389 --> 00:00:09,160
+point five. Weights are
+
+6
+00:00:09,160 --> 00:00:10,795
+free under Apache two
+
+7
+00:00:10,795 --> 00:00:11,749
+point zero.
+
+8
+00:00:12,049 --> 00:00:13,620
+It listens, watches and
+
+9
+00:00:13,620 --> 00:00:15,432
+speaks while calling tools.
+
+10
+00:00:15,432 --> 00:00:17,607
+OpenBMB claims eighty-two percent
+
+11
+00:00:17,607 --> 00:00:18,513
+less memory.
+
+12
+00:00:18,813 --> 00:00:20,342
+A private assistant on
+
+13
+00:00:20,342 --> 00:00:21,749
+your own hardware is
+
+14
+00:00:21,749 --> 00:00:23,828
+possible. The catch: benchmarks
+
+15
+00:00:23,828 --> 00:00:25,357
+are OpenBMB's own, not
+
+16
+00:00:25,357 --> 00:00:27,069
+independently reproduced.
+
+17
+00:00:27,369 --> 00:00:28,306
+Our take: have a
+
+18
+00:00:28,306 --> 00:00:29,490
+developer pilot it on
+
+19
+00:00:29,490 --> 00:00:30,377
+one task first.
+
+20
+00:00:30,677 --> 00:00:32,262
+Full breakdown and sources
+
+21
+00:00:32,262 --> 00:00:33,518
+on augaster dot com.
+
+22
+00:00:33,518 --> 00:00:34,556
+Want this set up
+
+23
+00:00:34,556 --> 00:00:35,976
+for your business? Link
+
+24
+00:00:35,976 --> 00:00:36,523
+in bio.
+

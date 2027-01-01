@@ -1,0 +1,68 @@
+{
+  "episode": "2027-01-01",
+  "series": "Augaster AI Digest",
+  "story": "OpenBMB releases MiniCPM-o 5.5, an Apache 2.0 open-weights voice, video and agent model that it says runs locally, even on an M4 iPad",
+  "sources": [
+    {
+      "name": "OpenBMB Docs: MiniCPM-o 5.5 overview",
+      "url": "https://openbmb.cn/docs/en/models/minicpm-o/minicpm-o-5.5"
+    },
+    {
+      "name": "MLQ.ai",
+      "url": "https://mlq.ai/news/openbmb-open-sources-minicpm-o-55-a-full-duplex-model-that-runs-on-ipad/"
+    },
+    {
+      "name": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/openbmb-ships-minicpm-o-55-35b-omni-agent-on-an-m4-ipad"
+    },
+    {
+      "name": "OpenBMB MiniCPM-o 5.5 model card (Hugging Face)",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    }
+  ],
+  "source_line": "Sources: OpenBMB Docs, MLQ.ai, AI Weekly, Hugging Face (OpenBMB model card)",
+  "segments": [
+    {
+      "kind": "hook",
+      "label": "THIS WEEK IN AI",
+      "title": "Open voice and video AI, on an iPad?",
+      "point": "OpenBMB says it runs locally",
+      "narration": "Open voice and video AI that OpenBMB says runs on an iPad."
+    },
+    {
+      "kind": "news",
+      "label": "WHAT HAPPENED",
+      "title": "OpenBMB releases MiniCPM-o 5.5",
+      "point": "Weights free under Apache 2.0",
+      "narration": "OpenBMB released MiniCPM-o five point five. Weights are free under Apache two point zero."
+    },
+    {
+      "kind": "news",
+      "label": "HOW IT WORKS",
+      "title": "Listens, watches and speaks while it works",
+      "point": "Claimed 82% less memory",
+      "narration": "It listens, watches and speaks while calling tools. OpenBMB claims eighty-two percent less memory."
+    },
+    {
+      "kind": "analysis",
+      "label": "WHAT IT MEANS FOR YOU",
+      "title": "A private assistant on your own hardware",
+      "point": "Catch: benchmarks are vendor-reported",
+      "narration": "A private assistant on your own hardware is possible. The catch: benchmarks are OpenBMB's own, not independently reproduced."
+    },
+    {
+      "kind": "analysis",
+      "label": "OUR TAKE",
+      "title": "Pilot it on one small task first",
+      "point": "",
+      "narration": "Our take: have a developer pilot it on one task first."
+    },
+    {
+      "kind": "cta",
+      "label": "AUGASTER TECHNOLOGIES",
+      "title": "Want this set up for your business?",
+      "point": "augaster.com",
+      "narration": "Full breakdown and sources on augaster dot com. Want this set up for your business? Link in bio."
+    }
+  ]
+}
