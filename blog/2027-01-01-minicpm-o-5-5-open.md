@@ -5,6 +5,7 @@ slug: "minicpm-o-5-5-open"
 description: "OpenBMB has released MiniCPM-o 5.5, which it describes as the world's first native full-duplex omni-modal agent model. That is the vendor's own claim. It is ..."
 tags: ["AI", "OpenSource", "SmallBusiness", "MiniCPM", "LocalAI", "VoiceAI"]
 series: "Augaster AI Digest"
+video: "https://www.instagram.com/reel/DhqzEhKp9yC/"
 ---
 **What happened.** OpenBMB has released MiniCPM-o 5.5, which it describes as the world's first native full-duplex omni-modal agent model. That is the vendor's own claim. It is built on a 35B-A3B mixture-of-experts architecture, meaning 35B total parameters with 3B activated. Other sources round the total differently: MLQ cites about 35.9 billion, and AI Weekly says 36B. The code and model weights are released under the Apache License 2.0.
 
